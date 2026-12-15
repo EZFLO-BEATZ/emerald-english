@@ -99,7 +99,7 @@ function render() {
   scrollTo(0, 0);
   if (view === 'deck' && S.decks.has(a)) return deckView(S.decks.get(a));
   if (view === 'browse' && S.decks.has(a)) return cardView({ mode: 'browse', deck: S.decks.get(a), i: +b || 0 });
-  if (view === 'study' && a) return studyView(a);
+  if (view === 'study' && (S.decks.has(a) || S.col.groups[+a?.match(/^g(\d+)$/)?.[1]])) return studyView(a);
   if (view === 'menu') return menuView();
   homeView();
 }
