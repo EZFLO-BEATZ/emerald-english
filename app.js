@@ -79,7 +79,7 @@ function renderCard(c, flipped) {
   const f = n => sanitize(c.f[n] ?? '');
   const block = (label, body, cls = '') => `<div class="block ${cls}"><div class="label">${label}</div>${body}</div>`;
   if (c.kind === 'vocab') {
-    const front = `<div class="word">${f('Word')}${sayBtn(c.f.Word)}</div><div class="meta">${c.f.Phonetic ? `<span class="phon">/${f('Phonetic')}/</span>` : ''}<span class="lvl">${f('Level')}</span></div>`;
+    const front = `<div class="word">${f('Word')}${sayBtn(c.f.Word)}</div><div class="meta">${c.f.Phonetic ? `<span class="phon">/${f('Phonetic')}/</span>` : ''}${c.f.POS ? `<span class="pos">${f('POS')}</span>` : ''}<span class="lvl">${f('Level')}</span></div>`;
     if (!flipped) return front;
     const word = plain(c.f.Word).toLowerCase();
     return front + '<hr>' + (ANIM.has(word) ? `<img class="anim" src="anim/${encodeURIComponent(word)}.svg" alt="">` : '')
@@ -146,7 +146,7 @@ function deckView(d) {
     <section class="summary">${summary(stats(d.cards))}
       <div class="row"><a class="btn primary" href="#study/${d.id}">學習 Study</a><a class="btn" href="#browse/${d.id}/0">瀏覽 Browse</a></div>
     </section>
-    <ul class="cards">${d.cards.map((c, i) => `<li><a href="#browse/${d.id}/${i}"><span class="dot ${state(c)}"></span><b>${esc(frontText(c))}</b><span>${esc(backText(c))}</span></a></li>`).join('')}</ul>`;
+    <ul class="cards">${d.cards.map((c, i) => `<li><a href="#browse/${d.id}/${i}"><span class="dot ${state(c)}"></span><b>${esc(frontText(c))}</b>${c.f.POS ? `<i class="pos">${esc(plain(c.f.POS))}</i>` : ''}<span>${esc(backText(c))}</span></a></li>`).join('')}</ul>`;
 }
 
 function studyView(scope) {
