@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .lean { transform-origin: 70px 140px; animation: lean 3.5s ease-in-out infinite; }
+    .strum { transform-origin: 74px 96px; animation: strum 3.5s ease-in-out infinite; }
+    .wave { stroke-dasharray: 100 100; animation: wave 3.5s ease-out infinite; }
+    .loud { transform-box: fill-box; transform-origin: center; animation: loud 3.5s ease-in-out infinite; }
+    @keyframes lean { 0%, 10%, 100% { transform: rotate(0) } 30%, 88% { transform: rotate(-12deg) } }
+    @keyframes strum { 0%, 10%, 16%, 100% { transform: rotate(0) } 13% { transform: rotate(-30deg) } }
+    @keyframes wave { 0%, 11% { stroke-dashoffset: 100; opacity: 0 } 12% { stroke-dashoffset: 99; opacity: 1 } 48%, 86% { stroke-dashoffset: 0; opacity: 1 } 96%, 100% { stroke-dashoffset: 0; opacity: 0 } }
+    @keyframes loud { 0%, 30% { opacity: 0; transform: scale(0.5) } 42%, 86% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- long, high screaming sound -->
+  <path class="wave" pathLength="100" d="M110 64 L116 52 L122 66 L128 48 L134 64 L140 44 L146 62 L152 40 L158 60 L164 36 L170 58 L176 34 L182 56 L188 32 L194 54 L200 30 L206 52 L212 28 L218 50 L224 26" fill="none" stroke="#d9534f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="loud" fill="none" stroke="#f0a030" stroke-width="5" stroke-linecap="round">
+    <path d="M150 96 Q160 84 158 70"/>
+    <path d="M166 106 Q182 88 178 66"/>
+  </g>
+  <!-- guitarist leaning back -->
+  <g class="lean">
+    <path class="inks" d="M64 126 L60 140 M78 126 L84 140" stroke-width="6" stroke-linecap="round"/>
+    <rect x="56" y="84" width="28" height="44" rx="10" fill="#34423b" class="ink"/>
+    <circle cx="70" cy="68" r="13" fill="#f2c9a0"/>
+    <circle cx="74" cy="64" r="2.5" fill="#34423b"/>
+    <ellipse cx="77" cy="74" rx="3.5" ry="4.5" fill="#34423b"/>
+    <!-- electric guitar -->
+    <line x1="82" y1="106" x2="122" y2="70" stroke="#a0703c" stroke-width="6" stroke-linecap="round"/>
+    <rect x="118" y="60" width="10" height="14" rx="3" fill="#a0703c" transform="rotate(48 123 67)"/>
+    <path d="M70 100 Q80 92 90 102 Q100 112 88 122 Q76 130 66 120 Q58 110 70 100 Z" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+    <path d="M64 88 L108 82" stroke="#f2c9a0" stroke-width="6" stroke-linecap="round"/>
+    <line class="strum" x1="74" y1="96" x2="84" y2="112" stroke="#f2c9a0" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

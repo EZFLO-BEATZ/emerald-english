@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .a1 { animation: a1 3.5s ease-in-out infinite; }
+    .a2 { animation: a2 3.5s ease-in-out infinite; }
+    .b1 { animation: b1 3.5s ease-in-out infinite; }
+    .b2 { animation: b2 3.5s ease-in-out infinite; }
+    .c1 { animation: c1 3.5s ease-in-out infinite; }
+    .c2 { animation: c2 3.5s ease-in-out infinite; }
+    @keyframes a1 { 0%, 18%, 100% { transform: translate(70px, 0) } 31% { transform: translate(35px, -18px) } 44%, 84% { transform: translate(0, 0) } 92% { transform: translate(35px, -18px) } }
+    @keyframes a2 { 0%, 18%, 100% { transform: translate(116px, 0) } 31% { transform: translate(58px, -18px) } 44%, 84% { transform: translate(0, 0) } 92% { transform: translate(58px, -18px) } }
+    @keyframes b1 { 0%, 18%, 100% { transform: translate(-70px, 0) } 31% { transform: translate(-35px, -18px) } 44%, 84% { transform: translate(0, 0) } 92% { transform: translate(-35px, -18px) } }
+    @keyframes b2 { 0%, 18%, 100% { transform: translate(72px, 0) } 31% { transform: translate(36px, -18px) } 44%, 84% { transform: translate(0, 0) } 92% { transform: translate(36px, -18px) } }
+    @keyframes c1 { 0%, 18%, 100% { transform: translate(-116px, 0) } 31% { transform: translate(-58px, -18px) } 44%, 84% { transform: translate(0, 0) } 92% { transform: translate(-58px, -18px) } }
+    @keyframes c2 { 0%, 18%, 100% { transform: translate(-72px, 0) } 31% { transform: translate(-36px, -18px) } 44%, 84% { transform: translate(0, 0) } 92% { transform: translate(-36px, -18px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <defs>
+    <!-- three kinds of bird -->
+    <g id="a" transform="translate(0 120) scale(1.2) translate(0 -120)">
+      <circle cx="0" cy="108" r="11" fill="#4a90d9" class="inks" stroke-width="3"/>
+      <path d="M9 104 L17 108 L9 112 Z" fill="#f0a030"/>
+      <circle cx="4" cy="105" r="2.5" class="ink"/>
+    </g>
+    <g id="b" transform="translate(0 120) scale(1.2) translate(0 -120)">
+      <path d="M-6 98 L-3 86 L1 96 L5 88 L7 99 Z" fill="#f0a030"/>
+      <ellipse cx="0" cy="108" rx="10" ry="12" fill="#d9534f" class="inks" stroke-width="3"/>
+      <path d="M8 103 L16 106 L8 110 Z" fill="#f0a030"/>
+      <circle cx="3" cy="104" r="2.5" class="ink"/>
+    </g>
+    <g id="c" transform="translate(0 120) scale(1.2) translate(0 -120)">
+      <path d="M-8 106 L-19 96 L-13 113 Z" fill="#1f7a4d"/>
+      <ellipse cx="0" cy="110" rx="12" ry="9" fill="#3fa66b" class="inks" stroke-width="3"/>
+      <path d="M10 106 L20 109 L10 112 Z" fill="#f0a030"/>
+      <circle cx="5" cy="107" r="2.5" class="ink"/>
+    </g>
+  </defs>
+  <g transform="translate(0 -12)">
+  <!-- one perch per kind -->
+  <g class="inks" stroke-width="5" stroke-linecap="round">
+    <line x1="20" y1="122" x2="86" y2="122"/>
+    <line x1="94" y1="122" x2="152" y2="122"/>
+    <line x1="160" y1="122" x2="226" y2="122"/>
+  </g>
+  <!-- birds start mixed, then sort by kind -->
+  <use href="#a" x="37" class="a1"/>
+  <use href="#a" x="63" class="a2"/>
+  <use href="#b" x="107" class="b1"/>
+  <use href="#b" x="133" class="b2"/>
+  <use href="#c" x="179" class="c1"/>
+  <use href="#c" x="205" class="c2"/>
+  </g>
+</svg>

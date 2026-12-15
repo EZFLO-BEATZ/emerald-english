@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .fast { transform: translateX(100px); animation: fast 3.5s ease-in-out infinite; }
+    .slow { transform: translate(70px, -66px); animation: slow 3.5s linear infinite; }
+    .yes { transform-box: fill-box; transform-origin: center; animation: yes 3.5s ease-in-out infinite; }
+    @keyframes fast { 0%, 6% { transform: translateX(0); opacity: 1 } 46%, 84% { transform: translateX(100px); opacity: 1 } 92% { transform: translateX(100px); opacity: 0 } 96% { transform: translateX(0); opacity: 0 } 100% { transform: translateX(0); opacity: 1 } }
+    @keyframes slow { 0%, 6% { transform: translate(0, 0); opacity: 1 } 32% { transform: translate(0, -66px); opacity: 1 } 46%, 84% { transform: translate(70px, -66px); opacity: 1 } 92% { transform: translate(70px, -66px); opacity: 0 } 96% { transform: translate(0, 0); opacity: 0 } 100% { transform: translate(0, 0); opacity: 1 } }
+    @keyframes yes { 0%, 44% { opacity: 0; transform: scale(0.4) } 54%, 84% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.4) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- long way round -->
+  <path d="M28 124 V48 Q28 38 38 38 H190 Q200 38 200 48 V66" fill="none" stroke="#a0703c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- short way -->
+  <line x1="34" y1="142" x2="224" y2="142" stroke="#3fa66b" stroke-width="12" stroke-linecap="round"/>
+  <!-- house -->
+  <path d="M178 102 L200 80 L222 102 V136 H178 Z" fill="#f0a030" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="194" y="116" width="12" height="20" fill="#a0703c"/>
+  <!-- slow walker on the long road -->
+  <g class="slow">
+    <rect x="16" y="104" width="24" height="30" rx="8" fill="#9aa5a0" class="inks" stroke-width="4"/>
+    <circle cx="28" cy="92" r="11" fill="#f2c9a0" class="inks" stroke-width="3"/>
+    <circle cx="32" cy="90" r="2.5" fill="#34423b"/>
+    <path d="M27 97 H34" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- fast walker on the shortcut -->
+  <g class="fast">
+    <rect x="48" y="104" width="24" height="30" rx="8" fill="#3fa66b" class="inks" stroke-width="4"/>
+    <circle cx="60" cy="92" r="11" fill="#f2c9a0" class="inks" stroke-width="3"/>
+    <circle cx="64" cy="90" r="2.5" fill="#34423b"/>
+    <path d="M59 96 Q63 100 67 96" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <path class="yes" d="M148 62 L157 71 L174 52" fill="none" stroke="#3fa66b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

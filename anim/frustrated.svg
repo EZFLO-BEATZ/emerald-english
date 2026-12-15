@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .bar { transform-box: fill-box; transform-origin: left center; transform: scaleX(0.75); animation: bar 4s linear infinite; }
+    .fail { animation: fail 4s ease-in-out infinite; }
+    .reach { opacity: 0; animation: reach 4s ease-in-out infinite; }
+    .grab { animation: grab 4s ease-in-out infinite; }
+    .top { transform: translateY(5px); animation: top 4s ease-in-out infinite; }
+    @keyframes bar { 0% { transform: scaleX(0); fill: #3fa66b } 18% { transform: scaleX(0.75); fill: #3fa66b } 20%, 26% { transform: scaleX(0.75); fill: #d9534f } 28% { transform: scaleX(0); fill: #3fa66b } 46% { transform: scaleX(0.75); fill: #3fa66b } 48%, 92% { transform: scaleX(0.75); fill: #d9534f } 100% { transform: scaleX(0); fill: #3fa66b } }
+    @keyframes fail { 0%, 18% { opacity: 0 } 20%, 26% { opacity: 1 } 28%, 46% { opacity: 0 } 48%, 92% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes reach { 0%, 50% { opacity: 1 } 56%, 92% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes grab { 0%, 50% { opacity: 0 } 56%, 92% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes top { 0%, 50% { transform: translateY(0) } 58%, 92% { transform: translateY(5px) } 100% { transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- computer -->
+  <path d="M70 108 V134 M50 138 H90" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <rect x="20" y="40" width="100" height="70" rx="8" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  <rect x="36" y="54" width="68" height="14" rx="7" fill="#ffffff" class="inks" stroke-width="3"/>
+  <rect class="bar" x="39" y="57" width="62" height="8" rx="4" fill="#d9534f"/>
+  <path class="fail" d="M60 78 L80 98 M80 78 L60 98" stroke="#d9534f" stroke-width="7" stroke-linecap="round"/>
+  <!-- person -->
+  <rect x="156" y="88" width="44" height="52" rx="16" fill="#3fa66b" class="inks" stroke-width="4"/>
+  <g class="reach">
+    <path d="M162 100 L132 90" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="128" cy="89" r="6" fill="#f2c9a0"/>
+  </g>
+  <g class="top">
+    <circle cx="178" cy="66" r="17" fill="#f2c9a0"/>
+    <path d="M166 59 L174 56 M182 56 L190 59" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="172" cy="66" r="2.5" fill="#34423b"/>
+    <circle cx="184" cy="66" r="2.5" fill="#34423b"/>
+    <path d="M171 78 Q178 72 185 78" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+    <g class="grab">
+      <path d="M162 98 Q148 78 159 60 M194 98 Q208 78 197 60" fill="none" class="inks" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="160" cy="58" r="6" fill="#f2c9a0"/>
+      <circle cx="196" cy="58" r="6" fill="#f2c9a0"/>
+    </g>
+  </g>
+</svg>

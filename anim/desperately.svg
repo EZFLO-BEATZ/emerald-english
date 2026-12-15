@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .jump { animation: jump 3.6s ease-in-out infinite; }
+    .sweat { animation: sweat 3.6s ease-out infinite; }
+    @keyframes jump {
+      0%, 4% { transform: translateY(16px) }
+      12% { transform: translateY(8px) } 20% { transform: translateY(16px) }
+      28% { transform: translateY(6px) } 36% { transform: translateY(16px) }
+      48% { transform: translateY(0) } 52% { transform: translateY(-2px) } 56% { transform: translateY(0) }
+      60% { transform: translateY(-2px) } 64% { transform: translateY(0) } 68% { transform: translateY(-2px) }
+      72% { transform: translateY(0) } 84%, 100% { transform: translateY(16px) }
+    }
+    @keyframes sweat {
+      0%, 8% { opacity: 1; transform: translate(0, 0) } 14% { opacity: 0; transform: translate(0, 10px) }
+      40% { opacity: 0; transform: translate(0, 0) } 48% { opacity: 1; transform: translate(0, 0) }
+      74% { opacity: 1; transform: translate(0, -6px) } 82%, 100% { opacity: 1; transform: translate(0, 0) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- high shelf with a trophy -->
+  <rect x="136" y="36" width="90" height="8" rx="3" fill="#a0703c"/>
+  <path d="M168 12 H196 V18 Q196 30 182 30 Q168 30 168 18 Z" fill="#f4c542"/>
+  <rect x="178" y="28" width="8" height="5" fill="#f4c542"/>
+  <rect x="172" y="32" width="20" height="4" rx="2" fill="#f0a030"/>
+  <!-- person stretching up, drawn at the top of the jump -->
+  <g class="jump">
+    <path class="inks" d="M140 110 L134 124 M154 110 L162 122" stroke-width="7" stroke-linecap="round"/>
+    <path d="M150 80 L164 48 M156 84 L180 54" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+    <rect x="130" y="74" width="32" height="40" rx="11" fill="#d9534f"/>
+    <circle cx="140" cy="60" r="14" fill="#f2c9a0"/>
+    <path d="M136 54 L142 57 M150 54 L144 57" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M136 66 H146" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+    <g class="sweat" fill="#4a90d9">
+      <path d="M118 44 Q113 52 118 56 Q123 52 118 44 Z"/>
+      <path d="M112 64 Q107 72 112 76 Q117 72 112 64 Z"/>
+      <path d="M124 28 Q119 36 124 40 Q129 36 124 28 Z"/>
+    </g>
+  </g>
+</svg>

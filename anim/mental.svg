@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .brain { transform-box: fill-box; transform-origin: center; animation: brain 3.5s ease-in-out infinite; }
+    .w1 { animation: w1 3.5s ease-in-out infinite; }
+    .w2 { animation: w2 3.5s ease-in-out infinite; }
+    @keyframes brain { 0%, 10% { transform: scale(0.92); fill-opacity: 0.3 } 30%, 86% { transform: scale(1); fill-opacity: 0.6 } 100% { transform: scale(0.92); fill-opacity: 0.3 } }
+    @keyframes w1 { 0%, 18% { opacity: 0 } 28%, 86% { opacity: 1 } 96%, 100% { opacity: 0 } }
+    @keyframes w2 { 0%, 30% { opacity: 0 } 40%, 86% { opacity: 1 } 96%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- body, faded: this is not about the body -->
+  <path d="M62 150 Q62 118 112 116 Q162 118 162 150 Z" fill="#9aa5a0"/>
+  <!-- head, seen from the side, with the mind inside -->
+  <path d="M74 88 Q72 52 112 48 Q150 46 152 80 L162 92 L152 96 Q154 116 132 118 L96 122 Q74 112 74 88 Z" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="140" cy="80" r="3.5" fill="#34423b"/>
+  <g class="brain">
+    <path d="M86 84 Q80 72 90 64 Q92 54 104 56 Q112 48 122 56 Q134 54 134 66 Q140 76 130 82 Q126 92 114 88 Q104 94 96 88 Q88 90 86 84 Z" fill="#d9534f" fill-opacity="0.6" class="inks" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M100 64 Q106 70 100 78 M116 62 Q110 70 118 80" fill="none" class="inks" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- thought waves coming from the mind -->
+  <g fill="none" stroke="#f0a030" stroke-width="5" stroke-linecap="round">
+    <path class="w1" d="M92 38 Q110 26 128 38"/>
+    <path class="w2" d="M84 26 Q110 8 136 26"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .head { transform: translate(-4px, 16px) rotate(-14deg); transform-box: fill-box; transform-origin: center; animation: head 3.5s ease-in-out infinite; }
+    .body { transform: scaleY(0.8); transform-box: fill-box; transform-origin: center bottom; animation: body 3.5s ease-in-out infinite; }
+    .drop { animation: drop 3.5s ease-in infinite; }
+    .moan { animation: moan 3.5s ease-out infinite; }
+    @keyframes drop { 0%, 8%, 100% { transform: translateY(-80px); opacity: 0 } 10% { opacity: 1 } 22%, 92% { transform: translateY(0); opacity: 1 } }
+    @keyframes head { 0%, 26%, 100% { transform: translate(0, 0) rotate(0) } 44%, 88% { transform: translate(-4px, 16px) rotate(-14deg) } }
+    @keyframes body { 0%, 26%, 100% { transform: scaleY(1) } 44%, 88% { transform: scaleY(0.8) } }
+    @keyframes moan { 0%, 34%, 100% { stroke-dashoffset: 100; opacity: 1 } 64%, 86% { stroke-dashoffset: 0; opacity: 1 } 94% { stroke-dashoffset: 0; opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- person -->
+  <rect class="body" x="66" y="76" width="40" height="44" rx="12" fill="#4a90d9"/>
+  <g class="head">
+    <circle cx="86" cy="58" r="18" fill="#f2c9a0"/>
+    <path d="M76 55 H83 M89 55 H96" class="inks" stroke-width="3.5" stroke-linecap="round"/>
+    <ellipse cx="86" cy="67" rx="4" ry="5" class="ink"/>
+  </g>
+  <!-- long low groan -->
+  <path class="moan inks" pathLength="100" stroke-dasharray="100" d="M66 80 Q61 72 56 80 T46 82 T36 84 T26 86 T16 88" fill="none" stroke-width="4" stroke-linecap="round"/>
+  <!-- desk -->
+  <rect x="30" y="112" width="188" height="10" rx="3" fill="#a0703c"/>
+  <path d="M42 122 V140 M206 122 V140" stroke="#a0703c" stroke-width="6" stroke-linecap="round"/>
+  <!-- old stack -->
+  <g fill="#ffffff" class="inks" stroke-width="3">
+    <rect x="140" y="98" width="52" height="12" rx="2"/>
+    <rect x="144" y="86" width="52" height="12" rx="2"/>
+  </g>
+  <!-- new homework drops on top -->
+  <g class="drop inks" fill="#ffffff" stroke-width="3">
+    <rect x="138" y="74" width="52" height="12" rx="2"/>
+    <rect x="142" y="62" width="52" height="12" rx="2"/>
+    <rect x="140" y="50" width="52" height="12" rx="2"/>
+    <rect x="144" y="38" width="52" height="12" rx="2"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .armA { transform-origin: 140px 98px; animation: armA 3s linear infinite; }
+    .armB { transform-origin: 140px 98px; animation: armB 3s linear infinite; }
+    .bob { animation: bob 3s ease-in-out infinite; }
+    .kick { animation: kick 3s ease-in-out infinite; }
+    .wake { animation: wake 3s ease-in-out infinite; }
+    @keyframes armA { 0% { transform: rotate(-20deg) } 100% { transform: rotate(700deg) } }
+    @keyframes armB { 0% { transform: rotate(160deg) } 100% { transform: rotate(880deg) } }
+    @keyframes bob { 0%, 50%, 100% { transform: translateY(0) } 25%, 75% { transform: translateY(-3px) } }
+    @keyframes kick { 0%, 50%, 100% { transform: translateY(0); opacity: 1 } 25%, 75% { transform: translateY(-8px); opacity: 0.4 } }
+    @keyframes wake { 0%, 50%, 100% { transform: translateX(0); opacity: 1 } 25%, 75% { transform: translateX(-10px); opacity: 0.5 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g class="bob">
+    <!-- arms (behind the water) -->
+    <line class="armA" x1="140" y1="98" x2="140" y2="62" stroke="#f2c9a0" stroke-width="11" stroke-linecap="round"/>
+    <line class="armB" x1="140" y1="98" x2="140" y2="62" stroke="#f2c9a0" stroke-width="11" stroke-linecap="round"/>
+    <!-- body lying in the water -->
+    <rect x="58" y="88" width="92" height="22" rx="11" fill="#d9534f"/>
+  </g>
+  <!-- water -->
+  <path d="M10 104 Q30 96 50 104 T90 104 T130 104 T170 104 T210 104 L230 104 V140 H10 Z" fill="#4a90d9"/>
+  <!-- wake behind -->
+  <g class="wake" stroke="#ffffff" stroke-width="4" stroke-linecap="round">
+    <line x1="20" y1="118" x2="48" y2="118"/>
+    <line x1="30" y1="130" x2="64" y2="130"/>
+  </g>
+  <!-- kick splash -->
+  <g class="kick" fill="#a9d4f5">
+    <circle cx="54" cy="92" r="6"/>
+    <circle cx="40" cy="86" r="5"/>
+    <circle cx="62" cy="78" r="4"/>
+  </g>
+  <!-- head with swim cap -->
+  <g class="bob">
+    <circle cx="168" cy="94" r="17" fill="#f2c9a0"/>
+    <path d="M151 92 A17 17 0 0 1 185 92 Z" fill="#f0a030"/>
+    <circle cx="176" cy="98" r="3" class="ink"/>
+  </g>
+</svg>

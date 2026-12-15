@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .new { opacity: 0; animation: new 3.5s ease-in-out infinite; }
+    .old { transform-box: fill-box; transform-origin: center top; transform: rotate(-4deg); animation: old 3.5s ease-in-out infinite; }
+    @keyframes new { 0%, 22% { opacity: 1 } 44%, 88% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes old { 0%, 22% { opacity: 0; transform: rotate(0) } 44%, 88% { opacity: 1; transform: rotate(-4deg) } 100% { opacity: 0; transform: rotate(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g transform="translate(120 90) scale(1.06) translate(-120 -90)">
+  <!-- hanger -->
+  <path d="M120 34 V24 Q120 16 127 18" fill="none" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- worn-out shirt -->
+  <g class="old">
+    <path d="M106 40 Q120 52 134 40 L158 48 L176 72 L158 84 L150 76 V136 L143 129 L135 138 L127 130 L119 138 L111 130 L103 138 L96 130 L90 136 V76 L82 84 L64 72 L82 48 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M98 72 L108 64 L116 74 L110 88 L98 86 Z" fill="#ffffff" class="inks" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M132 106 L140 100 L144 112 L136 118 L128 114 Z" fill="#ffffff" class="inks" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="98" y="104" width="20" height="18" fill="#a0703c" class="inks" stroke-width="3" stroke-dasharray="4 3"/>
+    <path d="M103 138 Q99 142 103 146 M135 138 Q140 142 137 146 M66 74 Q60 82 66 88" fill="none" class="inks" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- the shirt when new -->
+  <g class="new">
+    <path d="M106 40 Q120 52 134 40 L158 48 L176 72 L158 84 L150 76 V136 H90 V76 L82 84 L64 72 L82 48 Z" fill="#4a90d9" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M190 52 L194 62 L204 66 L194 70 L190 80 L186 70 L176 66 L186 62 Z M48 92 L51 99 L58 102 L51 105 L48 112 L45 105 L38 102 L45 99 Z" fill="#f4c542"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .trowel { transform-origin: 214px 20px; animation: trowel 3.5s ease-in-out infinite; }
+    .load { opacity: 0; animation: load 3.5s ease-in-out infinite; }
+    .fill { transform-box: fill-box; transform-origin: center bottom; animation: fill 3.5s ease-in-out infinite; }
+    .d1 { opacity: 0; animation: d1 3.5s ease-in infinite; }
+    .d2 { opacity: 0; animation: d2 3.5s ease-in infinite; }
+    .d3 { opacity: 0; animation: d3 3.5s ease-in infinite; }
+    .sprout { transform-box: fill-box; transform-origin: center bottom; animation: sprout 3.5s ease-in-out infinite; }
+    @keyframes trowel { 0%, 8% { transform: rotate(0) } 20%, 50% { transform: rotate(-30deg) } 62%, 100% { transform: rotate(0) } }
+    @keyframes load { 0%, 18% { opacity: 1 } 26%, 92% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes fill { 0%, 20% { transform: scaleY(0) } 48%, 90% { transform: scaleY(1) } 100% { transform: scaleY(0) } }
+    @keyframes d1 { 0%, 20% { opacity: 0; transform: translateY(0) } 22% { opacity: 1; transform: translateY(0) } 34%, 100% { opacity: 0; transform: translateY(20px) } }
+    @keyframes d2 { 0%, 25% { opacity: 0; transform: translateY(0) } 27% { opacity: 1; transform: translateY(0) } 39%, 100% { opacity: 0; transform: translateY(20px) } }
+    @keyframes d3 { 0%, 30% { opacity: 0; transform: translateY(0) } 32% { opacity: 1; transform: translateY(0) } 44%, 100% { opacity: 0; transform: translateY(20px) } }
+    @keyframes sprout { 0%, 56% { transform: scale(0) } 68% { transform: scale(1.15) } 74%, 88% { transform: scale(1) } 94%, 100% { transform: scale(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- sprout -->
+  <g class="sprout">
+    <line x1="110" y1="70" x2="110" y2="38" stroke="#1f7a4d" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="97" cy="42" rx="14" ry="7" fill="#3fa66b" transform="rotate(-25 97 42)"/>
+    <ellipse cx="123" cy="36" rx="14" ry="7" fill="#3fa66b" transform="rotate(25 123 36)"/>
+  </g>
+  <!-- soil heap in pot -->
+  <path class="fill inks" d="M64 92 Q68 64 94 66 Q112 50 132 62 Q156 58 168 92 Z" fill="#a0703c" stroke-width="4" stroke-linejoin="round"/>
+  <!-- pot -->
+  <g fill="#f0a030" class="inks" stroke-width="4" stroke-linejoin="round">
+    <path d="M70 98 H162 L150 138 H82 Z"/>
+    <rect x="60" y="86" width="112" height="16" rx="4"/>
+  </g>
+  <!-- falling soil -->
+  <circle class="d1 inks" cx="150" cy="66" r="8" fill="#a0703c" stroke-width="3"/>
+  <circle class="d2 inks" cx="140" cy="62" r="9" fill="#a0703c" stroke-width="3"/>
+  <circle class="d3 inks" cx="158" cy="58" r="7" fill="#a0703c" stroke-width="3"/>
+  <!-- trowel -->
+  <g class="trowel" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="214" y1="20" x2="194" y2="28" stroke="#a0703c" stroke-width="10"/>
+    <path d="M194 16 L194 38 L152 40 Q140 28 152 14 Z" fill="#9aa5a0" class="inks" stroke-width="4"/>
+    <path class="load inks" d="M152 16 Q172 4 192 16 Z" fill="#a0703c" stroke-width="3"/>
+  </g>
+</svg>

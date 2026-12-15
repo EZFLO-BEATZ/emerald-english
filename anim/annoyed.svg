@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .fly { transform: translate(172px, 58px); animation: fly 3.5s ease-in-out infinite; }
+    .head { transform-origin: 120px 120px; animation: head 3.5s ease-in-out infinite; }
+    .bl { transform-box: fill-box; transform-origin: center; transform: rotate(22deg); animation: bl 3.5s ease-in-out infinite; }
+    .br { transform-box: fill-box; transform-origin: center; transform: rotate(-22deg); animation: br 3.5s ease-in-out infinite; }
+    @keyframes fly { 0%, 100% { transform: translate(190px, 44px) } 12% { transform: translate(206px, 80px) } 24% { transform: translate(170px, 30px) } 36% { transform: translate(104px, 96px) } 46% { transform: translate(140px, 92px) } 56% { transform: translate(60px, 60px) } 68% { transform: translate(44px, 30px) } 80% { transform: translate(110px, 22px) } 90% { transform: translate(160px, 26px) } }
+    @keyframes head { 0%, 34%, 52%, 100% { transform: rotate(0) } 38% { transform: rotate(-5deg) } 42% { transform: rotate(5deg) } 46% { transform: rotate(-4deg) } 50% { transform: rotate(3deg) } }
+    @keyframes bl { 0%, 10% { transform: rotate(0) } 30%, 90% { transform: rotate(22deg) } 100% { transform: rotate(0) } }
+    @keyframes br { 0%, 10% { transform: rotate(0) } 30%, 90% { transform: rotate(-22deg) } 100% { transform: rotate(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- person -->
+  <rect x="78" y="112" width="84" height="40" rx="18" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <g class="head">
+    <circle cx="120" cy="76" r="40" fill="#f2c9a0"/>
+    <path class="bl" stroke="#34423b" d="M96 62 H112" stroke-width="4" stroke-linecap="round"/>
+    <path class="br" stroke="#34423b" d="M128 62 H144" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="106" cy="76" r="4" fill="#34423b"/>
+    <circle cx="134" cy="76" r="4" fill="#34423b"/>
+    <path d="M108 98 Q120 92 132 98" fill="none" stroke="#34423b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- buzzing fly -->
+  <g class="fly">
+    <ellipse cx="-7" cy="-9" rx="8" ry="10" fill="#ffffff" class="inks" stroke-width="2.5" transform="rotate(-30)"/>
+    <ellipse cx="7" cy="-9" rx="8" ry="10" fill="#ffffff" class="inks" stroke-width="2.5" transform="rotate(30)"/>
+    <ellipse cx="0" cy="0" rx="10" ry="8" fill="#34423b" class="inks" stroke-width="2"/>
+    <path d="M-15 8 h-9 M-13 15 h-7" class="inks" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

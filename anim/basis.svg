@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .base { animation: base 3.5s ease-in-out infinite; }
+    .house { transform-origin: 120px 108px; animation: house 3.5s ease-in-out infinite; }
+    .tick { transform-box: fill-box; transform-origin: center; animation: tick 3.5s ease-in-out infinite; }
+    @keyframes base { 0%, 14% { transform: translateX(-170px); opacity: 0 } 18% { opacity: 1 } 34%, 88% { transform: translateX(0); opacity: 1 } 96%, 100% { transform: translateX(0); opacity: 0 } }
+    @keyframes house {
+      0%, 100% { transform: translateY(-16px) rotate(-6deg) }
+      10% { transform: translateY(-16px) rotate(6deg) }
+      20% { transform: translateY(-16px) rotate(-6deg) }
+      30% { transform: translateY(-16px) rotate(4deg) }
+      36% { transform: translateY(-16px) rotate(0) } 46%, 88% { transform: translateY(0) rotate(0) }
+    }
+    @keyframes tick { 0%, 46% { opacity: 0; transform: scale(0.3) } 54% { opacity: 1; transform: scale(1.2) } 60%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.3) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- solid base slides in underneath -->
+  <g class="base">
+    <rect x="64" y="110" width="112" height="28" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/>
+    <path d="M101 112 V136 M139 112 V136" class="inks" stroke-width="3"/>
+  </g>
+  <!-- house wobbles, then rests firmly on the base -->
+  <g class="house">
+    <rect x="86" y="70" width="68" height="40" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M78 72 L120 36 L162 72 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="112" y="84" width="16" height="26" fill="#a0703c"/>
+  </g>
+  <!-- tick -->
+  <g class="tick">
+    <circle cx="196" cy="44" r="17" fill="#3fa66b"/>
+    <path d="M187 44 L194 51 L206 37" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

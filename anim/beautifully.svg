@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .bloom { transform-origin: 120px 58px; animation: bloom 3.5s ease-in-out infinite; }
+    .bud { transform-box: fill-box; transform-origin: center; opacity: 0; animation: bud 3.5s ease-in-out infinite; }
+    .s1, .s2, .s3 { transform-box: fill-box; transform-origin: center; }
+    .s1 { animation: s1 3.5s ease-in-out infinite; }
+    .s2 { animation: s2 3.5s ease-in-out infinite; }
+    .s3 { animation: s3 3.5s ease-in-out infinite; }
+    @keyframes bloom { 0%, 15% { transform: rotate(-60deg) scale(0.2) } 45%, 88% { transform: rotate(0) scale(1) } 100% { transform: rotate(-60deg) scale(0.2) } }
+    @keyframes bud { 0%, 15% { opacity: 1 } 30%, 92% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes s1 { 0%, 42% { opacity: 0; transform: scale(0) } 50% { opacity: 1; transform: scale(1.2) } 56%, 84% { opacity: 1; transform: scale(1) } 92%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes s2 { 0%, 48% { opacity: 0; transform: scale(0) } 56% { opacity: 1; transform: scale(1.2) } 62%, 84% { opacity: 1; transform: scale(1) } 92%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes s3 { 0%, 54% { opacity: 0; transform: scale(0) } 62% { opacity: 1; transform: scale(1.2) } 68%, 84% { opacity: 1; transform: scale(1) } 92%, 100% { opacity: 0; transform: scale(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- stem and leaves -->
+  <line x1="120" y1="140" x2="120" y2="64" stroke="#1f7a4d" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="104" cy="112" rx="15" ry="7" fill="#3fa66b" transform="rotate(-30 104 112)"/>
+  <ellipse cx="136" cy="100" rx="15" ry="7" fill="#3fa66b" transform="rotate(30 136 100)"/>
+  <!-- closed bud -->
+  <ellipse class="bud inks" cx="120" cy="58" rx="9" ry="13" fill="#3fa66b" stroke-width="4"/>
+  <!-- open flower -->
+  <g class="bloom">
+    <g fill="#d9534f" class="inks" stroke-width="4">
+      <circle cx="120" cy="36" r="14"/>
+      <circle cx="141" cy="51" r="14"/>
+      <circle cx="133" cy="76" r="14"/>
+      <circle cx="107" cy="76" r="14"/>
+      <circle cx="99" cy="51" r="14"/>
+    </g>
+    <circle cx="120" cy="58" r="12" fill="#f4c542" class="inks" stroke-width="4"/>
+  </g>
+  <!-- sparkles -->
+  <path class="s1" d="M64 44 L68 54 L78 58 L68 62 L64 72 L60 62 L50 58 L60 54 Z" fill="#f4c542"/>
+  <path class="s2" d="M176 30 L179 38 L187 41 L179 44 L176 52 L173 44 L165 41 L173 38 Z" fill="#f4c542"/>
+  <path class="s3" d="M180 82 L184 92 L194 96 L184 100 L180 110 L176 100 L166 96 L176 92 Z" fill="#f4c542"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .climb { animation: climb 4s ease-in-out infinite; }
+    .star { transform-box: fill-box; transform-origin: center; animation: star 4s ease-in-out infinite; }
+    @keyframes climb {
+      0%, 6% { transform: translate(-126px, 54px); opacity: 1 }
+      16%, 22% { transform: translate(-86px, 36px) }
+      32%, 38% { transform: translate(-46px, 18px) }
+      48%, 86% { transform: translate(0, 0); opacity: 1 }
+      92% { transform: translate(0, 0); opacity: 0 }
+      94% { transform: translate(-126px, 54px); opacity: 0 }
+      100% { transform: translate(-126px, 54px); opacity: 1 }
+    }
+    @keyframes star { 0%, 46%, 90%, 100% { transform: scale(1) rotate(0) } 56% { transform: scale(1.35) rotate(20deg) } 66% { transform: scale(1) rotate(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- staircase -->
+  <path d="M14 140 V124 H54 V106 H94 V88 H134 V70 H226 V140 Z" fill="#a0703c"/>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- goal star at the top -->
+  <path class="star" d="M210 25 L214 35 L224 35 L216 42 L219 52 L210 46 L201 52 L204 42 L196 35 L206 35 Z" fill="#f4c542" stroke="#f0a030" stroke-width="3" stroke-linejoin="round"/>
+  <!-- office worker with briefcase, drawn on the top step -->
+  <g class="climb">
+    <path class="inks" d="M154 60 V68 M166 60 V68" stroke-width="6" stroke-linecap="round"/>
+    <rect x="148" y="34" width="24" height="28" rx="8" fill="#4a90d9"/>
+    <path d="M157 34 L160 46 L163 34 Z" fill="#d9534f"/>
+    <circle cx="160" cy="24" r="10" fill="#f2c9a0"/>
+    <circle cx="164" cy="22" r="2" fill="#34423b"/>
+    <path d="M172 40 L178 52" stroke="#f2c9a0" stroke-width="5" stroke-linecap="round"/>
+    <rect x="172" y="51" width="16" height="12" rx="2" fill="#1f7a4d"/>
+  </g>
+</svg>

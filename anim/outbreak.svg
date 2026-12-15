@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    g, .bang { transform-box: fill-box; transform-origin: center bottom; }
+    .p1 { animation: p1 3.5s ease-out infinite; }
+    .p2 { animation: p2 3.5s ease-out infinite; }
+    .p3 { animation: p3 3.5s ease-out infinite; }
+    .p4 { animation: p4 3.5s ease-out infinite; }
+    .p5 { animation: p5 3.5s ease-out infinite; }
+    .p6 { animation: p6 3.5s ease-out infinite; }
+    .bang { animation: bang 3.5s ease-out infinite; }
+    @keyframes p1 { 0%, 28% { opacity: 0; transform: scale(0.2) } 33% { opacity: 1; transform: scale(1.15) } 37%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.2) } }
+    @keyframes p2 { 0%, 30% { opacity: 0; transform: scale(0.2) } 35% { opacity: 1; transform: scale(1.15) } 39%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.2) } }
+    @keyframes p3 { 0%, 32% { opacity: 0; transform: scale(0.2) } 37% { opacity: 1; transform: scale(1.15) } 41%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.2) } }
+    @keyframes p4 { 0%, 34% { opacity: 0; transform: scale(0.2) } 39% { opacity: 1; transform: scale(1.15) } 43%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.2) } }
+    @keyframes p5 { 0%, 36% { opacity: 0; transform: scale(0.2) } 41% { opacity: 1; transform: scale(1.15) } 45%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.2) } }
+    @keyframes p6 { 0%, 38% { opacity: 0; transform: scale(0.2) } 43% { opacity: 1; transform: scale(1.15) } 47%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.2) } }
+    @keyframes bang { 0%, 44% { opacity: 0; transform: scale(0.3) } 50% { opacity: 1; transform: scale(1.2) } 54%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.3) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- grassy field -->
+  <rect x="14" y="38" width="212" height="106" rx="16" fill="#3fa66b"/>
+  <!-- one creature at first -->
+  <g class="inks" fill="#f0a030" stroke-width="4" stroke-linejoin="round">
+    <path d="M108 109 L104 93 L117 104 Z M132 109 L136 93 L123 104 Z"/>
+    <ellipse cx="120" cy="118" rx="20" ry="16"/>
+    <path d="M113 116 h0 M127 116 h0" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- then suddenly lots more pop up -->
+  <g class="p1 inks" fill="#f0a030" stroke-width="4" stroke-linejoin="round">
+    <path d="M38 115 L34 99 L47 110 Z M62 115 L66 99 L53 110 Z"/>
+    <ellipse cx="50" cy="124" rx="20" ry="16"/>
+    <path d="M43 122 h0 M57 122 h0" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g class="p2 inks" fill="#f0a030" stroke-width="4" stroke-linejoin="round">
+    <path d="M178 115 L174 99 L187 110 Z M202 115 L206 99 L193 110 Z"/>
+    <ellipse cx="190" cy="124" rx="20" ry="16"/>
+    <path d="M183 122 h0 M197 122 h0" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g class="p3 inks" fill="#f0a030" stroke-width="4" stroke-linejoin="round">
+    <path d="M72 81 L68 65 L81 76 Z M96 81 L100 65 L87 76 Z"/>
+    <ellipse cx="84" cy="90" rx="20" ry="16"/>
+    <path d="M77 88 h0 M91 88 h0" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g class="p4 inks" fill="#f0a030" stroke-width="4" stroke-linejoin="round">
+    <path d="M144 81 L140 65 L153 76 Z M168 81 L172 65 L159 76 Z"/>
+    <ellipse cx="156" cy="90" rx="20" ry="16"/>
+    <path d="M149 88 h0 M163 88 h0" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g class="p5 inks" fill="#f0a030" stroke-width="4" stroke-linejoin="round">
+    <path d="M32 53 L28 37 L41 48 Z M56 53 L60 37 L47 48 Z"/>
+    <ellipse cx="44" cy="62" rx="20" ry="16"/>
+    <path d="M37 60 h0 M51 60 h0" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g class="p6 inks" fill="#f0a030" stroke-width="4" stroke-linejoin="round">
+    <path d="M184 53 L180 37 L193 48 Z M208 53 L212 37 L199 48 Z"/>
+    <ellipse cx="196" cy="62" rx="20" ry="16"/>
+    <path d="M189 60 h0 M203 60 h0" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- surprise mark -->
+  <path class="bang" d="M120 10 V22 M120 32 h0" stroke="#d9534f" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .soul { opacity: 0.9; transform: translateY(-58px); animation: soul 3.5s ease-in-out infinite; }
+    .glow { transform-box: fill-box; transform-origin: center; animation: glow 3.5s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.5s ease-in-out infinite; }
+    @keyframes soul { 0%, 10% { transform: translateY(0) } 45%, 82% { transform: translateY(-58px) } 100% { transform: translateY(0) } }
+    @keyframes glow { 0%, 20% { opacity: 0; transform: scale(0.5) } 48%, 82% { opacity: 0.5; transform: scale(1) } 100% { opacity: 0; transform: scale(0.5) } }
+    @keyframes spark { 0%, 40% { opacity: 0; transform: scale(0.3) } 55%, 82% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.3) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="30" y1="140" x2="210" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- glow behind the soul -->
+  <ellipse class="glow" cx="120" cy="50" rx="40" ry="40" fill="#f4c542" opacity="0.5"/>
+  <!-- the soul: a see-through copy that floats up out of the body -->
+  <g class="soul">
+    <path d="M104 132 V112 Q104 100 120 100 Q136 100 136 112 V132 L132 126 L128 132 L124 126 L120 132 L116 126 L112 132 L108 126 Z" fill="#ffffff" class="inks" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="120" cy="88" r="13" fill="#ffffff" class="inks" stroke-width="3"/>
+    <path d="M111 89 Q114.5 92 118 89 M122 89 Q125.5 92 129 89" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- calm person, sitting with eyes closed -->
+  <rect x="86" y="126" width="68" height="14" rx="7" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <rect x="104" y="100" width="32" height="32" rx="12" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <circle cx="120" cy="88" r="13" fill="#f2c9a0"/>
+  <path d="M111 89 Q114.5 92 118 89 M122 89 Q125.5 92 129 89" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <!-- sparkles -->
+  <g class="spark" fill="#f4c542">
+    <path d="M70 40 L74 50 L84 54 L74 58 L70 68 L66 58 L56 54 L66 50 Z"/>
+    <path d="M170 26 L173 33 L180 36 L173 39 L170 46 L167 39 L160 36 L167 33 Z"/>
+    <path d="M168 74 L170 79 L175 81 L170 83 L168 88 L166 83 L161 81 L166 79 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .mon { animation: mon 4s ease-in-out infinite; }
+    .shy { animation: shy 4s ease-in-out infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 4s ease-in-out infinite; }
+    @keyframes mon {
+      0%, 12% { transform: translate(70px, 0); opacity: 1 }
+      19% { transform: translate(52px, -14px) } 24% { transform: translate(36px, 0) }
+      31% { transform: translate(18px, -14px) } 36%, 86% { transform: translate(0, 0); opacity: 1 }
+      93% { transform: translate(0, 0); opacity: 0 } 94% { transform: translate(70px, 0); opacity: 0 }
+      100% { transform: translate(70px, 0); opacity: 1 }
+    }
+    @keyframes shy { 0%, 10% { opacity: 1 } 18%, 94% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes heart { 0%, 38% { opacity: 0; transform: translateY(10px) scale(0.3) } 46% { opacity: 1; transform: translateY(0) scale(1.2) } 52%, 86% { opacity: 1; transform: translateY(0) scale(1) } 94%, 100% { opacity: 0; transform: translateY(-6px) scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- person holding out a hand -->
+  <g class="inks" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M60 116 L56 138 M70 116 L74 138"/>
+    <path d="M76 90 L100 100"/>
+  </g>
+  <rect x="50" y="82" width="30" height="40" rx="10" fill="#4a90d9"/>
+  <circle cx="65" cy="66" r="15" fill="#f2c9a0"/>
+  <path d="M60 64 h0 M71 64 h0" stroke="#34423b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 72 Q65 76 70 72" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <!-- heart: now they are friends -->
+  <path class="heart" d="M108 50 C108 41 97 39 95 48 C93 39 82 41 82 50 C82 59 95 66 95 68 C95 66 108 59 108 50 Z" fill="#d9534f"/>
+  <!-- creature hops over to the person -->
+  <g class="mon">
+    <path d="M104 112 L100 94 L116 106 Z M140 112 L144 94 L128 106 Z" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="122" cy="122" rx="24" ry="18" fill="#3fa66b" class="inks" stroke-width="4"/>
+    <path d="M114 118 h0 M130 118 h0" stroke="#34423b" stroke-width="6" stroke-linecap="round"/>
+    <path class="shy" d="M150 92 Q156 98 150 104" fill="none" stroke="#4a90d9" stroke-width="4" stroke-linecap="round" opacity="0"/>
+  </g>
+</svg>

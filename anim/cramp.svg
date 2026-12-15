@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .wl { animation: wl 3.5s ease-in-out infinite; }
+    .wr { animation: wr 3.5s ease-in-out infinite; }
+    .roof { transform-box: fill-box; transform-origin: center; animation: roof 3.5s ease-in-out infinite; }
+    .wide { animation: wide 3.5s ease-in-out infinite; opacity: 0; }
+    .tight { animation: tight 3.5s ease-in-out infinite; }
+    .bump { animation: bump 3.5s ease-in-out infinite; }
+    @keyframes wl { 0%, 15%, 100% { transform: translateX(-52px) } 45%, 85% { transform: translateX(0) } }
+    @keyframes wr { 0%, 15%, 100% { transform: translateX(52px) } 45%, 85% { transform: translateX(0) } }
+    @keyframes roof { 0%, 15%, 100% { transform: translateY(-26px) scaleX(2.2) } 45%, 85% { transform: translateY(0) scaleX(1) } }
+    @keyframes wide { 0%, 18%, 100% { opacity: 1 } 28%, 90% { opacity: 0 } }
+    @keyframes tight { 0%, 18%, 100% { opacity: 0 } 28%, 90% { opacity: 1 } }
+    @keyframes bump { 0%, 44% { opacity: 0 } 50%, 85% { opacity: 1 } 92%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- walls and ceiling, closing in -->
+  <rect class="wl" x="76" y="50" width="10" height="90" fill="#a0703c"/>
+  <rect class="wr" x="154" y="50" width="10" height="90" fill="#a0703c"/>
+  <rect class="roof" x="76" y="44" width="88" height="10" fill="#a0703c"/>
+  <!-- person -->
+  <circle cx="120" cy="72" r="13" fill="#f2c9a0"/>
+  <g class="wide">
+    <circle cx="114" cy="70" r="2.5" fill="#34423b"/>
+    <circle cx="126" cy="70" r="2.5" fill="#34423b"/>
+    <path stroke="#34423b" d="M114 77 Q120 82 126 77" fill="none" stroke-width="3" stroke-linecap="round"/>
+    <path class="inks" d="M108 96 L84 80 M132 96 L156 80" fill="none" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g class="tight">
+    <path stroke="#34423b" d="M111 67 L116 70 L111 73 M129 67 L124 70 L129 73" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path stroke="#34423b" d="M114 79 L117 77 L120 79 L123 77 L126 79" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="inks" d="M106 96 L92 108 L104 120 M134 96 L148 108 L136 120" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="104" y="88" width="32" height="40" rx="10" fill="#4a90d9"/>
+  <path class="inks" d="M112 128 V138 M128 128 V138" stroke-width="6" stroke-linecap="round"/>
+  <!-- squeeze marks -->
+  <g class="bump inks" stroke-width="3" stroke-linecap="round">
+    <path d="M100 52 L96 46 M140 52 L144 46"/>
+  </g>
+</svg>

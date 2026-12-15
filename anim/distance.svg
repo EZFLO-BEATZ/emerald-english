@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: bar 3.5s ease-in-out infinite; }
+    .endL { animation: endL 3.5s ease-in-out infinite; }
+    .endR { animation: endR 3.5s ease-in-out infinite; }
+    @keyframes bar { 0%, 12%, 100% { transform: scaleX(0); opacity: 1 } 50%, 86% { transform: scaleX(1); opacity: 1 } 95% { transform: scaleX(1); opacity: 0 } }
+    @keyframes endL { 0%, 100% { opacity: 0 } 8%, 86% { opacity: 1 } 95% { opacity: 0 } }
+    @keyframes endR { 0%, 46%, 100% { opacity: 0 } 52%, 86% { opacity: 1 } 95% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- water -->
+  <rect x="60" y="112" width="120" height="30" fill="#a9d4f5"/>
+  <path d="M68 122 Q78 116 88 122 T108 122 M132 132 Q142 126 152 132 T172 132" fill="none" stroke="#4a90d9" stroke-width="4" stroke-linecap="round"/>
+  <!-- banks -->
+  <rect x="12" y="108" width="52" height="34" rx="4" fill="#3fa66b" class="inks" stroke-width="4"/>
+  <rect x="176" y="108" width="52" height="34" rx="4" fill="#3fa66b" class="inks" stroke-width="4"/>
+  <!-- person on the near bank -->
+  <path d="M30 108 V96 M42 108 V96" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <rect x="26" y="70" width="20" height="30" rx="8" fill="#d9534f"/>
+  <circle cx="36" cy="58" r="11" fill="#f2c9a0"/>
+  <circle cx="41" cy="56" r="2.5" class="ink"/>
+  <!-- flag on the far bank -->
+  <line x1="204" y1="108" x2="204" y2="62" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <path d="M206 62 L226 70 L206 78 Z" fill="#f0a030"/>
+  <!-- measuring arrow -->
+  <g class="endL inks" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M60 38 V62 M72 40 L62 50 L72 60"/>
+  </g>
+  <rect class="bar ink" x="62" y="47.5" width="116" height="5" rx="2.5"/>
+  <g class="endR inks" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M180 38 V62 M168 40 L178 50 L168 60"/>
+  </g>
+</svg>

@@ -15,9 +15,9 @@
   <rect x="48" y="96" width="48" height="44" rx="16" fill="#4a90d9" class="inks" stroke-width="4"/>
   <g class="head">
     <circle cx="72" cy="70" r="22" fill="#f2c9a0" class="inks" stroke-width="4"/>
-    <circle cx="70" cy="66" r="3.5" class="ink"/>
-    <circle cx="84" cy="66" r="3.5" class="ink"/>
-    <path d="M70 77 Q78 85 86 77" fill="none" class="inks" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="70" cy="66" r="3.5" fill="#34423b"/>
+    <circle cx="84" cy="66" r="3.5" fill="#34423b"/>
+    <path d="M70 77 Q78 85 86 77" fill="none" stroke="#34423b" stroke-width="4" stroke-linecap="round"/>
   </g>
   <!-- tick -->
   <g class="tick">

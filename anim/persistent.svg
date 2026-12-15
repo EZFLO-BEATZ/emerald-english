@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .jump { animation: jump 4s ease-in-out infinite; }
+    .apple { transform: translateY(30px); animation: apple 4s ease-in-out infinite; }
+    .tick { animation: tick 4s ease-in-out infinite; }
+    @keyframes jump {
+      0%, 4%, 18%, 22%, 36%, 40%, 100% { transform: translateY(0) }
+      11%, 29% { transform: translateY(-16px) }
+      48% { transform: translateY(-30px) }
+      56% { transform: translateY(0) }
+    }
+    @keyframes apple {
+      0%, 48% { transform: translateY(0); opacity: 1 }
+      56%, 86% { transform: translateY(30px); opacity: 1 }
+      91% { transform: translateY(30px); opacity: 0 }
+      92% { transform: translateY(0); opacity: 0 }
+      100% { transform: translateY(0); opacity: 1 }
+    }
+    @keyframes tick { 0%, 54% { opacity: 0 } 60%, 86% { opacity: 1 } 92%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- tree -->
+  <rect x="170" y="64" width="14" height="76" rx="3" fill="#a0703c"/>
+  <circle cx="178" cy="44" r="32" fill="#3fa66b"/>
+  <!-- apple -->
+  <g class="apple">
+    <line x1="146" y1="52" x2="148" y2="45" stroke="#a0703c" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="146" cy="60" r="9" fill="#d9534f"/>
+  </g>
+  <!-- person reaching up, jumping again and again -->
+  <g class="jump">
+    <path d="M122 130 V140 M132 130 V140 M134 112 L146 96" class="inks" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <rect x="114" y="104" width="26" height="30" rx="9" fill="#4a90d9"/>
+    <circle cx="126" cy="92" r="12" fill="#f2c9a0"/>
+    <circle cx="131" cy="89" r="2.5" class="ink"/>
+  </g>
+  <!-- success -->
+  <path class="tick" d="M48 68 L60 80 L82 54" fill="none" stroke="#3fa66b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

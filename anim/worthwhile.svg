@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .shovel { transform-origin: 76px 96px; animation: shovel 4s ease-in-out infinite; }
+    .clods { animation: clods 4s ease-out infinite; }
+    .sweat { animation: sweat 4s ease-in-out infinite; }
+    .chest { animation: chest 4s ease-in-out infinite; }
+    .shine { transform-box: fill-box; transform-origin: center; animation: shine 4s ease-in-out infinite; }
+    .hop { animation: hop 4s ease-in-out infinite; }
+    @keyframes shovel { 0%, 16%, 32%, 100% { transform: rotate(0) } 8%, 24% { transform: rotate(22deg) } }
+    @keyframes clods {
+      0%, 6%, 22% { opacity: 0; transform: translate(0, 10px) }
+      10%, 26% { opacity: 1; transform: translate(0, 0) }
+      16%, 32%, 100% { opacity: 0; transform: translate(-16px, -6px) }
+    }
+    @keyframes sweat { 0%, 30% { opacity: 1; transform: translateY(0) } 40%, 92% { opacity: 0; transform: translateY(8px) } 100% { opacity: 1; transform: translateY(0) } }
+    @keyframes chest { 0%, 34% { transform: translateY(50px) } 48%, 84% { transform: translateY(0) } 96%, 100% { transform: translateY(50px) } }
+    @keyframes shine { 0%, 46% { opacity: 0; transform: scale(0.3) } 56%, 84% { opacity: 1; transform: scale(1) } 92%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes hop { 0%, 50%, 64%, 100% { transform: translateY(0) } 57% { transform: translateY(-10px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- treasure chest rising out of the ground -->
+  <g class="chest">
+    <path d="M128 86 L134 74 L170 74 L176 86 Z" fill="#a0703c" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="142" cy="88" r="7" fill="#f4c542" stroke="#f0a030" stroke-width="2"/>
+    <circle cx="160" cy="88" r="7" fill="#f4c542" stroke="#f0a030" stroke-width="2"/>
+    <rect x="128" y="92" width="48" height="28" rx="4" fill="#f0a030" class="inks" stroke-width="4"/>
+    <rect x="148" y="98" width="8" height="10" rx="2" fill="#f4c542"/>
+  </g>
+  <!-- dirt -->
+  <rect x="14" y="120" width="212" height="44" rx="4" fill="#a0703c"/>
+  <line x1="14" y1="120" x2="226" y2="120" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- sparkles -->
+  <path class="shine" d="M118 52 L121 62 L130 65 L121 68 L118 78 L115 68 L106 65 L115 62 Z" fill="#f4c542"/>
+  <path class="shine" d="M188 48 L190 56 L198 58 L190 60 L188 68 L186 60 L178 58 L186 56 Z" fill="#f4c542"/>
+  <!-- digger -->
+  <g class="hop">
+    <circle class="sweat" cx="34" cy="62" r="4" fill="#4a90d9"/>
+    <path d="M46 112 V120 M58 112 V120" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <rect x="40" y="82" width="24" height="32" rx="9" fill="#3fa66b"/>
+    <circle cx="52" cy="70" r="12" fill="#f2c9a0"/>
+    <circle cx="57" cy="68" r="2.5" class="ink"/>
+    <g class="shovel">
+      <line x1="62" y1="90" x2="100" y2="116" stroke="#a0703c" stroke-width="5" stroke-linecap="round"/>
+      <path d="M96 110 L110 120 L104 128 L92 120 Z" fill="#9aa5a0" class="inks" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M58 92 L72 98" class="inks" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- flying dirt -->
+  <g class="clods" fill="#a0703c">
+    <circle cx="98" cy="104" r="4"/>
+    <circle cx="108" cy="98" r="3"/>
+  </g>
+</svg>

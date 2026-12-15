@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .mt { transform-box: fill-box; transform-origin: center bottom; animation: mt 3.5s ease-in-out infinite; }
+    .look { transform-origin: 44px 112px; transform: rotate(-14deg); animation: look 3.5s ease-in-out infinite; }
+    .wow { transform-box: fill-box; transform-origin: center bottom; animation: wow 3.5s ease-in-out infinite; }
+    @keyframes mt { 0%, 8%, 100% { transform: scaleY(0.36) } 60%, 86% { transform: scaleY(1) } }
+    @keyframes look { 0%, 8%, 100% { transform: rotate(0) } 60%, 86% { transform: rotate(-14deg) } }
+    @keyframes wow { 0%, 52% { opacity: 0; transform: scale(0.4) } 62%, 86% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(0.4) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- huge mountain -->
+  <g class="mt">
+    <path d="M100 138 L166 14 L226 138 Z" fill="#1f7a4d" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M150 44 L166 14 L182 44 L174 40 L166 48 L158 40 Z" fill="#ffffff" class="inks" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <!-- normal tree for size -->
+  <rect x="80" y="116" width="6" height="22" fill="#a0703c"/>
+  <circle cx="83" cy="108" r="13" fill="#3fa66b" class="inks" stroke-width="4"/>
+  <!-- small person looking up -->
+  <rect x="34" y="112" width="20" height="26" rx="8" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <g class="look">
+    <circle cx="44" cy="98" r="11" fill="#f2c9a0" class="inks" stroke-width="3"/>
+    <circle cx="49" cy="94" r="2.5" class="ink"/>
+    <circle cx="48" cy="103" r="2.5" class="ink"/>
+  </g>
+  <g class="wow inks" stroke-linecap="round">
+    <path d="M44 52 V70 M44 80 V81" stroke-width="6"/>
+    <path d="M28 60 V74 M28 82 V83" stroke-width="5"/>
+  </g>
+</svg>

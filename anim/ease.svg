@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .arm { transform-origin: 114px 92px; animation: arm 3s ease-in-out infinite; }
+    .bar { animation: bar 3s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3s ease-in-out infinite; }
+    @keyframes arm { 0%, 6%, 100% { transform: scale(0.6) } 28%, 82% { transform: scale(1) } }
+    @keyframes bar { 0%, 6%, 100% { transform: translate(-6.4px, 25.6px) } 28%, 82% { transform: translate(0, 0) } }
+    @keyframes spark { 0%, 28% { opacity: 0; transform: scale(0.3) } 40%, 80% { opacity: 1; transform: scale(1) } 92%, 100% { opacity: 0; transform: scale(0.3) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- relaxed lifter: hand on hip, happy closed eyes -->
+  <g class="inks" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M108 116 L98 138 M108 116 L118 138"/>
+    <path d="M103 94 L88 104 L101 112"/>
+    <line class="arm" x1="114" y1="92" x2="130" y2="28"/>
+  </g>
+  <line x1="108" y1="92" x2="108" y2="112" stroke="#4a90d9" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="108" cy="72" r="12" fill="#f2c9a0"/>
+  <path d="M101 70 Q104 66 107 70 M110 70 Q113 66 116 70 M103 76 Q109 82 115 76" fill="none" class="inks" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- big heavy barbell -->
+  <g class="bar">
+    <line x1="70" y1="28" x2="190" y2="28" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <rect x="66" y="10" width="16" height="36" rx="4" fill="#d9534f" class="inks" stroke-width="4"/>
+    <rect x="178" y="10" width="16" height="36" rx="4" fill="#d9534f" class="inks" stroke-width="4"/>
+    <rect x="52" y="16" width="12" height="24" rx="3" fill="#d9534f" class="inks" stroke-width="4"/>
+    <rect x="196" y="16" width="12" height="24" rx="3" fill="#d9534f" class="inks" stroke-width="4"/>
+  </g>
+  <path class="spark" d="M160 70 L164 80 L174 84 L164 88 L160 98 L156 88 L146 84 L156 80 Z" fill="#f4c542"/>
+</svg>

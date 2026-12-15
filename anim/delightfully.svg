@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .fork { animation: fork 3.5s ease-in-out infinite; }
+    .bite { opacity: 0; animation: bite 3.5s ease-in-out infinite; }
+    .open { opacity: 0; animation: open 3.5s ease-in-out infinite; }
+    .yum { animation: yum 3.5s ease-in-out infinite; }
+    .dots { opacity: 0; animation: dots 3.5s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.5s ease-in-out infinite; }
+    @keyframes fork { 0%, 8%, 100% { transform: translate(0, 0) } 26%, 38% { transform: translate(-82px, -24px) } 54%, 92% { transform: translate(0, 0) } }
+    @keyframes bite { 0%, 28%, 100% { opacity: 1 } 32%, 90% { opacity: 0 } }
+    @keyframes open { 0%, 26%, 46%, 100% { opacity: 0 } 30%, 40% { opacity: 1 } }
+    @keyframes yum { 0%, 36%, 100% { opacity: 0 } 44%, 92% { opacity: 1 } }
+    @keyframes dots { 0%, 36%, 100% { opacity: 1 } 44%, 92% { opacity: 0 } }
+    @keyframes spark { 0%, 40%, 100% { opacity: 0; transform: scale(0.3) rotate(0) } 54%, 88% { opacity: 1; transform: scale(1) rotate(45deg) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- table and cake -->
+  <line x1="120" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="184" cy="136" rx="36" ry="5" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M160 132 V110 L208 98 V132 Z" fill="#f4c542" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M160 110 L208 98 V108 L160 120 Z" fill="#ffffff" class="inks" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="196" cy="94" r="6" fill="#d9534f"/>
+  <!-- person -->
+  <rect x="30" y="96" width="48" height="44" rx="14" fill="#4a90d9"/>
+  <circle cx="58" cy="66" r="26" fill="#f2c9a0"/>
+  <g class="dots">
+    <circle cx="52" cy="58" r="3" class="ink"/>
+    <circle cx="70" cy="58" r="3" class="ink"/>
+  </g>
+  <g class="yum inks" fill="none" stroke-width="3.5" stroke-linecap="round">
+    <path d="M46 60 Q52 53 58 60"/>
+    <path d="M64 60 Q70 53 76 60"/>
+    <path d="M64 76 Q72 82 79 74"/>
+  </g>
+  <circle class="yum" cx="48" cy="72" r="5" fill="#d9534f" opacity="0.5"/>
+  <circle class="open ink" cx="74" cy="76" r="4"/>
+  <!-- fork with bite -->
+  <g class="fork">
+    <line x1="160" y1="98" x2="172" y2="90" class="inks" stroke-width="9" stroke-linecap="round"/>
+    <line x1="172" y1="90" x2="204" y2="68" class="inks" stroke-width="5" stroke-linecap="round"/>
+    <rect class="bite inks" x="148" y="94" width="12" height="12" rx="2" fill="#f4c542" stroke-width="3"/>
+  </g>
+  <!-- sparkles -->
+  <g class="spark" fill="#f0a030">
+    <path d="M102 28 L106 38 L116 42 L106 46 L102 56 L98 46 L88 42 L98 38 Z"/>
+  </g>
+  <path class="spark" d="M20 30 L23 37 L30 40 L23 43 L20 50 L17 43 L10 40 L17 37 Z" fill="#f4c542"/>
+</svg>

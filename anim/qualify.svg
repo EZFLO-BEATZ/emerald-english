@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .kid { animation: kid 3.5s ease-in-out infinite; }
+    .bar { animation: bar 3.5s ease-in-out infinite; }
+    .gate { transform-origin: 162px 100px; transform: rotate(-80deg); animation: gate 3.5s ease-in-out infinite; }
+    .tick { transform-box: fill-box; transform-origin: center; animation: tick 3.5s ease-in-out infinite; }
+    @keyframes kid { 0%, 4% { transform: translateX(-80px); opacity: 1 } 30%, 88% { transform: translateX(0); opacity: 1 } 95% { transform: translateX(0); opacity: 0 } 96% { transform: translateX(-80px); opacity: 0 } 100% { transform: translateX(-80px); opacity: 1 } }
+    @keyframes bar { 0%, 34% { stroke: #9aa5a0 } 40%, 90% { stroke: #3fa66b } 100% { stroke: #9aa5a0 } }
+    @keyframes gate { 0%, 44% { transform: rotate(0) } 56%, 86% { transform: rotate(-80deg) } 96%, 100% { transform: rotate(0) } }
+    @keyframes tick { 0%, 38% { opacity: 0; transform: scale(0.3) } 46% { opacity: 1; transform: scale(1.2) } 52%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.3) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- measuring post with the "tall enough" arm -->
+  <line x1="162" y1="40" x2="162" y2="140" stroke="#a0703c" stroke-width="8" stroke-linecap="round"/>
+  <line class="bar" x1="110" y1="58" x2="160" y2="58" stroke="#3fa66b" stroke-width="6" stroke-linecap="round"/>
+  <!-- gate that opens -->
+  <g class="gate">
+    <rect x="162" y="95" width="60" height="10" rx="5" fill="#d9534f"/>
+    <rect x="186" y="95" width="12" height="10" fill="#ffffff"/>
+  </g>
+  <!-- tick -->
+  <g class="tick">
+    <circle cx="196" cy="40" r="17" fill="#3fa66b"/>
+    <path d="M187 40 L194 47 L206 33" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- kid walks up and just reaches the line -->
+  <g class="kid">
+    <g class="inks" stroke-width="6" stroke-linecap="round" fill="none">
+      <path d="M128 116 L122 138 M136 116 L142 138"/>
+      <path d="M122 92 L112 110 M142 92 L152 110"/>
+    </g>
+    <rect x="118" y="84" width="28" height="36" rx="10" fill="#4a90d9"/>
+    <circle cx="132" cy="72" r="13" fill="#f2c9a0"/>
+    <path d="M127 70 h0 M137 70 h0" stroke="#34423b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .boat { transform-origin: 52px 124px; animation: boat 3.5s ease-in-out infinite; }
+    .wave { animation: wave 3.5s ease-in-out infinite; }
+    .ok { transform-box: fill-box; transform-origin: center; animation: ok 3.5s ease-in-out infinite; }
+    @keyframes boat { 0%, 100% { transform: rotate(0) } 12% { transform: rotate(-24deg) } 30% { transform: rotate(22deg) } 48% { transform: rotate(-24deg) } 66% { transform: rotate(22deg) } 84% { transform: rotate(-20deg) } }
+    @keyframes wave { 0%, 36%, 72%, 100% { transform: translateY(0) } 18%, 54%, 86% { transform: translateY(-8px) } }
+    @keyframes ok { 0%, 40%, 100% { opacity: 0; transform: scale(0.3) } 52%, 90% { opacity: 1; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- water -->
+  <rect x="14" y="118" width="212" height="26" rx="6" fill="#a9d4f5"/>
+  <!-- small boat tossed around -->
+  <g class="boat">
+    <line x1="52" y1="116" x2="52" y2="80" class="inks" stroke-width="4" stroke-linecap="round"/>
+    <path d="M55 84 L76 110 H55 Z" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M26 116 H78 L70 130 H34 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <!-- trusty creature carrying a rider, steady -->
+  <path d="M138 92 L134 72 L150 86 Z M194 92 L198 72 L182 86 Z" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="166" cy="116" rx="44" ry="28" fill="#3fa66b" class="inks" stroke-width="4"/>
+  <circle cx="188" cy="110" r="4" class="ink"/>
+  <path d="M182 122 Q190 128 198 122" fill="none" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <path d="M158 88 L172 82 M156 96 L148 108" class="inks" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <rect x="148" y="66" width="20" height="30" rx="8" fill="#d9534f"/>
+  <circle cx="158" cy="54" r="11" fill="#f2c9a0"/>
+  <circle cx="163" cy="52" r="2.5" class="ink"/>
+  <path d="M157 59 Q161 62 165 59" fill="none" class="inks" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- waves in front -->
+  <path class="wave" d="M14 130 Q30 118 46 130 T78 130 T110 130 T142 130 T174 130 T206 130 T226 128" fill="none" stroke="#4a90d9" stroke-width="5" stroke-linecap="round"/>
+  <!-- check -->
+  <g class="ok">
+    <circle cx="206" cy="38" r="18" fill="#3fa66b"/>
+    <path d="M197 38 L204 45 L215 31" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

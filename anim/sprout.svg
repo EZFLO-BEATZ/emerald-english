@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .rain { opacity: 0; animation: rain 3.5s ease-in infinite; }
+    .stem { transform-box: fill-box; transform-origin: center bottom; animation: stem 3.5s ease-out infinite; }
+    .leafL { transform-origin: 120px 74px; animation: leafL 3.5s ease-out infinite; }
+    .leafR { transform-origin: 120px 74px; animation: leafR 3.5s ease-out infinite; }
+    @keyframes rain { 0%, 4% { transform: translateY(0); opacity: 1 } 22% { transform: translateY(30px); opacity: 1 } 26%, 100% { transform: translateY(34px); opacity: 0 } }
+    @keyframes stem { 0%, 26% { transform: scaleY(0) } 46%, 90% { transform: scaleY(1) } 100% { transform: scaleY(0) } }
+    @keyframes leafL { 0%, 44% { transform: scale(0) rotate(40deg) } 58%, 88% { transform: scale(1) rotate(0) } 96%, 100% { transform: scale(0) rotate(40deg) } }
+    @keyframes leafR { 0%, 44% { transform: scale(0) rotate(-40deg) } 58%, 88% { transform: scale(1) rotate(0) } 96%, 100% { transform: scale(0) rotate(-40deg) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- rain drops -->
+  <g class="rain" fill="#4a90d9">
+    <path d="M84 20 Q78 30 84 34 Q90 30 84 20 Z"/>
+    <path d="M150 28 Q144 38 150 42 Q156 38 150 28 Z"/>
+    <path d="M116 12 Q110 22 116 26 Q122 22 116 12 Z"/>
+  </g>
+  <!-- stem and leaves -->
+  <line class="stem" x1="120" y1="124" x2="120" y2="74" stroke="#3fa66b" stroke-width="7" stroke-linecap="round"/>
+  <path class="leafL" d="M120 74 Q96 50 76 62 Q96 86 120 74 Z" fill="#3fa66b"/>
+  <path class="leafR" d="M120 74 Q144 50 164 62 Q144 86 120 74 Z" fill="#1f7a4d"/>
+  <!-- soil -->
+  <path d="M30 140 Q120 100 210 140 Z" fill="#a0703c"/>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- seed in the soil -->
+  <ellipse cx="120" cy="128" rx="13" ry="8" fill="#f4c542" class="inks" stroke-width="3"/>
+</svg>

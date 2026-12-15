@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .fist { animation: fist 3s ease-in-out infinite; }
+    .c1, .c2, .c3, .boom { transform-box: fill-box; transform-origin: center; }
+    .c1 { transform: translate(-4px, -16px) rotate(-16deg); animation: c1 3s ease-out infinite; }
+    .c2 { transform: translate(24px, -24px) rotate(22deg); animation: c2 3s ease-out infinite; }
+    .c3 { transform: translate(26px, 6px) rotate(14deg); animation: c3 3s ease-out infinite; }
+    .boom { animation: boom 3s ease-out infinite; }
+    @keyframes fist { 0%, 20%, 92%, 100% { transform: translateX(-40px) } 34%, 70% { transform: translateX(0) } }
+    @keyframes c1 { 0%, 34%, 100% { transform: none; opacity: 1 } 46%, 78% { transform: translate(-4px, -16px) rotate(-16deg); opacity: 1 } 86% { transform: translate(-4px, -16px) rotate(-16deg); opacity: 0 } 88% { transform: none; opacity: 0 } }
+    @keyframes c2 { 0%, 34%, 100% { transform: none; opacity: 1 } 46%, 78% { transform: translate(24px, -24px) rotate(22deg); opacity: 1 } 86% { transform: translate(24px, -24px) rotate(22deg); opacity: 0 } 88% { transform: none; opacity: 0 } }
+    @keyframes c3 { 0%, 34%, 100% { transform: none; opacity: 1 } 46%, 78% { transform: translate(26px, 6px) rotate(14deg); opacity: 1 } 86% { transform: translate(26px, 6px) rotate(14deg); opacity: 0 } 88% { transform: none; opacity: 0 } }
+    @keyframes boom { 0%, 32% { opacity: 0; transform: scale(0.3) } 38% { opacity: 1; transform: scale(1.2) } 50%, 66% { opacity: 1; transform: scale(1) } 76%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- rock in three chunks -->
+  <g fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round">
+    <path class="c1" d="M112 138 L116 102 L134 78 L150 77 L150 110 L138 138 Z"/>
+    <path class="c2" d="M150 77 L166 76 L186 96 L188 112 L150 110 Z"/>
+    <path class="c3" d="M138 138 L150 110 L188 112 L190 138 Z"/>
+  </g>
+  <!-- impact burst -->
+  <path class="boom" d="M110 88 L114 100 L126 96 L118 107 L126 118 L114 114 L110 126 L106 114 L94 118 L102 107 L94 96 L106 100 Z" fill="#f4c542" stroke="#f0a030" stroke-width="3" stroke-linejoin="round"/>
+  <!-- arm and fist -->
+  <g class="fist">
+    <rect x="12" y="98" width="54" height="22" rx="6" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <rect x="62" y="92" width="40" height="34" rx="11" fill="#f2c9a0" class="inks" stroke-width="4"/>
+    <path d="M86 103 H100 M86 115 H100" class="inks" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

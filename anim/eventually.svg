@@ -36,7 +36,7 @@
   <g class="climb">
     <path d="M188 50 L186 38 L196 46 Z M208 50 L210 38 L200 46 Z" fill="#3fa66b"/>
     <ellipse cx="198" cy="56" rx="15" ry="12" fill="#3fa66b"/>
-    <circle cx="194" cy="53" r="2.5" class="ink"/>
-    <circle cx="204" cy="53" r="2.5" class="ink"/>
+    <circle cx="194" cy="53" r="2.5" fill="#34423b"/>
+    <circle cx="204" cy="53" r="2.5" fill="#34423b"/>
   </g>
 </svg>

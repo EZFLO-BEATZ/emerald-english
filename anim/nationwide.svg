@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    circle { transform-box: fill-box; transform-origin: center; }
+    .d1 { animation: d1 3.5s ease-out infinite; }
+    .d2 { animation: d2 3.5s ease-out infinite; }
+    .d3 { animation: d3 3.5s ease-out infinite; }
+    .d4 { animation: d4 3.5s ease-out infinite; }
+    .d5 { animation: d5 3.5s ease-out infinite; }
+    .d6 { animation: d6 3.5s ease-out infinite; }
+    .d7 { animation: d7 3.5s ease-out infinite; }
+    .d8 { animation: d8 3.5s ease-out infinite; }
+    .d9 { animation: d9 3.5s ease-out infinite; }
+    .d10 { animation: d10 3.5s ease-out infinite; }
+    @keyframes d1 { 0%, 16% { opacity: 0; transform: scale(0) } 21% { opacity: 1; transform: scale(1.4) } 25%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d2 { 0%, 20% { opacity: 0; transform: scale(0) } 25% { opacity: 1; transform: scale(1.4) } 29%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d3 { 0%, 24% { opacity: 0; transform: scale(0) } 29% { opacity: 1; transform: scale(1.4) } 33%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d4 { 0%, 28% { opacity: 0; transform: scale(0) } 33% { opacity: 1; transform: scale(1.4) } 37%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d5 { 0%, 32% { opacity: 0; transform: scale(0) } 37% { opacity: 1; transform: scale(1.4) } 41%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d6 { 0%, 36% { opacity: 0; transform: scale(0) } 41% { opacity: 1; transform: scale(1.4) } 45%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d7 { 0%, 40% { opacity: 0; transform: scale(0) } 45% { opacity: 1; transform: scale(1.4) } 49%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d8 { 0%, 44% { opacity: 0; transform: scale(0) } 49% { opacity: 1; transform: scale(1.4) } 53%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d9 { 0%, 48% { opacity: 0; transform: scale(0) } 53% { opacity: 1; transform: scale(1.4) } 57%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes d10 { 0%, 52% { opacity: 0; transform: scale(0) } 57% { opacity: 1; transform: scale(1.4) } 61%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- sea -->
+  <rect x="40" y="10" width="160" height="142" rx="20" fill="#a9d4f5"/>
+  <!-- the country (Taiwan-like island) -->
+  <path d="M146 16 C156 12 168 18 170 28 C172 50 162 80 150 106 C142 124 132 138 124 146 C118 138 106 120 98 100 C92 84 96 66 108 50 C118 36 132 20 146 16 Z" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <!-- shops spread over the whole country -->
+  <circle cx="152" cy="28" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d1" cx="134" cy="40" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d2" cx="158" cy="46" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d3" cx="118" cy="62" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d4" cx="142" cy="62" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d5" cx="108" cy="84" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d6" cx="130" cy="84" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d7" cx="152" cy="84" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d8" cx="116" cy="106" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d9" cx="138" cy="106" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+  <circle class="d10" cx="126" cy="128" r="7" fill="#d9534f" stroke="#ffffff" stroke-width="3"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .hand { animation: hand 3.5s ease-in-out infinite; }
+    .no { transform-box: fill-box; transform-origin: center; animation: no 3.5s ease-in-out infinite; }
+    .berries { animation: bob 3.5s ease-in-out infinite; }
+    @keyframes hand { 0%, 8% { transform: translateX(0) } 34%, 44% { transform: translateX(-58px) } 66%, 100% { transform: translateX(0) } }
+    @keyframes no { 0%, 40% { opacity: 0; transform: scale(0.4) } 50%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(0.4) } }
+    @keyframes bob { 0%, 62%, 100% { transform: translateY(0) } 68% { transform: translateY(-4px) } 74% { transform: translateY(0) } 80% { transform: translateY(-2px) } 86% { transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- berry bush, berries stay on it -->
+  <g>
+    <path d="M30 140 Q20 112 40 100 Q40 74 66 72 Q80 50 104 62 Q130 56 138 82 Q160 92 150 118 Q156 132 150 140 Z" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <g class="berries inks" fill="#d9534f" stroke-width="3">
+      <circle cx="62" cy="94" r="9"/>
+      <circle cx="96" cy="80" r="9"/>
+      <circle cx="122" cy="100" r="9"/>
+      <circle cx="80" cy="118" r="9"/>
+      <circle cx="132" cy="124" r="9"/>
+    </g>
+  </g>
+  <!-- empty basket -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M176 116 Q198 92 220 116" fill="none" stroke="#a0703c" stroke-width="5"/>
+    <path d="M168 116 H228 L220 140 H176 Z" fill="#a0703c" class="inks" stroke-width="4"/>
+  </g>
+  <!-- hand reaches, then pulls back empty -->
+  <g class="hand">
+    <rect x="198" y="56" width="42" height="26" rx="8" fill="#4a90d9"/>
+    <rect x="172" y="58" width="30" height="22" rx="10" fill="#f2c9a0"/>
+    <rect x="162" y="60" width="16" height="9" rx="4.5" fill="#f2c9a0"/>
+  </g>
+  <!-- no-picking mark -->
+  <path class="no" d="M108 32 L124 48 M124 32 L108 48" fill="none" stroke="#d9534f" stroke-width="6" stroke-linecap="round"/>
+</svg>

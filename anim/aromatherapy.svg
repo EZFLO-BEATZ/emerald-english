@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .drop { opacity: 0; animation: drop 3.5s ease-in infinite; }
+    .mist { animation: mist 3.5s ease-in-out infinite; }
+    .tense { opacity: 0; animation: tense 3.5s ease-in-out infinite; }
+    .calm { animation: calm 3.5s ease-in-out infinite; }
+    @keyframes drop { 0%, 4% { opacity: 0; transform: translateY(0) } 6% { opacity: 1; transform: translateY(0) } 20% { opacity: 1; transform: translateY(38px) } 22%, 100% { opacity: 0; transform: translateY(38px) } }
+    @keyframes mist { 0%, 18% { opacity: 0; transform: translate(-62px, 30px) } 28% { opacity: 1; transform: translate(-56px, 14px) } 56%, 88% { opacity: 1; transform: translate(0, 0) } 96%, 100% { opacity: 0; transform: translate(0, 0) } }
+    @keyframes tense { 0%, 48% { opacity: 1 } 56%, 90% { opacity: 0 } 98%, 100% { opacity: 1 } }
+    @keyframes calm { 0%, 48% { opacity: 0 } 56%, 90% { opacity: 1 } 98%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="16" y1="140" x2="224" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- oil bottle tipped over the diffuser, dropping oil in -->
+  <g transform="rotate(150 66 40)">
+    <rect x="58" y="26" width="16" height="22" rx="5" fill="#a0703c" class="inks" stroke-width="4"/>
+    <rect x="61" y="48" width="10" height="8" rx="2" fill="#1f7a4d"/>
+  </g>
+  <path class="drop" d="M62 52 Q67 60 62 64 Q57 60 62 52 Z" fill="#f4c542"/>
+  <!-- diffuser with an oil drop sign -->
+  <path d="M34 140 L40 100 Q62 88 84 100 L90 140 Z" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 110 Q70 122 62 128 Q54 122 62 110 Z" fill="#f4c542"/>
+  <!-- scented mist rising from it and drifting to the person -->
+  <g class="mist" fill="#a9d4f5">
+    <circle cx="120" cy="80" r="10"/>
+    <circle cx="136" cy="72" r="12"/>
+    <circle cx="154" cy="80" r="10"/>
+    <circle cx="168" cy="72" r="7"/>
+  </g>
+  <!-- person lying on a mat -->
+  <rect x="104" y="130" width="122" height="8" rx="4" fill="#a0703c"/>
+  <rect x="150" y="104" width="72" height="28" rx="14" fill="#3fa66b" class="inks" stroke-width="4"/>
+  <circle cx="132" cy="110" r="18" fill="#f2c9a0"/>
+  <g class="tense" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round">
+    <path d="M120 102 L127 99 M137 99 L144 102"/>
+    <circle cx="125" cy="108" r="1.5"/>
+    <circle cx="139" cy="108" r="1.5"/>
+    <path d="M125 119 L128.5 117 L132 119 L135.5 117 L139 119"/>
+  </g>
+  <g class="calm" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round">
+    <path d="M120 107 Q124 111 128 107 M136 107 Q140 111 144 107"/>
+    <path d="M125 117 Q132 123 139 117"/>
+  </g>
+</svg>

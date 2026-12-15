@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .bx { animation: bx 4s linear infinite; }
+    .by { animation: by 4s infinite; }
+    .no { opacity: 0; transform-box: fill-box; transform-origin: center; animation: no 4s ease-in-out infinite; }
+    .yes { transform-box: fill-box; transform-origin: center; animation: yes 4s ease-in-out infinite; }
+    @keyframes bx {
+      0%, 14% { transform: translateX(0) } 16% { transform: translateX(-100px) }
+      34% { transform: translateX(0) } 44%, 52% { transform: translateX(-30px) }
+      54% { transform: translateX(-100px) } 72%, 100% { transform: translateX(0) }
+    }
+    @keyframes by {
+      0%, 10% { transform: translateY(0); opacity: 1; animation-timing-function: linear }
+      14% { transform: translateY(0); opacity: 0 }
+      16% { transform: translateY(20px); opacity: 0 }
+      18% { transform: translateY(14px); opacity: 1; animation-timing-function: ease-out }
+      26% { transform: translateY(-44px); animation-timing-function: ease-in }
+      34% { transform: translateY(0); animation-timing-function: ease-in }
+      44% { transform: translateY(36px); opacity: 1 }
+      50% { transform: translateY(36px); opacity: 1 }
+      53% { transform: translateY(36px); opacity: 0 }
+      54% { transform: translateY(20px); opacity: 0 }
+      56% { transform: translateY(14px); opacity: 1; animation-timing-function: ease-out }
+      64% { transform: translateY(-44px); animation-timing-function: ease-in }
+      72%, 100% { transform: translateY(0); opacity: 1 }
+    }
+    @keyframes no { 0%, 34% { opacity: 0; transform: scale(0.5) } 38%, 48% { opacity: 1; transform: scale(1) } 52%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes yes { 0%, 8% { opacity: 1; transform: scale(1) } 12%, 72% { opacity: 0; transform: scale(0.5) } 78%, 100% { opacity: 1; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- catcher -->
+  <path class="inks" d="M164 126 L160 140 M176 126 L180 140" stroke-width="6" stroke-linecap="round"/>
+  <rect x="156" y="82" width="28" height="46" rx="10" fill="#4a90d9"/>
+  <circle cx="170" cy="66" r="13" fill="#f2c9a0"/>
+  <circle cx="164" cy="64" r="2.5" fill="#34423b"/>
+  <path d="M146 100 L160 92 M146 112 L160 106" stroke="#f2c9a0" stroke-width="6" stroke-linecap="round"/>
+  <!-- ball -->
+  <g class="bx">
+    <circle class="by inks" cx="136" cy="104" r="10" fill="#f0a030" stroke-width="3"/>
+  </g>
+  <!-- cupped hands in front of the ball -->
+  <path d="M128 110 Q136 120 146 110" fill="none" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+  <!-- wrong / right -->
+  <path class="no" d="M112 40 L132 60 M132 40 L112 60" stroke="#d9534f" stroke-width="7" stroke-linecap="round"/>
+  <path class="yes" d="M106 52 L118 64 L140 38" fill="none" stroke="#3fa66b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

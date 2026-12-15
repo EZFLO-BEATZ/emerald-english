@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .rod { transform-origin: 66px 100px; transform: rotate(-8deg); animation: rod 3.5s ease-in-out infinite; }
+    .line { transform-origin: 170px 40px; animation: line 3.5s ease-in-out infinite; }
+    .fish { animation: fish 3.5s ease-in-out infinite; }
+    .drops { animation: drops 3.5s ease-out infinite; }
+    @keyframes rod { 0%, 22%, 90%, 100% { transform: rotate(0deg) } 44%, 78% { transform: rotate(-8deg) } }
+    @keyframes line { 0%, 22%, 90%, 100% { transform: scaleY(2.1) } 44%, 78% { transform: scaleY(1) } }
+    @keyframes fish { 0%, 22%, 90%, 100% { transform: translateY(32px) } 44%, 78% { transform: translateY(0) } }
+    @keyframes drops { 0%, 30% { opacity: 0; transform: translateY(6px) } 40% { opacity: 1; transform: translateY(0) } 56%, 100% { opacity: 0; transform: translateY(-8px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- shore -->
+  <line x1="14" y1="140" x2="90" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- person -->
+  <circle cx="44" cy="72" r="12" fill="#f2c9a0"/>
+  <circle cx="49" cy="70" r="2.5" class="ink"/>
+  <rect x="32" y="86" width="24" height="38" rx="9" fill="#3fa66b"/>
+  <path d="M38 124 V138 M50 124 V138" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <!-- rod, line and fish move together -->
+  <g class="rod">
+    <g class="fish">
+      <path d="M170 100 L158 114 L182 114 Z" fill="#f0a030" class="inks" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="170" cy="86" rx="11" ry="17" fill="#f0a030" class="inks" stroke-width="3"/>
+      <circle cx="165" cy="80" r="2.5" class="ink"/>
+    </g>
+    <line class="line inks" x1="170" y1="40" x2="170" y2="69" stroke-width="3"/>
+    <line x1="56" y1="104" x2="172" y2="39" stroke="#a0703c" stroke-width="6" stroke-linecap="round"/>
+    <path d="M48 98 L64 102" class="inks" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- water -->
+  <rect x="94" y="110" width="132" height="40" rx="6" fill="#4a90d9" opacity="0.75"/>
+  <g class="drops" fill="#a9d4f5">
+    <circle cx="150" cy="104" r="4"/>
+    <circle cx="192" cy="100" r="4"/>
+    <circle cx="170" cy="96" r="3"/>
+  </g>
+</svg>

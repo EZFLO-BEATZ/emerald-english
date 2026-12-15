@@ -26,10 +26,10 @@
   <g class="mon">
     <path d="M52 92 L48 74 L64 86 Z M96 92 L100 74 L84 86 Z" fill="#f0a030" class="inks" stroke-width="4" stroke-linejoin="round"/>
     <ellipse cx="74" cy="112" rx="32" ry="26" fill="#f0a030" class="inks" stroke-width="4"/>
-    <circle cx="64" cy="106" r="4" class="ink"/>
-    <circle cx="84" cy="106" r="4" class="ink"/>
-    <path class="happy inks" d="M66 118 Q74 126 82 118" fill="none" stroke-width="4" stroke-linecap="round"/>
-    <path class="sad inks" d="M66 122 Q74 115 82 122" fill="none" stroke-width="4" stroke-linecap="round" opacity="0"/>
+    <circle cx="64" cy="106" r="4" fill="#34423b"/>
+    <circle cx="84" cy="106" r="4" fill="#34423b"/>
+    <path class="happy" stroke="#34423b" d="M66 118 Q74 126 82 118" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <path class="sad" stroke="#34423b" d="M66 122 Q74 115 82 122" fill="none" stroke-width="4" stroke-linecap="round" opacity="0"/>
   </g>
   <!-- heart -->
   <path class="heart" d="M128 72 C128 64 118 62 116 70 C114 62 104 64 104 72 C104 80 116 86 116 88 C116 86 128 80 128 72 Z" fill="#d9534f"/>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .can { transform-origin: 76px 70px; transform: rotate(28deg); animation: can 3.5s ease-in-out infinite; }
+    .flow { opacity: 1; animation: flow 3.5s linear infinite; }
+    .drip { stroke-dasharray: 6 8; animation: drip 3.5s linear infinite; }
+    .sprout { transform-box: fill-box; transform-origin: center bottom; animation: sprout 3.5s ease-in-out infinite; }
+    @keyframes can { 0%, 10% { transform: rotate(0) } 22%, 76% { transform: rotate(28deg) } 88%, 100% { transform: rotate(0) } }
+    @keyframes flow { 0%, 22% { opacity: 0 } 27%, 72% { opacity: 1 } 77%, 100% { opacity: 0 } }
+    @keyframes drip { 0% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: -140 } }
+    @keyframes sprout { 0%, 35% { transform: scale(0.55) } 60%, 88% { transform: scale(1) } 100% { transform: scale(0.55) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- sprout -->
+  <g class="sprout">
+    <line x1="170" y1="140" x2="170" y2="118" stroke="#1f7a4d" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="160" cy="120" rx="10" ry="6" fill="#3fa66b" transform="rotate(-25 160 120)"/>
+    <ellipse cx="180" cy="116" rx="10" ry="6" fill="#3fa66b" transform="rotate(25 180 116)"/>
+  </g>
+  <!-- water stream -->
+  <g class="flow" fill="none" stroke="#4a90d9" stroke-width="5" stroke-linecap="round">
+    <path class="drip" d="M152 90 Q156 106 158 124"/>
+    <path class="drip" d="M158 90 Q166 102 170 112"/>
+    <path class="drip" d="M164 88 Q176 96 184 110"/>
+  </g>
+  <!-- watering can -->
+  <g class="can" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 50 Q28 34 30 64 Q32 84 48 86" fill="none" class="inks" stroke-width="6"/>
+    <line x1="100" y1="82" x2="146" y2="50" class="inks" stroke-width="12"/>
+    <line x1="100" y1="82" x2="146" y2="50" stroke="#4a90d9" stroke-width="5"/>
+    <path d="M140 44 L156 36 L162 54 L148 58 Z" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <rect x="46" y="44" width="60" height="50" rx="8" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <rect x="54" y="52" width="12" height="34" rx="5" fill="#a9d4f5"/>
+  </g>
+</svg>
+

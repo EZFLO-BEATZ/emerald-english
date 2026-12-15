@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .hero { transform-box: fill-box; transform-origin: center; fill: #f4c542; transform: translateY(-38px) scale(1.7); animation: hero 3.5s ease-in-out infinite; }
+    .shine { transform-box: fill-box; transform-origin: center; animation: shine 3.5s ease-in-out infinite; }
+    .wow { animation: wow 3.5s ease-in-out infinite; }
+    @keyframes hero {
+      0%, 22%, 100% { transform: none; fill: #9aa5a0 }
+      44%, 84% { transform: translateY(-38px) scale(1.7); fill: #f4c542 }
+    }
+    @keyframes shine { 0%, 40% { opacity: 0; transform: scale(0.3) } 50%, 84% { opacity: 1; transform: scale(1) } 92%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes wow { 0%, 44% { opacity: 0; transform: translateY(6px) } 52%, 84% { opacity: 1; transform: translateY(0) } 92%, 100% { opacity: 0; transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- ordinary stars -->
+  <g fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round">
+    <path transform="translate(32 122)" d="M0 -16 L4.1 -5.7 L15.2 -4.9 L6.7 2.2 L9.4 12.9 L0 7 L-9.4 12.9 L-6.7 2.2 L-15.2 -4.9 L-4.1 -5.7 Z"/>
+    <path transform="translate(68 122)" d="M0 -16 L4.1 -5.7 L15.2 -4.9 L6.7 2.2 L9.4 12.9 L0 7 L-9.4 12.9 L-6.7 2.2 L-15.2 -4.9 L-4.1 -5.7 Z"/>
+    <path transform="translate(140 122)" d="M0 -16 L4.1 -5.7 L15.2 -4.9 L6.7 2.2 L9.4 12.9 L0 7 L-9.4 12.9 L-6.7 2.2 L-15.2 -4.9 L-4.1 -5.7 Z"/>
+    <!-- the remarkable one -->
+    <g transform="translate(104 122)">
+      <path class="hero" d="M0 -16 L4.1 -5.7 L15.2 -4.9 L6.7 2.2 L9.4 12.9 L0 7 L-9.4 12.9 L-6.7 2.2 L-15.2 -4.9 L-4.1 -5.7 Z" stroke-width="3"/>
+    </g>
+  </g>
+  <!-- sparkles -->
+  <path class="shine" d="M70 52 L72 60 L80 62 L72 64 L70 72 L68 64 L60 62 L68 60 Z" fill="#f4c542"/>
+  <path class="shine" d="M140 40 L142 48 L150 50 L142 52 L140 60 L138 52 L130 50 L138 48 Z" fill="#f4c542"/>
+  <!-- amazed watcher -->
+  <rect x="178" y="98" width="30" height="42" rx="10" fill="#4a90d9"/>
+  <circle cx="193" cy="84" r="13" fill="#f2c9a0"/>
+  <circle cx="186" cy="81" r="2.5" class="ink"/>
+  <circle cx="196" cy="81" r="2.5" class="ink"/>
+  <circle cx="190" cy="91" r="3" class="ink"/>
+  <g class="wow">
+    <line x1="210" y1="44" x2="210" y2="60" stroke="#d9534f" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="210" cy="70" r="3.5" fill="#d9534f"/>
+  </g>
+</svg>

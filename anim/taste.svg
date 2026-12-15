@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .spoon { animation: spoon 3.5s ease-in-out infinite; }
+    .bite { animation: bite 3.5s ease-in-out infinite; }
+    .gap { animation: gap 3.5s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.5s ease-in-out infinite; }
+    @keyframes spoon { 0%, 12% { transform: translate(56px, 4px) } 36%, 88% { transform: translate(0, 0) } 100% { transform: translate(56px, 4px) } }
+    @keyframes bite { 0%, 36% { opacity: 1 } 42%, 92% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes gap { 0%, 8% { opacity: 0 } 12%, 92% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes spark { 0%, 40% { opacity: 0; transform: scale(0.3) } 48% { opacity: 1; transform: scale(1.2) } 54%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.3) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- person -->
+  <rect x="26" y="100" width="44" height="40" rx="14" fill="#4a90d9"/>
+  <circle cx="48" cy="74" r="22" fill="#f2c9a0"/>
+  <path d="M42 68 h0 M56 68 h0" stroke="#34423b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M50 82 Q58 88 64 80" fill="none" stroke="#34423b" stroke-width="4" stroke-linecap="round"/>
+  <!-- big whole cake -->
+  <rect x="118" y="74" width="104" height="64" rx="8" fill="#f2c9a0" class="inks" stroke-width="4"/>
+  <path d="M120 104 H220" stroke="#d9534f" stroke-width="8"/>
+  <path d="M118 80 Q131 92 144 80 Q157 92 170 80 Q183 92 196 80 Q209 92 222 80 V76 Q222 72 218 72 H122 Q118 72 118 76 Z" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M146 62 h0 M170 62 h0 M194 62 h0" stroke="#d9534f" stroke-width="14" stroke-linecap="round"/>
+  <!-- tiny spot where the small bite was taken -->
+  <rect class="gap" x="124" y="70" width="14" height="12" rx="2" fill="#a0703c"/>
+  <!-- spoon carrying a small bite -->
+  <g class="spoon">
+    <line x1="80" y1="74" x2="112" y2="62" class="inks" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="76" cy="77" rx="9" ry="6" fill="#9aa5a0" class="inks" stroke-width="3"/>
+    <rect class="bite" x="70" y="67" width="12" height="9" rx="2" fill="#f2c9a0" stroke="#d9534f" stroke-width="3"/>
+  </g>
+  <!-- "oh, so this is what it's like!" -->
+  <g class="spark inks" fill="#f4c542" stroke-width="3" stroke-linejoin="round">
+    <path d="M90 22 L94 33 L105 37 L94 41 L90 52 L86 41 L75 37 L86 33 Z"/>
+    <path d="M112 44 L114 50 L120 52 L114 54 L112 60 L110 54 L104 52 L110 50 Z"/>
+  </g>
+</svg>

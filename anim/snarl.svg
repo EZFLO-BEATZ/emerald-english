@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .straight { opacity: 0; animation: straight 3.5s ease-in-out infinite; }
+    .knot { stroke-dasharray: 100 100; stroke-dashoffset: 0; animation: knot 3.5s ease-in-out infinite; }
+    .oh { transform-box: fill-box; transform-origin: center bottom; animation: oh 3.5s ease-in-out infinite; }
+    @keyframes straight { 0%, 14%, 100% { opacity: 1 } 24%, 88% { opacity: 0 } }
+    @keyframes knot { 0%, 14% { stroke-dashoffset: 100; opacity: 1 } 54%, 86% { stroke-dashoffset: 0; opacity: 1 } 94% { stroke-dashoffset: 0; opacity: 0 } 100% { stroke-dashoffset: 100; opacity: 0 } }
+    @keyframes oh { 0%, 50% { opacity: 0; transform: scale(0.4) } 60%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(0.4) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- shore and water -->
+  <line x1="14" y1="130" x2="112" y2="130" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <path d="M120 138 Q133 130 146 138 T172 138 T198 138 T224 138 V150 H120 Z" fill="#4a90d9"/>
+  <!-- person holding a rod -->
+  <rect x="32" y="88" width="24" height="40" rx="9" fill="#3fa66b" class="inks" stroke-width="4"/>
+  <circle cx="44" cy="70" r="13" fill="#f2c9a0" class="inks" stroke-width="3"/>
+  <circle cx="49" cy="67" r="2.5" class="ink"/>
+  <line x1="50" y1="106" x2="150" y2="26" stroke="#a0703c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M46 102 L58 102" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <!-- line: straight, then snarled into a knot -->
+  <line class="straight inks" x1="150" y1="26" x2="150" y2="136" stroke-width="3" stroke-linecap="round"/>
+  <path class="knot inks" pathLength="100" d="M150 26 C150 40 156 50 164 56 C192 54 194 98 166 100 C136 102 138 62 162 58 C190 56 172 96 152 90 C134 84 160 50 178 70 C192 86 170 106 150 96 C136 88 156 62 174 78 C186 90 160 110 152 136" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="oh" d="M22 36 V52 M22 60 V61 M34 32 V48 M34 56 V57" fill="none" stroke="#d9534f" stroke-width="5" stroke-linecap="round"/>
+</svg>

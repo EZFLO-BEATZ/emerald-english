@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .head { transform: rotate(-12deg); transform-origin: 120px 100px; animation: head 3.5s ease-in-out infinite; }
+    .tail { transform-origin: 146px 124px; animation: tail 3.5s ease-in-out infinite; }
+    .h1 { transform-box: fill-box; transform-origin: center; animation: h1 3.5s ease-out infinite; }
+    .h2 { transform-box: fill-box; transform-origin: center; animation: h2 3.5s ease-out infinite; }
+    .h3 { transform-box: fill-box; transform-origin: center; animation: h3 3.5s ease-out infinite; }
+    @keyframes head { 0%, 12%, 100% { transform: rotate(0) } 28%, 85% { transform: rotate(-12deg) } }
+    @keyframes tail { 0%, 100% { transform: rotate(0) } 10%, 30%, 50%, 70% { transform: rotate(-30deg) } 20%, 40%, 60%, 80% { transform: rotate(10deg) } }
+    @keyframes h1 { 0%, 22% { opacity: 0; transform: translateY(14px) scale(0.3) } 36%, 85% { opacity: 1; transform: translateY(0) scale(1) } 96%, 100% { opacity: 0; transform: translateY(-6px) scale(1) } }
+    @keyframes h2 { 0%, 30% { opacity: 0; transform: translateY(14px) scale(0.3) } 44%, 85% { opacity: 1; transform: translateY(0) scale(1) } 96%, 100% { opacity: 0; transform: translateY(-6px) scale(1) } }
+    @keyframes h3 { 0%, 38% { opacity: 0; transform: translateY(14px) scale(0.3) } 52%, 85% { opacity: 1; transform: translateY(0) scale(1) } 96%, 100% { opacity: 0; transform: translateY(-6px) scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="40" y1="140" x2="200" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- tail -->
+  <path class="tail inks" d="M146 124 Q164 118 162 98" fill="none" stroke-width="7" stroke-linecap="round"/>
+  <!-- body and paws -->
+  <ellipse cx="120" cy="120" rx="30" ry="20" fill="#f0a030" class="inks" stroke-width="4"/>
+  <ellipse cx="106" cy="136" rx="10" ry="6" fill="#f0a030" class="inks" stroke-width="4"/>
+  <ellipse cx="134" cy="136" rx="10" ry="6" fill="#f0a030" class="inks" stroke-width="4"/>
+  <!-- head -->
+  <g class="head">
+    <ellipse cx="88" cy="78" rx="10" ry="20" fill="#a0703c" class="inks" stroke-width="4" transform="rotate(20 88 78)"/>
+    <ellipse cx="152" cy="78" rx="10" ry="20" fill="#a0703c" class="inks" stroke-width="4" transform="rotate(-20 152 78)"/>
+    <circle cx="120" cy="76" r="30" fill="#f0a030" class="inks" stroke-width="4"/>
+    <circle cx="108" cy="72" r="7" class="ink"/>
+    <circle cx="132" cy="72" r="7" class="ink"/>
+    <circle cx="110" cy="69" r="2.5" fill="#ffffff"/>
+    <circle cx="134" cy="69" r="2.5" fill="#ffffff"/>
+    <ellipse cx="120" cy="84" rx="5" ry="3.5" class="ink"/>
+    <path d="M112 90 Q116 95 120 90 Q124 95 128 90" fill="none" class="inks" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="99" cy="86" r="5" fill="#d9534f" opacity="0.5"/>
+    <circle cx="141" cy="86" r="5" fill="#d9534f" opacity="0.5"/>
+  </g>
+  <!-- hearts -->
+  <path class="h1" d="M64 54 C64 46 54 44 52 52 C50 44 40 46 40 54 C40 62 52 68 52 70 C52 68 64 62 64 54 Z" fill="#d9534f"/>
+  <path class="h2" d="M196 48 C196 40 186 38 184 46 C182 38 172 40 172 48 C172 56 184 62 184 64 C184 62 196 56 196 48 Z" fill="#d9534f"/>
+  <path class="h3" d="M134 24 C134 18 127 16 125 22 C123 16 116 18 116 24 C116 30 125 34 125 36 C125 34 134 30 134 24 Z" fill="#d9534f"/>
+</svg>

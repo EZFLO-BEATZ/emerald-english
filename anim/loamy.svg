@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .hard { opacity: 0; animation: hard 3.5s ease-in-out infinite; }
+    .soft { transform-origin: 120px 140px; animation: soft 3.5s ease-in-out infinite; }
+    .c1, .c2, .c3 { transform-box: fill-box; transform-origin: center; }
+    .c1 { animation: c1 3.5s ease-out infinite; }
+    .c2 { animation: c2 3.5s ease-out infinite; }
+    .c3 { animation: c3 3.5s ease-out infinite; }
+    @keyframes hard { 0%, 22% { opacity: 1 } 34%, 86% { opacity: 0 } 98%, 100% { opacity: 1 } }
+    @keyframes soft { 0%, 24% { transform: scaleY(0.2); opacity: 0 } 30% { transform: scaleY(0.3); opacity: 1 } 44% { transform: scaleY(1.08) } 52%, 84% { transform: scaleY(1); opacity: 1 } 96%, 100% { transform: scaleY(0.2); opacity: 0 } }
+    @keyframes c1 { 0%, 36% { opacity: 0; transform: translateY(30px) } 46% { opacity: 1; transform: translateY(-10px) } 56%, 84% { opacity: 1; transform: translateY(0) } 92%, 100% { opacity: 0; transform: translateY(30px) } }
+    @keyframes c2 { 0%, 38% { opacity: 0; transform: translateY(30px) } 49% { opacity: 1; transform: translateY(-14px) } 60%, 84% { opacity: 1; transform: translateY(0) } 92%, 100% { opacity: 0; transform: translateY(30px) } }
+    @keyframes c3 { 0%, 40% { opacity: 0; transform: translateY(30px) } 52% { opacity: 1; transform: translateY(-10px) } 62%, 84% { opacity: 1; transform: translateY(0) } 92%, 100% { opacity: 0; transform: translateY(30px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- hard, cracked dirt -->
+  <g class="hard" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="34" y="108" width="172" height="32" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/>
+    <path d="M78 108 L88 122 L78 140 M126 108 L116 120 L128 130 L120 140 M170 108 L180 124 L170 140" fill="none" class="inks" stroke-width="4"/>
+  </g>
+  <!-- soft, crumbly soil -->
+  <g class="soft">
+    <path d="M30 140 Q28 112 48 108 Q56 92 74 100 Q86 86 100 96 Q114 84 128 94 Q142 84 154 96 Q170 88 180 104 Q200 106 210 140 Z" fill="#a0703c" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <g class="ink">
+      <circle cx="62" cy="124" r="3"/>
+      <circle cx="88" cy="112" r="3"/>
+      <circle cx="104" cy="128" r="3"/>
+      <circle cx="126" cy="110" r="3"/>
+      <circle cx="148" cy="126" r="3"/>
+      <circle cx="168" cy="114" r="3"/>
+      <circle cx="184" cy="130" r="3"/>
+    </g>
+  </g>
+  <!-- loose crumbs -->
+  <circle class="c1 inks" cx="64" cy="98" r="6" fill="#a0703c" stroke-width="3"/>
+  <circle class="c2 inks" cx="114" cy="86" r="7" fill="#a0703c" stroke-width="3"/>
+  <circle class="c3 inks" cx="168" cy="92" r="6" fill="#a0703c" stroke-width="3"/>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+</svg>

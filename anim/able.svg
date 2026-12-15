@@ -45,8 +45,8 @@
     <g class="body">
       <path d="M164 118 L162 104 L172 113 Z M188 118 L190 104 L180 113 Z" fill="#4a90d9"/>
       <ellipse cx="176" cy="126" rx="17" ry="14" fill="#4a90d9"/>
-      <circle cx="176" cy="122" r="2.5" class="ink"/>
-      <circle cx="185" cy="122" r="2.5" class="ink"/>
+      <circle cx="176" cy="122" r="2.5" fill="#34423b"/>
+      <circle cx="185" cy="122" r="2.5" fill="#34423b"/>
     </g>
   </g>
 </svg>
