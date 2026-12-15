@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .line { stroke-dasharray: 100; stroke-dashoffset: 0; animation: draw 3.5s linear infinite; }
+    @keyframes draw {
+      0%, 25%, 100% { stroke-dashoffset: 0; opacity: 1 }
+      31% { stroke-dashoffset: 0; opacity: 0 }
+      32% { stroke-dashoffset: 100; opacity: 0 }
+      33%, 34% { stroke-dashoffset: 100; opacity: 1 }
+      90% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    .pencil { transform: translate(150px, 132px); animation: trace 3.5s linear infinite; }
+    @keyframes trace {
+      0%, 22%, 100% { transform: translate(150px, 132px) }
+      31% { transform: translate(108px, 122px) }
+      34.0% { transform: translate(108px, 122px) }
+      37.5% { transform: translate(108px, 105px) }
+      41.0% { transform: translate(99px, 97px) }
+      44.5% { transform: translate(86px, 87px) }
+      48.0% { transform: translate(84px, 71px) }
+      51.5% { transform: translate(92px, 57px) }
+      55.0% { transform: translate(105px, 48px) }
+      58.5% { transform: translate(117px, 38px) }
+      62.0% { transform: translate(133px, 40px) }
+      65.5% { transform: translate(143px, 53px) }
+      69.0% { transform: translate(155px, 63px) }
+      72.5% { transform: translate(157px, 79px) }
+      76.0% { transform: translate(149px, 93px) }
+      79.5% { transform: translate(134px, 98px) }
+      83.0% { transform: translate(132px, 113px) }
+      86.5% { transform: translate(125px, 122px) }
+      90.0% { transform: translate(108px, 122px) }
+      96% { transform: translate(150px, 132px) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- sketchbook page -->
+  <rect x="44" y="16" width="152" height="128" rx="6" fill="#fff" class="inks" stroke-width="4"/>
+  <!-- the tree being sketched -->
+  <path class="line" pathLength="100" d="M108 122 V98 C76 100 76 56 104 52 C108 32 136 32 140 52 C166 56 164 100 132 98 V122 H108" fill="none" stroke="#1f7a4d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- pencil, tip at the origin (dark outline: it always sits on the white page) -->
+  <g class="pencil">
+    <g transform="rotate(55)" stroke="#34423b" stroke-width="3" stroke-linejoin="round">
+      <path d="M0 0 L-6 -12 H6 Z" fill="#f2c9a0"/>
+      <path d="M0 0 L-2.5 -5 H2.5 Z" fill="#34423b" stroke="none"/>
+      <rect x="-6" y="-38" width="12" height="26" fill="#f4c542"/>
+      <rect x="-6" y="-46" width="12" height="8" rx="3" fill="#d9534f"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .cable { animation: cable 3.5s ease-in-out infinite; }
+    .a1 { animation: a1 3.5s ease-out infinite; }
+    .a2 { animation: a2 3.5s ease-out infinite; }
+    .a3 { animation: a3 3.5s ease-out infinite; }
+    .screen { animation: screen 3.5s ease-in-out infinite; }
+    .tick { animation: tick 3.5s ease-in-out infinite; }
+    @keyframes cable { 0%, 14% { opacity: 1; transform: translateY(0) } 28%, 90% { opacity: 0; transform: translateY(8px) } 100% { opacity: 1; transform: translateY(0) } }
+    @keyframes a1 { 0%, 30% { opacity: 0 } 36%, 86% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @keyframes a2 { 0%, 36% { opacity: 0 } 42%, 86% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @keyframes a3 { 0%, 42% { opacity: 0 } 48%, 86% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @keyframes screen { 0%, 14% { fill: #a9d4f5 } 24%, 44% { fill: #9aa5a0 } 52%, 100% { fill: #a9d4f5 } }
+    @keyframes tick { 0%, 50% { opacity: 0 } 56%, 86% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- cable (only at the start) -->
+  <path class="cable inks" d="M90 120 Q112 94 134 120" fill="none" stroke-width="4" stroke-linecap="round" opacity="0"/>
+  <!-- router -->
+  <rect x="26" y="104" width="64" height="32" rx="8" fill="#9aa5a0" class="inks" stroke-width="4"/>
+  <circle cx="44" cy="120" r="4" fill="#3fa66b"/>
+  <circle cx="58" cy="120" r="4" fill="#3fa66b"/>
+  <!-- wi-fi waves -->
+  <circle cx="58" cy="98" r="5" fill="#4a90d9"/>
+  <g fill="none" stroke="#4a90d9" stroke-width="6" stroke-linecap="round">
+    <path class="a1" d="M49.5 89.5 A12 12 0 0 1 66.5 89.5"/>
+    <path class="a2" d="M41 81 A24 24 0 0 1 75 81"/>
+    <path class="a3" d="M32.5 72.5 A36 36 0 0 1 83.5 72.5"/>
+  </g>
+  <!-- laptop -->
+  <rect class="screen inks" x="144" y="68" width="76" height="52" rx="6" fill="#a9d4f5" stroke-width="4"/>
+  <rect x="132" y="120" width="100" height="12" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/>
+  <path class="tick" d="M170 95 L179 104 L196 86" fill="none" stroke="#1f7a4d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

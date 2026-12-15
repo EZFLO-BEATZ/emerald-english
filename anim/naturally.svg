@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .offer { animation: offer 3s ease-in-out infinite; }
+    .head { transform-box: fill-box; transform-origin: 40% 100%; animation: nod 3s ease-in-out infinite; }
+    .tick { transform-box: fill-box; transform-origin: center; animation: tick 3s ease-in-out infinite; }
+    @keyframes offer { 0% { transform: translateX(70px); opacity: 0 } 12% { opacity: 1 } 28%, 84% { transform: translateX(0); opacity: 1 } 100% { transform: translateX(70px); opacity: 0 } }
+    @keyframes nod { 0%, 27% { transform: rotate(0) } 34% { transform: rotate(18deg) } 41% { transform: rotate(0) } 48% { transform: rotate(18deg) } 56%, 100% { transform: rotate(0) } }
+    @keyframes tick { 0%, 30% { opacity: 0; transform: scale(0.3) } 38% { opacity: 1; transform: scale(1.15) } 46%, 82% { opacity: 1; transform: scale(1) } 92%, 100% { opacity: 0; transform: scale(0.3) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- person -->
+  <rect x="48" y="96" width="48" height="44" rx="16" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <g class="head">
+    <circle cx="72" cy="70" r="22" fill="#f2c9a0" class="inks" stroke-width="4"/>
+    <circle cx="70" cy="66" r="3.5" class="ink"/>
+    <circle cx="84" cy="66" r="3.5" class="ink"/>
+    <path d="M70 77 Q78 85 86 77" fill="none" class="inks" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- tick -->
+  <g class="tick">
+    <circle cx="112" cy="34" r="15" fill="#3fa66b"/>
+    <path d="M104 34 L110 40 L120 28" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- cake offered by a hand -->
+  <g class="offer">
+    <path d="M226 118 H186" class="inks" stroke-width="14" stroke-linecap="round"/>
+    <path d="M226 118 H186" stroke="#4a90d9" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="178" cy="116" r="9" fill="#f2c9a0" class="inks" stroke-width="4"/>
+    <ellipse cx="148" cy="108" rx="36" ry="6" fill="#ffffff" class="inks" stroke-width="4"/>
+    <rect x="128" y="80" width="40" height="24" rx="4" fill="#a0703c" class="inks" stroke-width="4"/>
+    <path d="M128 88 Q133 94 138 88 Q143 94 148 88 Q153 94 158 88 Q163 94 168 88 V84 Q168 80 164 80 H132 Q128 80 128 84 Z" fill="#ffffff" class="inks" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="148" cy="72" r="6" fill="#d9534f" class="inks" stroke-width="3"/>
+  </g>
+</svg>

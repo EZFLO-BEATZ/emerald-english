@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .hop { animation: hop 3.5s ease-in-out infinite; }
+    .body { transform-box: fill-box; transform-origin: center bottom; animation: squash 3.5s ease-in-out infinite; }
+    .ask { opacity: 0; transform-box: fill-box; transform-origin: center; animation: ask 3.5s ease-in-out infinite; }
+    .yes { transform-box: fill-box; transform-origin: center; animation: yes 3.5s ease-in-out infinite; }
+    @keyframes hop {
+      0%, 100% { transform: translate(-116px, 0); opacity: 0 }
+      5%, 30% { transform: translate(-116px, 0); opacity: 1 }
+      42% { transform: translate(-58px, -74px) }
+      54%, 90% { transform: translate(0, 0); opacity: 1 }
+      96% { transform: translate(0, 0); opacity: 0 }
+    }
+    @keyframes squash {
+      0%, 20%, 32%, 52%, 60%, 100% { transform: scale(1) }
+      27% { transform: scale(1.12, 0.82) }
+      56% { transform: scale(1.1, 0.88) }
+    }
+    @keyframes ask {
+      0%, 6%, 30%, 100% { opacity: 0; transform: scale(0.5) }
+      11%, 24% { opacity: 1; transform: scale(1) }
+    }
+    @keyframes yes {
+      0%, 54%, 94%, 100% { opacity: 0; transform: scale(0.3) }
+      60% { opacity: 1; transform: scale(1.2) }
+      66%, 88% { opacity: 1; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- wall -->
+  <rect x="96" y="86" width="44" height="54" rx="3" fill="#d9534f" class="inks" stroke-width="4"/>
+  <path d="M96 104 H140 M96 122 H140 M118 86 V104 M107 104 V122 M129 104 V122 M118 122 V140" fill="none" class="inks" stroke-width="3"/>
+  <!-- "can I?" -->
+  <g class="ask inks" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 74 Q52 64 60 64 Q68 64 68 72 Q68 79 60 81 L60 86"/>
+    <path d="M60 96 L60 96"/>
+  </g>
+  <!-- "yes!" -->
+  <path class="yes" d="M162 88 L172 98 L192 74" fill="none" stroke="#3fa66b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- creature: lands on the far side of the wall -->
+  <g class="hop">
+    <g class="body">
+      <path d="M164 118 L162 104 L172 113 Z M188 118 L190 104 L180 113 Z" fill="#4a90d9"/>
+      <ellipse cx="176" cy="126" rx="17" ry="14" fill="#4a90d9"/>
+      <circle cx="176" cy="122" r="2.5" class="ink"/>
+      <circle cx="185" cy="122" r="2.5" class="ink"/>
+    </g>
+  </g>
+</svg>

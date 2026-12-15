@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .run { animation: run 3s ease-in-out infinite; }
+    .legA { transform-origin: 104px 112px; animation: legA 3s linear infinite; }
+    .legB { transform-origin: 104px 112px; animation: legB 3s linear infinite; }
+    .zoom { animation: zoom 3s ease-in-out infinite; }
+    @keyframes run {
+      0%, 100% { transform: translateX(-95px); opacity: 0 }
+      8% { transform: translateX(-85px); opacity: 1 }
+      55%, 85% { transform: translateX(0); opacity: 1 }
+      95% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes legA {
+      0%, 14%, 28%, 42%, 56%, 100% { transform: rotate(0) }
+      7%, 21%, 35%, 49% { transform: rotate(-40deg) }
+    }
+    @keyframes legB {
+      0%, 14%, 28%, 42%, 56%, 100% { transform: rotate(0) }
+      7%, 21%, 35%, 49% { transform: rotate(40deg) }
+    }
+    @keyframes zoom {
+      0%, 100% { opacity: 0 } 10%, 72% { opacity: 1 } 84% { opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- bus -->
+  <rect x="148" y="60" width="78" height="68" rx="10" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <rect x="180" y="70" width="38" height="22" rx="4" fill="#a9d4f5"/>
+  <rect x="156" y="70" width="18" height="54" rx="3" fill="#a9d4f5" class="inks" stroke-width="3"/>
+  <circle cx="170" cy="130" r="9" class="ink"/>
+  <circle cx="208" cy="130" r="9" class="ink"/>
+  <!-- runner -->
+  <g class="run">
+    <g class="zoom inks" stroke-width="4" stroke-linecap="round">
+      <line x1="58" y1="76" x2="84" y2="76"/>
+      <line x1="48" y1="96" x2="80" y2="96"/>
+      <line x1="58" y1="116" x2="84" y2="116"/>
+    </g>
+    <g class="inks" stroke-width="6" stroke-linecap="round" fill="none">
+      <path class="legA" d="M104 112 L120 124 L124 138"/>
+      <path class="legB" d="M104 112 L94 126 L82 132"/>
+      <path d="M112 88 L124 98 L134 90"/>
+      <path d="M112 88 L100 98 L92 92"/>
+    </g>
+    <line x1="113" y1="86" x2="105" y2="108" stroke="#d9534f" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="120" cy="66" r="12" fill="#f2c9a0"/>
+    <circle cx="125" cy="64" r="2.5" class="ink"/>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    g { transform-box: fill-box; transform-origin: 50% 100%; }
+    .i0 { animation: p0 3.5s ease-in-out infinite; }
+    @keyframes p0 { 0%, 12%, 41%, 100% { transform: scale(1) } 18%, 33% { transform: scale(0) } 38% { transform: scale(1.15) } }
+    .g0 { transform: scale(0); animation: q0 3.5s ease-in-out infinite; }
+    @keyframes q0 { 0%, 12%, 33%, 100% { transform: scale(0) } 18%, 30% { transform: scale(1) } }
+    .i1 { animation: p1 3.5s ease-in-out infinite; }
+    @keyframes p1 { 0%, 12%, 49%, 100% { transform: scale(1) } 18%, 41% { transform: scale(0) } 46% { transform: scale(1.15) } }
+    .g1 { transform: scale(0); animation: q1 3.5s ease-in-out infinite; }
+    @keyframes q1 { 0%, 12%, 41%, 100% { transform: scale(0) } 18%, 38% { transform: scale(1) } }
+    .i2 { animation: p2 3.5s ease-in-out infinite; }
+    @keyframes p2 { 0%, 12%, 57%, 100% { transform: scale(1) } 18%, 49% { transform: scale(0) } 54% { transform: scale(1.15) } }
+    .g2 { transform: scale(0); animation: q2 3.5s ease-in-out infinite; }
+    @keyframes q2 { 0%, 12%, 49%, 100% { transform: scale(0) } 18%, 46% { transform: scale(1) } }
+    .i3 { animation: p3 3.5s ease-in-out infinite; }
+    @keyframes p3 { 0%, 12%, 65%, 100% { transform: scale(1) } 18%, 57% { transform: scale(0) } 62% { transform: scale(1.15) } }
+    .g3 { transform: scale(0); animation: q3 3.5s ease-in-out infinite; }
+    @keyframes q3 { 0%, 12%, 57%, 100% { transform: scale(0) } 18%, 54% { transform: scale(1) } }
+    .i4 { animation: p4 3.5s ease-in-out infinite; }
+    @keyframes p4 { 0%, 12%, 73%, 100% { transform: scale(1) } 18%, 65% { transform: scale(0) } 70% { transform: scale(1.15) } }
+    .g4 { transform: scale(0); animation: q4 3.5s ease-in-out infinite; }
+    @keyframes q4 { 0%, 12%, 65%, 100% { transform: scale(0) } 18%, 62% { transform: scale(1) } }
+    .i5 { animation: p5 3.5s ease-in-out infinite; }
+    @keyframes p5 { 0%, 12%, 81%, 100% { transform: scale(1) } 18%, 73% { transform: scale(0) } 78% { transform: scale(1.15) } }
+    .g5 { transform: scale(0); animation: q5 3.5s ease-in-out infinite; }
+    @keyframes q5 { 0%, 12%, 73%, 100% { transform: scale(0) } 18%, 70% { transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- shelf -->
+  <path d="M34 140 V20 H206 V140 M34 80 H206 M34 138 H206" fill="none" stroke="#a0703c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- identical grey boxes (the 'all the same' state) -->
+  <g class="g0"><rect x="57" y="49" width="26" height="25" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/></g>
+  <g class="g1"><rect x="104" y="49" width="26" height="25" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/></g>
+  <g class="g2"><rect x="155" y="49" width="26" height="25" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/></g>
+  <g class="g3"><rect x="56" y="107" width="26" height="25" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/></g>
+  <g class="g4"><rect x="107" y="107" width="26" height="25" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/></g>
+  <g class="g5"><rect x="152" y="107" width="26" height="25" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/></g>
+  <!-- top shelf: ball, bottle, star -->
+  <g class="i0"><circle cx="70" cy="60" r="15" fill="#d9534f" class="inks" stroke-width="4"/></g>
+  <g class="i1">
+    <rect x="111" y="33" width="12" height="10" rx="2" fill="#9aa5a0" class="inks" stroke-width="4"/>
+    <rect x="105" y="42" width="24" height="33" rx="6" fill="#4a90d9" class="inks" stroke-width="4"/>
+  </g>
+  <g class="i2"><path d="M168 40 L173 52 L186 53 L176 62 L179 74 L168 67 L157 74 L160 62 L150 53 L163 52 Z" fill="#f4c542" class="inks" stroke-width="4" stroke-linejoin="round"/></g>
+  <!-- bottom shelf: box, hat, mug -->
+  <g class="i3">
+    <rect x="54" y="105" width="30" height="28" rx="3" fill="#f0a030" class="inks" stroke-width="4"/>
+    <line x1="69" y1="105" x2="69" y2="133" stroke="#d9534f" stroke-width="4"/>
+  </g>
+  <g class="i4"><path d="M106 133 L120 97 L134 133 Z" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/></g>
+  <g class="i5">
+    <path d="M178 108 a9 9 0 0 1 0 18" fill="none" class="inks" stroke-width="4"/>
+    <rect x="152" y="102" width="26" height="31" rx="5" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  </g>
+</svg>

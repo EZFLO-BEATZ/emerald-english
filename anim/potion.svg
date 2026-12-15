@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .mon { transform-box: fill-box; transform-origin: center bottom; animation: mon 3.5s ease-in-out infinite; }
+    .hp { transform-box: fill-box; transform-origin: left center; animation: hp 3.5s ease-in-out infinite; }
+    .happy { animation: happy 3.5s ease-in-out infinite; }
+    .sad { animation: sad 3.5s ease-in-out infinite; }
+    .mist { animation: mist 3.5s ease-out infinite; }
+    .bottle { transform-box: fill-box; transform-origin: center; animation: bottle 3.5s ease-in-out infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 3.5s ease-in-out infinite; }
+    @keyframes mon { 0%, 30% { transform: translateY(0) scaleY(0.85) } 45% { transform: translateY(-12px) scaleY(1) } 55%, 88% { transform: translateY(0) scaleY(1) } 100% { transform: translateY(0) scaleY(0.85) } }
+    @keyframes hp { 0%, 28% { transform: scaleX(0.2); fill: #d9534f } 50%, 88% { transform: scaleX(1); fill: #3fa66b } 100% { transform: scaleX(0.2); fill: #d9534f } }
+    @keyframes happy { 0%, 35% { opacity: 0 } 45%, 88% { opacity: 1 } 96%, 100% { opacity: 0 } }
+    @keyframes sad { 0%, 35% { opacity: 1 } 45%, 88% { opacity: 0 } 96%, 100% { opacity: 1 } }
+    @keyframes mist { 0%, 14% { opacity: 0; transform: translateX(12px) } 22% { opacity: 1; transform: translateX(0) } 42% { opacity: 0.8; transform: translateX(-14px) } 52%, 100% { opacity: 0; transform: translateX(-20px) } }
+    @keyframes bottle { 0%, 12% { transform: translateX(0) rotate(0) } 20%, 38% { transform: translateX(-6px) rotate(-8deg) } 48%, 100% { transform: translateX(0) rotate(0) } }
+    @keyframes heart { 0%, 45% { opacity: 0; transform: translateY(8px) scale(0.4) } 56%, 88% { opacity: 1; transform: translateY(0) scale(1) } 100% { opacity: 0; transform: translateY(0) scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- health bar -->
+  <rect x="42" y="40" width="64" height="14" rx="7" fill="#ffffff" class="inks" stroke-width="4"/>
+  <rect class="hp" x="45" y="43" width="58" height="8" rx="4" fill="#3fa66b"/>
+  <!-- creature -->
+  <g class="mon">
+    <path d="M52 92 L48 74 L64 86 Z M96 92 L100 74 L84 86 Z" fill="#f0a030" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="74" cy="112" rx="32" ry="26" fill="#f0a030" class="inks" stroke-width="4"/>
+    <circle cx="64" cy="106" r="4" class="ink"/>
+    <circle cx="84" cy="106" r="4" class="ink"/>
+    <path class="happy inks" d="M66 118 Q74 126 82 118" fill="none" stroke-width="4" stroke-linecap="round"/>
+    <path class="sad inks" d="M66 122 Q74 115 82 122" fill="none" stroke-width="4" stroke-linecap="round" opacity="0"/>
+  </g>
+  <!-- heart -->
+  <path class="heart" d="M128 72 C128 64 118 62 116 70 C114 62 104 64 104 72 C104 80 116 86 116 88 C116 86 128 80 128 72 Z" fill="#d9534f"/>
+  <!-- spray mist -->
+  <g class="mist" fill="#a9d4f5">
+    <circle cx="140" cy="86" r="6"/>
+    <circle cx="126" cy="78" r="5"/>
+    <circle cx="126" cy="96" r="5"/>
+    <circle cx="112" cy="88" r="4"/>
+  </g>
+  <!-- spray bottle -->
+  <g class="bottle">
+    <rect x="160" y="100" width="40" height="40" rx="8" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <rect x="172" y="88" width="16" height="12" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path d="M152 76 H194 V88 H166 Z" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M180 110 V130 M170 120 H190" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .climb { animation: climb 4s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 4s ease-in-out infinite; }
+    @keyframes climb {
+      0%, 100% { transform: translate(-162px, 72px); opacity: 0 }
+      5%, 10% { transform: translate(-162px, 72px); opacity: 1 }
+      14% { transform: translate(-140px, 38px) }
+      18%, 26% { transform: translate(-118px, 54px) }
+      30% { transform: translate(-98px, 20px) }
+      34%, 42% { transform: translate(-78px, 36px) }
+      46% { transform: translate(-58px, 2px) }
+      50%, 58% { transform: translate(-38px, 18px) }
+      62% { transform: translate(-19px, -16px) }
+      66%, 92% { transform: translate(0, 0); opacity: 1 }
+      97% { transform: translate(0, 0); opacity: 0 }
+    }
+    @keyframes spark {
+      0%, 64%, 96%, 100% { opacity: 0; transform: scale(0.3) }
+      70% { opacity: 1; transform: scale(1.2) }
+      76%, 90% { opacity: 1; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- stairs -->
+  <path d="M14 140 H60 V122 H100 V104 H140 V86 H180 V68 H226 V140 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <!-- flag at the top -->
+  <line x1="218" y1="68" x2="218" y2="20" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <path d="M218 22 L194 31 L218 40 Z" fill="#d9534f"/>
+  <!-- sparkles when it arrives -->
+  <path class="spark" d="M178 22 L181 29 L188 32 L181 35 L178 42 L175 35 L168 32 L175 29 Z" fill="#f4c542"/>
+  <path class="spark" d="M166 42 L168 47 L173 49 L168 51 L166 56 L164 51 L159 49 L164 47 Z" fill="#f4c542"/>
+  <!-- little creature climbing step by step -->
+  <g class="climb">
+    <path d="M188 50 L186 38 L196 46 Z M208 50 L210 38 L200 46 Z" fill="#3fa66b"/>
+    <ellipse cx="198" cy="56" rx="15" ry="12" fill="#3fa66b"/>
+    <circle cx="194" cy="53" r="2.5" class="ink"/>
+    <circle cx="204" cy="53" r="2.5" class="ink"/>
+  </g>
+</svg>

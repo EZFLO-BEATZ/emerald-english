@@ -21,6 +21,15 @@ function sanitize(html) { // keep simple formatting tags only, no attributes
   return walk(parse(html));
 }
 const plain = html => parse(html).textContent.trim();
+const CAN_SPEAK = 'speechSynthesis' in window;
+function speak(text) {
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US'; u.rate = 0.85;
+  speechSynthesis.speak(u);
+}
+const sayBtn = html => CAN_SPEAK ? `<button class="say" data-say="${esc(plain(html))}" aria-label="發音 Play">🔊</button>` : '';
+let ANIM = new Set(); // words that have an animation in anim/<word>.svg
 const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
 
 // ---------- progress (Leitner boxes, stored on this device) ----------
@@ -70,10 +79,12 @@ function renderCard(c, flipped) {
   const f = n => sanitize(c.f[n] ?? '');
   const block = (label, body, cls = '') => `<div class="block ${cls}"><div class="label">${label}</div>${body}</div>`;
   if (c.kind === 'vocab') {
-    const front = `<div class="word">${f('Word')}</div><div class="meta">${c.f.Phonetic ? `<span class="phon">/${f('Phonetic')}/</span>` : ''}<span class="lvl">${f('Level')}</span></div>`;
+    const front = `<div class="word">${f('Word')}${sayBtn(c.f.Word)}</div><div class="meta">${c.f.Phonetic ? `<span class="phon">/${f('Phonetic')}/</span>` : ''}<span class="lvl">${f('Level')}</span></div>`;
     if (!flipped) return front;
-    return front + `<hr><div class="gloss">${f('Gloss')}</div>`
-      + block('例句 Example', `<p class="en">${f('ExampleEN')}</p><p class="zh">${f('ExampleZH')}</p>`)
+    const word = plain(c.f.Word).toLowerCase();
+    return front + '<hr>' + (ANIM.has(word) ? `<img class="anim" src="anim/${encodeURIComponent(word)}.svg" alt="">` : '')
+      + `<div class="gloss">${f('Gloss')}</div>`
+      + block('例句 Example', `<p class="en">${f('ExampleEN')}${sayBtn(c.f.ExampleEN)}</p><p class="zh">${f('ExampleZH')}</p>`)
       + block('遊戲原句 In the game', `<p class="en">${f('GameSentence')}</p><div class="loc">📍 ${f('Location')} · ${f('Section')}</div>`, 'game');
   }
   if (c.kind === 'grammar') {
@@ -81,7 +92,7 @@ function renderCard(c, flipped) {
       + block('遊戲原句 In the game', `<p class="en">${f('GameSentence')}</p>`, 'game');
     if (!flipped) return front;
     return front + `<hr><div class="expl">${f('Explanation')}</div>`
-      + block('例句 Example', `<p class="en">${f('ExampleEN')}</p><p class="zh">${f('ExampleZH')}</p>`)
+      + block('例句 Example', `<p class="en">${f('ExampleEN')}${sayBtn(c.f.ExampleEN)}</p><p class="zh">${f('ExampleZH')}</p>`)
       + `<div class="loc">📍 ${f('Location')} · 遊戲中出現 ${f('Frequency')} 次</div>`;
   }
   const [first, ...rest] = c.f._order;
@@ -173,6 +184,7 @@ function cardView(o) {
   const go = d => { if (o.i + d >= 0 && o.i + d < n) location.replace(`#browse/${o.deck.id}/${o.i + d}`); };
   const flip = () => { if (!S.flipped) { S.flipped = true; cardView(o); } };
   $('#card').onclick = flip;
+  $app.querySelectorAll('[data-say]').forEach(b => b.onclick = e => { e.stopPropagation(); speak(b.dataset.say); });
   if (!f) $('[data-flip]').onclick = flip;
   $app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(+b.dataset.go));
   $app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => {
@@ -263,6 +275,7 @@ function menuView() {
     $app.innerHTML = '<div class="loading">載入失敗 Could not load the deck.</div>';
     return;
   }
+  ANIM = new Set(await fetch('anim/index.json').then(r => r.json()).catch(() => []));
   addEventListener('hashchange', render);
   render();
 })();

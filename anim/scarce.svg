@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .gone { opacity: 0; transform-box: fill-box; transform-origin: center bottom; }
+    .b1 { animation: b1 3.5s ease-in-out infinite; }
+    .b2 { animation: b2 3.5s ease-in-out infinite; }
+    .b3 { animation: b3 3.5s ease-in-out infinite; }
+    .b4 { animation: b4 3.5s ease-in-out infinite; }
+    .last { transform-box: fill-box; transform-origin: center bottom; animation: last 3.5s ease-in-out infinite; }
+    @keyframes b1 { 0%, 8%, 100% { opacity: 1; transform: scale(1) } 16%, 88% { opacity: 0; transform: scale(0.4) } }
+    @keyframes b2 { 0%, 20%, 100% { opacity: 1; transform: scale(1) } 28%, 88% { opacity: 0; transform: scale(0.4) } }
+    @keyframes b3 { 0%, 32%, 100% { opacity: 1; transform: scale(1) } 40%, 88% { opacity: 0; transform: scale(0.4) } }
+    @keyframes b4 { 0%, 44%, 100% { opacity: 1; transform: scale(1) } 52%, 88% { opacity: 0; transform: scale(0.4) } }
+    @keyframes last { 0%, 54%, 84%, 100% { transform: scale(1) } 60% { transform: scale(1.12) } 66% { transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- shelf -->
+  <line x1="26" y1="40" x2="26" y2="140" stroke="#a0703c" stroke-width="6" stroke-linecap="round"/>
+  <line x1="214" y1="40" x2="214" y2="140" stroke="#a0703c" stroke-width="6" stroke-linecap="round"/>
+  <rect x="22" y="110" width="196" height="9" rx="3" fill="#a0703c"/>
+  <!-- empty spots where bottles were -->
+  <g fill="none" stroke="#9aa5a0" stroke-width="3" stroke-dasharray="6 5">
+    <rect x="31" y="60" width="26" height="50" rx="8"/>
+    <rect x="69" y="60" width="26" height="50" rx="8"/>
+    <rect x="145" y="60" width="26" height="50" rx="8"/>
+    <rect x="183" y="60" width="26" height="50" rx="8"/>
+  </g>
+  <!-- water bottles: four disappear, one stays -->
+  <g class="gone b1">
+    <rect x="38" y="51" width="12" height="11" rx="2" fill="#1f7a4d"/>
+    <rect x="31" y="60" width="26" height="50" rx="8" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  </g>
+  <g class="gone b3">
+    <rect x="76" y="51" width="12" height="11" rx="2" fill="#1f7a4d"/>
+    <rect x="69" y="60" width="26" height="50" rx="8" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  </g>
+  <g class="last">
+    <rect x="114" y="51" width="12" height="11" rx="2" fill="#1f7a4d"/>
+    <rect x="107" y="60" width="26" height="50" rx="8" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  </g>
+  <g class="gone b4">
+    <rect x="152" y="51" width="12" height="11" rx="2" fill="#1f7a4d"/>
+    <rect x="145" y="60" width="26" height="50" rx="8" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  </g>
+  <g class="gone b2">
+    <rect x="190" y="51" width="12" height="11" rx="2" fill="#1f7a4d"/>
+    <rect x="183" y="60" width="26" height="50" rx="8" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  </g>
+</svg>
