@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .sun { animation: sun 3.5s ease-in-out infinite; }
+    .moon { animation: moon 3.5s ease-in-out infinite; }
+    .miss { animation: miss 3.5s ease-in-out infinite; }
+    @keyframes sun {
+      0%, 8% { transform: translate(0, 20px); opacity: 1 }
+      22% { transform: translate(24px, 0); opacity: 1 }
+      36% { transform: translate(48px, 20px); opacity: 0 }
+      100% { transform: translate(0, 20px); opacity: 0 }
+    }
+    @keyframes moon { 0%, 30% { opacity: 0 } 40%, 88% { opacity: 1 } 96%, 100% { opacity: 0 } }
+    @keyframes miss { 0%, 46% { opacity: 0 } 54%, 88% { opacity: 1 } 96%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- a day passes: sun sets, moon comes -->
+  <circle class="sun" cx="96" cy="34" r="11" fill="#f0a030" opacity="0"/>
+  <path class="moon" d="M122 18 A15 15 0 1 0 136 42 A12 12 0 1 1 122 18 Z" fill="#f4c542"/>
+  <!-- to-do note: call (phone) + checkbox -->
+  <rect x="146" y="58" width="76" height="70" rx="6" fill="#ffffff" class="inks" stroke-width="4"/>
+  <rect x="158" y="70" width="20" height="36" rx="4" fill="#34423b"/>
+  <rect x="162" y="75" width="12" height="22" rx="1" fill="#a9d4f5"/>
+  <rect x="188" y="78" width="22" height="22" rx="3" fill="#ffffff" stroke="#34423b" stroke-width="4"/>
+  <path class="miss" d="M192 82 L206 96 M206 82 L192 96" stroke="#d9534f" stroke-width="5" stroke-linecap="round"/>
+  <!-- person -->
+  <path d="M54 122 V140 M66 122 V140" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <rect x="44" y="78" width="32" height="48" rx="12" fill="#4a90d9"/>
+  <path d="M72 88 L86 76 L76 58" fill="none" stroke="#4a90d9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="60" cy="62" r="14" fill="#f2c9a0"/>
+  <circle cx="56" cy="60" r="2.5" fill="#34423b"/>
+  <circle cx="66" cy="60" r="2.5" fill="#34423b"/>
+  <circle cx="61" cy="69" r="3" fill="#34423b"/>
+  <!-- oops! -->
+  <path class="miss" d="M96 52 L100 74 M100 84 V85" stroke="#d9534f" stroke-width="6" stroke-linecap="round"/>
+</svg>

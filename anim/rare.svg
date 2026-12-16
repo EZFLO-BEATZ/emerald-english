@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .fly { animation: fly 3.5s ease-in-out infinite; }
+    .sp { transform-box: fill-box; transform-origin: center; animation: sp 3.5s ease-in-out infinite; }
+    @keyframes fly { 0%, 8% { transform: translate(40px, -80px); opacity: 0 } 16% { opacity: 1 } 40%, 88% { transform: translate(0, 0); opacity: 1 } 95% { transform: translate(0, 0); opacity: 0 } 100% { transform: translate(40px, -80px); opacity: 0 } }
+    @keyframes sp { 0%, 42% { opacity: 0; transform: scale(0.2) } 52% { opacity: 1; transform: scale(1.2) } 58%, 88% { opacity: 1; transform: scale(1) } 95%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <g id="b">
+      <path d="M-10 0 L-24 -8 L-20 6 Z"/>
+      <ellipse rx="14" ry="11"/>
+      <circle cx="8" cy="-12" r="8"/>
+      <path d="M15 -15 L23 -12 L15 -9 Z" fill="#f0a030"/>
+      <circle cx="10" cy="-14" r="2" fill="#34423b"/>
+      <path d="M-8 -2 Q0 7 8 0" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <!-- branch -->
+  <path d="M14 104 H210" stroke="#a0703c" stroke-width="7" stroke-linecap="round"/>
+  <!-- ordinary birds, all the same -->
+  <g fill="#9aa5a0">
+    <use href="#b" x="40" y="89"/>
+    <use href="#b" x="76" y="89"/>
+    <use href="#b" x="112" y="89"/>
+    <use href="#b" x="148" y="89"/>
+  </g>
+  <!-- one special bird -->
+  <g class="fly">
+    <path d="M200 64 L194 52 M204 62 L204 48 M208 64 L214 52" stroke="#d9534f" stroke-width="4" stroke-linecap="round"/>
+    <use href="#b" x="194" y="89" fill="#f4c542" transform="translate(194 100) scale(1.25) translate(-194 -100)"/>
+  </g>
+  <g class="sp" fill="#f4c542">
+    <path d="M216 52 L219 61 L228 64 L219 67 L216 76 L213 67 L204 64 L213 61 Z"/>
+    <path d="M168 50 L170 56 L176 58 L170 60 L168 66 L166 60 L160 58 L166 56 Z"/>
+  </g>
+</svg>

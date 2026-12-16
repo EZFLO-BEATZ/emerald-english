@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .waveA { transform-origin: 72px 92px; animation: waveA 4s ease-in-out infinite; }
+    .waveB { transform-origin: 168px 92px; animation: waveB 4s ease-in-out infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 4s ease-in-out infinite; }
+    @keyframes waveA { 0%, 100% { transform: rotate(140deg) } 10%, 30%, 50%, 86% { transform: rotate(0) } 20%, 40% { transform: rotate(-22deg) } }
+    @keyframes waveB { 0%, 24%, 100% { transform: rotate(-140deg) } 34%, 54%, 86% { transform: rotate(0) } 44% { transform: rotate(22deg) } }
+    @keyframes heart { 0%, 50% { opacity: 0; transform: scale(0.3) } 60%, 86% { opacity: 1; transform: scale(1) } 95%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="16" y1="140" x2="224" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- houses -->
+  <path d="M14 138 V70 L40 48 L66 70 V138" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M226 138 V70 L200 48 L174 70 V138" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="22" y="104" width="20" height="34" rx="2" fill="#a0703c"/>
+  <rect x="198" y="104" width="20" height="34" rx="2" fill="#a0703c"/>
+  <!-- neighbour A -->
+  <path class="waveA" d="M72 92 L88 64" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+  <rect x="50" y="86" width="26" height="52" rx="11" fill="#4a90d9"/>
+  <circle cx="63" cy="72" r="13" fill="#f2c9a0"/>
+  <circle cx="68" cy="69" r="2.5" fill="#34423b"/>
+  <path d="M63 77 Q68 82 73 77" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <!-- neighbour B -->
+  <path class="waveB" d="M168 92 L152 64" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+  <rect x="164" y="86" width="26" height="52" rx="11" fill="#3fa66b"/>
+  <circle cx="177" cy="72" r="13" fill="#f2c9a0"/>
+  <circle cx="172" cy="69" r="2.5" fill="#34423b"/>
+  <path d="M167 77 Q172 82 177 77" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <!-- heart -->
+  <path class="heart" d="M134 48 C134 38 122 36 120 46 C118 36 106 38 106 48 C106 58 120 64 120 68 C120 64 134 58 134 48 Z" fill="#d9534f"/>
+</svg>

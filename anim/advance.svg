@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .hop { animation: hop 3.5s ease-in-out infinite; }
+    .arrow { animation: arrow 3.5s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.5s ease-in-out infinite; }
+    @keyframes hop {
+      0%, 100% { transform: translate(-56px, 24px); opacity: 0 }
+      6%, 26% { transform: translate(-56px, 24px); opacity: 1 }
+      38% { transform: translate(-28px, -22px); opacity: 1 }
+      48%, 86% { transform: translate(0, 0); opacity: 1 }
+      94% { transform: translate(0, 0); opacity: 0 }
+    }
+    @keyframes arrow { 0%, 8% { opacity: 0 } 16%, 40% { opacity: 1 } 50%, 100% { opacity: 0 } }
+    @keyframes spark { 0%, 46% { opacity: 0; transform: scale(0.3) } 56%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- three levels -->
+  <rect x="30" y="116" width="56" height="24" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="86" y="92" width="56" height="48" fill="#a9d4f5" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="142" y="68" width="56" height="72" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <!-- flag on the top level -->
+  <path d="M190 68 V26" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <path d="M190 26 L214 34 L190 42 Z" fill="#d9534f"/>
+  <!-- forward arrow -->
+  <path class="arrow" d="M104 62 Q128 34 150 40 M140 32 L152 40 L142 50" fill="none" stroke="#f0a030" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- sparkle on arrival -->
+  <path class="spark" d="M216 64 L220 72 L228 76 L220 80 L216 88 L212 80 L204 76 L212 72 Z" fill="#f4c542"/>
+  <!-- creature (base pose: on top level) -->
+  <g class="hop">
+    <path d="M152 52 L150 36 L162 46 Z M180 52 L182 36 L170 46 Z" fill="#f0a030" class="inks" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="166" cy="54" rx="18" ry="14" fill="#f0a030" class="inks" stroke-width="4"/>
+    <circle cx="161" cy="52" r="2.5" fill="#34423b"/>
+    <circle cx="172" cy="52" r="2.5" fill="#34423b"/>
+    <path d="M161 58 Q166 62 171 58" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .p { transform-box: fill-box; transform-origin: left center; }
+    .p2 { animation: p2 4s ease-in-out infinite; }
+    .p3 { animation: p3 4s ease-in-out infinite; }
+    @keyframes p2 { 0%, 10% { transform: scaleX(0) } 30%, 88% { transform: scaleX(1) } 96%, 100% { transform: scaleX(0) } }
+    @keyframes p3 { 0%, 34% { transform: scaleX(0) } 54%, 88% { transform: scaleX(1) } 96%, 100% { transform: scaleX(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- panel 1: seed in pot -->
+  <g>
+    <rect x="24" y="36" width="64" height="88" rx="4" fill="#ffffff" class="inks" stroke-width="4"/>
+    <ellipse cx="56" cy="94" rx="5" ry="4" fill="#a0703c"/>
+    <path d="M40 100 H72 L68 116 H44 Z" fill="#d9534f" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <!-- panel 2: sprout -->
+  <g class="p p2">
+    <rect x="88" y="36" width="64" height="88" rx="4" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path d="M120 100 V80 M120 86 Q110 84 108 74 Q118 74 120 84 M120 82 Q130 78 132 70 Q122 70 120 80" fill="#3fa66b" stroke="#3fa66b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M104 100 H136 L132 116 H108 Z" fill="#d9534f" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <!-- panel 3: flower -->
+  <g class="p p3">
+    <rect x="152" y="36" width="64" height="88" rx="4" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path d="M184 100 V64 M184 84 Q172 82 170 72 Q182 72 184 82" fill="#3fa66b" stroke="#3fa66b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="184" cy="58" r="12" fill="#f0a030"/>
+    <circle cx="184" cy="58" r="5" fill="#f4c542"/>
+    <path d="M168 100 H200 L196 116 H172 Z" fill="#d9534f" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

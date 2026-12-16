@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .pen { transform-box: view-box; transform-origin: 142px 84px; transform: rotate(-38deg); animation: pen 4s ease-in-out infinite; }
+    .c1 { animation: c1 4s ease-out infinite; } .c2 { animation: c2 4s ease-out infinite; } .c3 { animation: c3 4s ease-out infinite; }
+    @keyframes pen {
+      0%, 6% { transform: rotate(38deg) } 11% { transform: rotate(32deg) } 15% { transform: rotate(38deg) }
+      22% { transform: rotate(0) } 27% { transform: rotate(-6deg) } 31% { transform: rotate(0) }
+      38% { transform: rotate(-38deg) } 43% { transform: rotate(-44deg) } 47%, 90% { transform: rotate(-38deg) }
+      100% { transform: rotate(38deg) }
+    }
+    @keyframes c1 { 0%, 10% { opacity: 0 } 14%, 90% { opacity: 1 } 97%, 100% { opacity: 0 } }
+    @keyframes c2 { 0%, 26% { opacity: 0 } 30%, 90% { opacity: 1 } 97%, 100% { opacity: 0 } }
+    @keyframes c3 { 0%, 42% { opacity: 0 } 46%, 90% { opacity: 1 } 97%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- big project board -->
+  <rect x="22" y="24" width="96" height="112" rx="8" fill="#a0703c" class="inks" stroke-width="4"/>
+  <rect x="32" y="36" width="76" height="90" rx="4" fill="#ffffff"/>
+  <rect x="56" y="16" width="28" height="12" rx="4" fill="#9aa5a0" class="inks" stroke-width="4"/>
+  <path d="M42 54 H74 M42 82 H74 M42 110 H74" stroke="#9aa5a0" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#ffffff" stroke="#34423b" stroke-width="3">
+    <rect x="84" y="46" width="16" height="16" rx="3"/>
+    <rect x="84" y="74" width="16" height="16" rx="3"/>
+    <rect x="84" y="102" width="16" height="16" rx="3"/>
+  </g>
+  <g fill="none" stroke="#3fa66b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path class="c1" d="M86 54 L92 60 L102 44"/>
+    <path class="c2" d="M86 82 L92 88 L102 72"/>
+    <path class="c3" d="M86 110 L92 116 L102 100"/>
+  </g>
+  <!-- worker, sleeves rolled up -->
+  <g class="inks" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M150 116 L148 138 M162 116 L164 138"/>
+    <path d="M168 90 L178 104"/>
+  </g>
+  <rect x="140" y="78" width="30" height="42" rx="9" fill="#4a90d9"/>
+  <circle cx="155" cy="60" r="14" fill="#f2c9a0"/>
+  <circle cx="149" cy="58" r="2.5" fill="#34423b"/>
+  <path d="M144 52 L152 54" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M146 67 H153" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <!-- arm + pencil, swinging from the shoulder -->
+  <g class="pen">
+    <path d="M142 84 L120 84" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <path d="M118 84 L100 84" stroke="#f0a030" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="119" cy="84" r="5" fill="#f2c9a0"/>
+  </g>
+</svg>

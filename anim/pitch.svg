@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .idea { animation: idea 3.5s ease-in-out infinite; }
+    .glow { transform-box: fill-box; transform-origin: center; animation: glow 3.5s ease-in-out infinite; }
+    .nod { transform-box: fill-box; transform-origin: center bottom; animation: nod 3.5s ease-in-out infinite; }
+    @keyframes idea { 0%, 10% { transform: translate(-34px, 30px); opacity: 0 } 18% { transform: translate(-34px, 30px); opacity: 1 } 42%, 88% { transform: translate(0, 0); opacity: 1 } 96%, 100% { transform: translate(0, 0); opacity: 0 } }
+    @keyframes glow { 0%, 42% { opacity: 0; transform: scale(0.6) } 52%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes nod { 0%, 56% { transform: translateY(0) } 62% { transform: translateY(5px) } 68% { transform: translateY(0) } 74% { transform: translateY(5px) } 80%, 100% { transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- presenter (left), arm offering forward -->
+  <path d="M46 122 V140 M60 122 V140" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <rect x="36" y="80" width="34" height="46" rx="12" fill="#3fa66b"/>
+  <path d="M64 92 L84 86 L94 76" fill="none" stroke="#3fa66b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="54" cy="62" r="15" fill="#f2c9a0"/>
+  <path d="M40 58 Q44 44 60 46 Q70 48 68 58 Q56 52 40 58 Z" fill="#a0703c"/>
+  <circle cx="60" cy="62" r="2.5" fill="#34423b"/>
+  <path d="M57 69 Q61 72 65 68" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- boss (right), bigger, with tie -->
+  <path d="M174 122 V140 M190 122 V140" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <rect x="162" y="72" width="42" height="56" rx="14" fill="#4a90d9"/>
+  <path d="M183 74 L178 96 L183 104 L188 96 Z" fill="#d9534f"/>
+  <g class="nod">
+    <circle cx="183" cy="52" r="18" fill="#f2c9a0"/>
+    <circle cx="175" cy="52" r="2.5" fill="#34423b"/>
+    <path d="M168 44 L178 46" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M172 60 Q176 63 180 60" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- the idea: a lightbulb offered to the boss -->
+  <g class="idea">
+    <path class="glow" d="M128 22 V14 M108 30 L102 24 M148 30 L154 24 M102 48 H94 M154 48 H162" stroke="#f4c542" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="128" cy="48" r="16" fill="#f4c542" class="inks" stroke-width="4"/>
+    <rect x="120" y="62" width="16" height="12" rx="3" fill="#9aa5a0" class="inks" stroke-width="4"/>
+  </g>
+</svg>

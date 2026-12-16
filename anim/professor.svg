@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .arm { transform-origin: 66px 92px; animation: arm 4s ease-in-out infinite; }
+    .o1 { animation: o1 4s ease-in-out infinite; }
+    .o2 { animation: o2 4s ease-in-out infinite; }
+    .core { transform-box: fill-box; transform-origin: center; animation: core 4s ease-in-out infinite; }
+    @keyframes arm { 0%, 100% { transform: rotate(40deg) } 14%, 86% { transform: rotate(0) } 30% { transform: rotate(-6deg) } 50% { transform: rotate(4deg) } }
+    @keyframes o1 { 0%, 14% { stroke-dashoffset: 1 } 34%, 100% { stroke-dashoffset: 0 } }
+    @keyframes o2 { 0%, 34% { stroke-dashoffset: 1 } 54%, 100% { stroke-dashoffset: 0 } }
+    @keyframes core { 0%, 54% { transform: scale(0) } 62%, 86% { transform: scale(1); opacity: 1 } 95%, 100% { transform: scale(1); opacity: 0 } }
+    .fade { animation: fade 4s ease-in-out infinite; }
+    @keyframes fade { 0%, 86% { opacity: 1 } 95% { opacity: 0 } 100% { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="16" y1="140" x2="224" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- blackboard -->
+  <rect x="96" y="20" width="126" height="90" rx="4" fill="#1f7a4d" stroke="#a0703c" stroke-width="6"/>
+  <g class="fade" fill="none" stroke="#ffffff" stroke-width="4">
+    <ellipse class="o1" cx="159" cy="65" rx="38" ry="13" transform="rotate(30 159 65)" pathLength="1" stroke-dasharray="1"/>
+    <ellipse class="o2" cx="159" cy="65" rx="38" ry="13" transform="rotate(-30 159 65)" pathLength="1" stroke-dasharray="1"/>
+  </g>
+  <circle class="core" cx="159" cy="65" r="7" fill="#f4c542"/>
+  <!-- professor in lab coat and cap -->
+  <path d="M44 136 V92 Q44 80 56 80 H66 Q78 80 78 92 V136 Z" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="61" y1="84" x2="61" y2="134" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="61" cy="62" r="14" fill="#f2c9a0"/>
+  <circle cx="68" cy="62" r="2.5" fill="#34423b"/>
+  <circle cx="68" cy="62" r="4" fill="none" stroke="#34423b" stroke-width="2.5"/>
+  <path d="M40 46 L61 38 L82 46 L61 54 Z" class="ink"/>
+  <path d="M78 47 V60" stroke="#f0a030" stroke-width="3" stroke-linecap="round"/>
+  <!-- pointer arm -->
+  <g class="arm">
+    <line x1="66" y1="92" x2="88" y2="80" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+    <line x1="88" y1="80" x2="118" y2="62" stroke="#a0703c" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

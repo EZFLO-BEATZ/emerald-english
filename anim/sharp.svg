@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .arm { transform-origin: 88px 88px; animation: arm 3.5s ease-in-out infinite; }
+    .q1 { animation: q1 3.5s ease-in-out infinite; }
+    .q2 { animation: q2 3.5s ease-in-out infinite; }
+    .bulb { transform-box: fill-box; transform-origin: center; animation: bulb 3.5s ease-in-out infinite; }
+    @keyframes arm { 0%, 22% { transform: rotate(165deg) } 32%, 88% { transform: rotate(0) } 96%, 100% { transform: rotate(165deg) } }
+    @keyframes q1 { 0%, 6% { opacity: 0 } 12%, 20% { opacity: 1 } 26%, 100% { opacity: 0 } }
+    @keyframes q2 { 0%, 6% { opacity: 0 } 12%, 88% { opacity: 1 } 96%, 100% { opacity: 0 } }
+    @keyframes bulb { 0%, 22% { opacity: 0; transform: scale(0.3) } 30% { opacity: 1; transform: scale(1.2) } 36%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- sharp student: answers at once -->
+  <path class="arm" d="M88 88 L97 54" stroke="#4a90d9" stroke-width="8" stroke-linecap="round"/>
+  <rect x="60" y="78" width="32" height="46" rx="12" fill="#4a90d9"/>
+  <circle cx="76" cy="62" r="15" fill="#f2c9a0"/>
+  <circle cx="71" cy="60" r="2.5" fill="#34423b"/>
+  <circle cx="81" cy="60" r="2.5" fill="#34423b"/>
+  <path d="M71 68 Q76 72 81 68" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="q1 inks" d="M70 28 Q70 18 78 18 Q86 18 86 26 Q86 32 78 34 V38" fill="none" stroke-width="5" stroke-linecap="round" opacity="0"/>
+  <g class="bulb">
+    <circle cx="58" cy="26" r="12" fill="#f4c542" class="inks" stroke-width="3"/>
+    <rect x="52" y="38" width="12" height="7" rx="2" fill="#9aa5a0"/>
+  </g>
+  <!-- other student: still thinking -->
+  <rect x="148" y="78" width="32" height="46" rx="12" fill="#3fa66b"/>
+  <circle cx="164" cy="62" r="15" fill="#f2c9a0"/>
+  <circle cx="159" cy="60" r="2.5" fill="#34423b"/>
+  <circle cx="169" cy="60" r="2.5" fill="#34423b"/>
+  <path class="q2 inks" d="M158 28 Q158 18 166 18 Q174 18 174 26 Q174 32 166 34 V38" fill="none" stroke-width="5" stroke-linecap="round"/>
+  <!-- desk -->
+  <rect x="34" y="112" width="172" height="12" rx="3" fill="#a0703c" class="inks" stroke-width="4"/>
+  <path d="M48 124 V138 M192 124 V138" class="inks" stroke-width="5" stroke-linecap="round"/>
+</svg>

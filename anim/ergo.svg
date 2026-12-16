@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .rain { animation: rain 3.5s linear infinite; }
+    .arrow { transform-box: fill-box; transform-origin: left center; animation: arrow 3.5s ease-in-out infinite; }
+    .kid { animation: kid 3.5s ease-in-out infinite; }
+    .tick { transform-box: fill-box; transform-origin: center; animation: tick 3.5s ease-in-out infinite; }
+    @keyframes rain {
+      0%, 46% { transform: translateY(-8px); opacity: 0 }
+      15%, 61% { opacity: 1 }
+      45%, 91% { transform: translateY(8px); opacity: 0 }
+      100% { transform: translateY(-8px); opacity: 0 }
+    }
+    @keyframes arrow { 0%, 22% { transform: scaleX(0); opacity: 0 } 36%, 88% { transform: scaleX(1); opacity: 1 } 100% { transform: scaleX(0); opacity: 0 } }
+    @keyframes kid { 0%, 36% { transform: translateY(8px); opacity: 0 } 48%, 88% { transform: translateY(0); opacity: 1 } 100% { transform: translateY(8px); opacity: 0 } }
+    @keyframes tick { 0%, 50% { transform: scale(0) } 60%, 88% { transform: scale(1) } 98%, 100% { transform: scale(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- rain cloud -->
+  <path class="rain" d="M38 74 v10 M56 78 v10 M74 74 v10 M46 98 v10 M66 100 v10" stroke="#4a90d9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M30 64 A13 13 0 0 1 36 39 A19 19 0 0 1 72 34 A15 15 0 0 1 84 64 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <!-- so... -->
+  <path d="M98 92 H132 M122 82 L134 92 L122 102" fill="none" class="arrow inks" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- house with person inside -->
+  <rect x="150" y="90" width="66" height="50" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M142 94 L183 58 L224 94 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="164" y="100" width="38" height="30" rx="3" fill="#a9d4f5" stroke="#34423b" stroke-width="3"/>
+  <g class="kid">
+    <path d="M171 129 Q171 120 183 120 Q195 120 195 129 Z" fill="#4a90d9"/>
+    <circle cx="183" cy="112" r="8" fill="#f2c9a0"/>
+    <circle cx="180" cy="111" r="1.6" fill="#34423b"/>
+    <circle cx="186" cy="111" r="1.6" fill="#34423b"/>
+  </g>
+  <path class="tick" d="M168 38 L178 48 L198 26" fill="none" stroke="#3fa66b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

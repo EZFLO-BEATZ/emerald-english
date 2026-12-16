@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .banner { transform-box: fill-box; transform-origin: left center; animation: banner 3.5s ease-in-out infinite; }
+    .storm { transform-box: fill-box; transform-origin: center; animation: storm 3.5s ease-in-out infinite; }
+    @keyframes banner { 0%, 8% { transform: scaleX(0); opacity: 1 } 22%, 86% { transform: scaleX(1); opacity: 1 } 95% { transform: scaleX(1); opacity: 0 } 100% { transform: scaleX(0); opacity: 1 } }
+    @keyframes storm { 0%, 26% { transform: scale(0.3); opacity: 0 } 38%, 86% { transform: scale(1); opacity: 1 } 95%, 100% { transform: scale(1); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- TV -->
+  <path d="M100 18 L116 32 M140 18 L124 32" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <rect x="40" y="32" width="160" height="104" rx="10" fill="#9aa5a0" class="inks" stroke-width="4"/>
+  <rect x="50" y="42" width="140" height="84" rx="4" fill="#a9d4f5"/>
+  <path d="M84 136 L78 146 M156 136 L162 146" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <!-- storm on screen -->
+  <g class="storm">
+    <path d="M100 82 H146 A12 12 0 0 0 142 59 A16 16 0 0 0 112 58 A12 12 0 0 0 100 82 Z" fill="#9aa5a0" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M126 80 L118 92 H126 L120 104 L134 88 H126 L132 80 Z" fill="#f4c542" stroke="#34423b" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <!-- breaking news banner -->
+  <g class="banner">
+    <rect x="50" y="104" width="140" height="22" fill="#d9534f"/>
+    <circle cx="64" cy="115" r="8" fill="#f4c542"/>
+    <path d="M64 110 V116" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="64" cy="120" r="1.6" fill="#34423b"/>
+    <path d="M80 111 H170 M80 119 H140" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

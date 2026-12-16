@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <defs>
+    <g id="b">
+      <circle r="9"/>
+      <path d="M8 -3 L15 0 L8 3 Z" fill="#f0a030"/>
+      <circle cx="3" cy="-3" r="1.6" fill="#34423b"/>
+    </g>
+  </defs>
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .cloud { transform-origin: 62px 102px; animation: grow 4s ease-in-out infinite; }
+    .bd { transform-box: fill-box; transform-origin: center; animation: pop 4s ease-out infinite; }
+    .b2 { animation: pop 4s -3.88s ease-out infinite; }
+    .b3 { animation: pop 4s -3.76s ease-out infinite; }
+    .b4 { animation: pop 4s -3.64s ease-out infinite; }
+    .b5 { animation: pop 4s -3.52s ease-out infinite; }
+    .b6 { animation: pop 4s -3.4s ease-out infinite; }
+    .b7 { animation: pop 4s -3.28s ease-out infinite; }
+    .b8 { animation: pop 4s -3.16s ease-out infinite; }
+    @keyframes grow { 0% { transform: scale(0.35) } 25%, 88% { transform: scale(1) } 100% { transform: scale(0.35) } }
+    @keyframes pop {
+      0% { transform: scale(0) }
+      5% { transform: scale(1.2) }
+      8%, 70% { transform: scale(1) }
+      75%, 100% { transform: scale(0) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- person -->
+  <rect x="18" y="112" width="36" height="40" rx="12" fill="#4a90d9"/>
+  <circle cx="36" cy="96" r="15" fill="#f2c9a0"/>
+  <circle cx="41" cy="94" r="2" fill="#34423b"/>
+  <circle cx="56" cy="80" r="4" fill="#ffffff" class="inks" stroke-width="3"/>
+  <!-- head full of birds -->
+  <g class="cloud">
+    <rect x="62" y="12" width="164" height="90" rx="30" fill="#ffffff" class="inks" stroke-width="4"/>
+    <g transform="translate(86 36)"><use class="bd" href="#b" fill="#4a90d9"/></g>
+    <g transform="translate(120 30)"><use class="bd b2" href="#b" fill="#d9534f"/></g>
+    <g transform="translate(156 34)"><use class="bd b3" href="#b" fill="#3fa66b"/></g>
+    <g transform="translate(192 32)"><use class="bd b4" href="#b" fill="#f4c542"/></g>
+    <g transform="translate(100 70)"><use class="bd b5" href="#b" fill="#a0703c"/></g>
+    <g transform="translate(136 68)"><use class="bd b6" href="#b" fill="#1f7a4d"/></g>
+    <g transform="translate(172 72)"><use class="bd b7" href="#b" fill="#a9d4f5"/></g>
+    <g transform="translate(204 68)"><use class="bd b8" href="#b" fill="#9aa5a0"/></g>
+  </g>
+</svg>

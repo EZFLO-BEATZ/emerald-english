@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .area { animation: area 4s ease-in-out infinite; }
+    .mts { transform-box: fill-box; transform-origin: center bottom; animation: mts 4s ease-out infinite; }
+    .pin { animation: pin 4s ease-in infinite; }
+    @keyframes pin { 0%, 8% { transform: translateY(-40px); opacity: 0 } 12% { opacity: 1 } 24%, 88% { transform: translateY(0); opacity: 1 } 95%, 100% { transform: translateY(0); opacity: 0 } }
+    @keyframes area { 0%, 24%, 100% { fill: #9aa5a0 } 32%, 90% { fill: #3fa66b } }
+    @keyframes mts { 0%, 30% { transform: scaleY(0); opacity: 0 } 32% { opacity: 1 } 46%, 90% { transform: scaleY(1); opacity: 1 } 97%, 100% { transform: scaleY(0); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g transform="translate(0 8)">
+  <!-- map with three regions -->
+  <path d="M44 46 L110 28 L118 82 L92 136 L36 108 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M118 82 L206 102 L172 134 L92 136 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M110 28 L198 40 L206 102 L118 82 Z" fill="#3fa66b" class="area inks" stroke-width="4" stroke-linejoin="round"/>
+  <!-- mountains in the chosen region -->
+  <path class="mts" d="M126 78 L142 50 L158 82 Z M148 82 L168 44 L188 88 Z M170 88 L186 62 L200 92 Z" fill="#a0703c" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+  <!-- pin -->
+  <g class="pin">
+    <path d="M168 40 L158 22 A12 12 0 1 1 178 22 Z" fill="#d9534f" class="inks" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="168" cy="16" r="4" fill="#ffffff"/>
+  </g>
+  </g>
+</svg>

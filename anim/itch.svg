@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .hop { animation: hop 3.5s ease-in-out infinite; }
+    .bubble { transform-box: fill-box; transform-origin: left bottom; animation: bubble 3.5s ease-in-out infinite; }
+    .plane { animation: plane 3.5s ease-in-out infinite; }
+    @keyframes hop {
+      0%, 14%, 22%, 30%, 38%, 46%, 100% { transform: translateY(0) }
+      18%, 34% { transform: translateY(-12px) }
+      26%, 42% { transform: translateY(-4px) }
+    }
+    @keyframes bubble { 0%, 4% { opacity: 0; transform: scale(0.3) } 14%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes plane { 0%, 14% { transform: translate(-30px, 8px) } 46%, 100% { transform: translate(0, 0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="16" y1="140" x2="224" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- suitcase -->
+  <path d="M28 104 V96 H44 V104" fill="none" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="20" y="104" width="32" height="34" rx="5" fill="#f0a030" class="inks" stroke-width="4"/>
+  <!-- eager person -->
+  <g class="hop">
+    <path d="M78 118 L74 138 M90 118 L94 138" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <path d="M72 94 L60 80 M96 94 L108 80" fill="none" stroke="#4a90d9" stroke-width="7" stroke-linecap="round"/>
+    <rect x="70" y="86" width="28" height="36" rx="10" fill="#4a90d9"/>
+    <circle cx="84" cy="70" r="15" fill="#f2c9a0"/>
+    <circle cx="80" cy="67" r="2.5" fill="#34423b"/>
+    <circle cx="90" cy="67" r="2.5" fill="#34423b"/>
+    <path d="M79 75 Q85 81 91 75" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- thought bubble with a plane -->
+  <g class="bubble">
+    <circle cx="108" cy="54" r="4" fill="#ffffff" class="inks" stroke-width="3"/>
+    <circle cx="120" cy="44" r="6" fill="#ffffff" class="inks" stroke-width="3"/>
+    <ellipse cx="172" cy="44" rx="52" ry="30" fill="#ffffff" class="inks" stroke-width="4"/>
+    <g transform="translate(172 44)">
+      <g class="plane" fill="#4a90d9" stroke="#34423b" stroke-width="3" stroke-linejoin="round">
+        <path d="M-4 -2 L-14 -20 H-6 L10 -2 Z M-4 2 L-14 20 H-6 L10 2 Z M-20 -3 L-26 -14 H-20 L-12 -3 Z"/>
+        <path d="M-26 0 Q-26 -5 -20 -5 H18 Q28 -5 30 0 Q28 5 18 5 H-20 Q-26 5 -26 0 Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

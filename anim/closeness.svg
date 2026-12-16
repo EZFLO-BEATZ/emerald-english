@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .left { animation: left 3.5s ease-in-out infinite; }
+    .right { animation: right 3.5s ease-in-out infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 3.5s ease-in-out infinite; }
+    @keyframes left { 0%, 8% { transform: translateX(-36px) } 36%, 88% { transform: translateX(0) } 100% { transform: translateX(-36px) } }
+    @keyframes right { 0%, 8% { transform: translateX(36px) } 36%, 88% { transform: translateX(0) } 100% { transform: translateX(36px) } }
+    @keyframes heart { 0%, 36% { opacity: 0; transform: translateY(8px) scale(0.4) } 48%, 84% { opacity: 1; transform: translateY(0) scale(1) } 94%, 100% { opacity: 0; transform: translateY(0) scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- heart -->
+  <path class="heart" d="M134 34 C134 24 122 22 120 32 C118 22 106 24 106 34 C106 44 120 50 120 54 C120 50 134 44 134 34 Z" fill="#d9534f"/>
+  <!-- parent left -->
+  <g class="left">
+    <rect x="70" y="80" width="32" height="58" rx="10" fill="#3fa66b"/>
+    <circle cx="86" cy="64" r="14" fill="#f2c9a0"/>
+    <circle cx="82" cy="62" r="2.5" fill="#34423b"/>
+    <circle cx="91" cy="62" r="2.5" fill="#34423b"/>
+    <path d="M81 69 Q86 74 91 69" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- parent right -->
+  <g class="right">
+    <rect x="138" y="80" width="32" height="58" rx="10" fill="#4a90d9"/>
+    <circle cx="154" cy="64" r="14" fill="#f2c9a0"/>
+    <circle cx="149" cy="62" r="2.5" fill="#34423b"/>
+    <circle cx="158" cy="62" r="2.5" fill="#34423b"/>
+    <path d="M149 69 Q154 74 159 69" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- child -->
+  <rect x="106" y="102" width="28" height="36" rx="9" fill="#f0a030"/>
+  <circle cx="120" cy="88" r="12" fill="#f2c9a0"/>
+  <circle cx="116" cy="86" r="2.5" fill="#34423b"/>
+  <circle cx="124" cy="86" r="2.5" fill="#34423b"/>
+  <path d="M116 92 Q120 96 124 92" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+</svg>

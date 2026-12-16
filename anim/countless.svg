@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .s1, .s2, .s3, .s4 { transform-box: fill-box; transform-origin: center; }
+    .s1 { animation: s1 4s ease-out infinite; }
+    .s2 { animation: s2 4s ease-out infinite; }
+    .s3 { animation: s3 4s ease-out infinite; }
+    .s4 { animation: s4 4s ease-out infinite; }
+    @keyframes s1 { 0%, 2% { opacity: 0; transform: scale(0.6) } 10%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(0.6) } }
+    @keyframes s2 { 0%, 12% { opacity: 0; transform: scale(0.6) } 20%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(0.6) } }
+    @keyframes s3 { 0%, 22% { opacity: 0; transform: scale(0.6) } 30%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(0.6) } }
+    @keyframes s4 { 0%, 32% { opacity: 0; transform: scale(0.6) } 40%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(0.6) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- night sky -->
+  <rect x="12" y="10" width="216" height="140" rx="14" fill="#4a90d9"/>
+  <!-- stars, appearing in four waves -->
+  <path class="s1" fill="#f4c542" d="M106 34Q106 41 113 41Q106 41 106 48Q106 41 99 41Q106 41 106 34ZM131 25Q131 30 136 30Q131 30 131 35Q131 30 126 30Q131 30 131 25ZM36 46Q36 50 40 50Q36 50 36 54Q36 50 32 50Q36 50 36 46ZM198 83Q198 90 205 90Q198 90 198 97Q198 90 191 90Q198 90 198 83ZM201 59Q201 66 208 66Q201 66 201 73Q201 66 194 66Q201 66 201 59ZM91 54Q91 58 95 58Q91 58 91 62Q91 58 87 58Q91 58 91 54ZM156 79Q156 85 162 85Q156 85 156 91Q156 85 150 85Q156 85 156 79ZM94 23Q94 27 98 27Q94 27 94 31Q94 27 90 27Q94 27 94 23ZM74 17Q74 23 80 23Q74 23 74 29Q74 23 68 23Q74 23 74 17Z"/>
+  <path class="s2" fill="#f4c542" d="M190 24Q190 28 194 28Q190 28 190 32Q190 28 186 28Q190 28 190 24ZM47 85Q47 92 54 92Q47 92 47 99Q47 92 40 92Q47 92 47 85ZM98 70Q98 75 103 75Q98 75 98 80Q98 75 93 75Q98 75 98 70ZM116 55Q116 60 121 60Q116 60 116 65Q116 60 111 60Q116 60 116 55ZM29 75Q29 81 35 81Q29 81 29 87Q29 81 23 81Q29 81 29 75ZM50 17Q50 22 55 22Q50 22 50 27Q50 22 45 22Q50 22 50 17ZM211 21Q211 25 215 25Q211 25 211 29Q211 25 207 25Q211 25 211 21ZM24 57Q24 64 31 64Q24 64 24 71Q24 64 17 64Q24 64 24 57ZM133 53Q133 57 137 57Q133 57 133 61Q133 57 129 57Q133 57 133 53Z"/>
+  <path class="s3" fill="#f4c542" d="M161 28Q161 34 167 34Q161 34 161 40Q161 34 155 34Q161 34 161 28ZM55 46Q55 50 59 50Q55 50 55 54Q55 50 51 50Q55 50 55 46ZM170 56Q170 61 175 61Q170 61 170 66Q170 61 165 61Q170 61 170 56ZM150 58Q150 65 157 65Q150 65 150 72Q150 65 143 65Q150 65 150 58ZM67 96Q67 100 71 100Q67 100 67 104Q67 100 63 100Q67 100 67 96ZM81 84Q81 90 87 90Q81 90 81 96Q81 90 75 90Q81 90 81 84ZM146 37Q146 44 153 44Q146 44 146 51Q146 44 139 44Q146 44 146 37ZM184 71Q184 76 189 76Q184 76 184 81Q184 76 179 76Q184 76 184 71ZM24 94Q24 98 28 98Q24 98 24 102Q24 98 20 98Q24 98 24 94Z"/>
+  <path class="s4" fill="#f4c542" d="M33 26Q33 33 40 33Q33 33 33 40Q33 33 26 33Q33 33 33 26ZM171 89Q171 96 178 96Q171 96 171 103Q171 96 164 96Q171 96 171 89ZM182 41Q182 48 189 48Q182 48 182 55Q182 48 175 48Q182 48 182 41ZM66 60Q66 65 71 65Q66 65 66 70Q66 65 61 65Q66 65 66 60ZM83 37Q83 41 87 41Q83 41 83 45Q83 41 79 41Q83 41 83 37ZM213 46Q213 51 218 51Q213 51 213 56Q213 51 208 51Q213 51 213 46ZM46 65Q46 72 53 72Q46 72 46 79Q46 72 39 72Q46 72 46 65ZM215 83Q215 89 221 89Q215 89 215 95Q215 89 209 89Q215 89 215 83ZM115 71Q115 77 121 77Q115 77 115 83Q115 77 109 77Q115 77 115 71Z"/>
+  <!-- hill and stargazer -->
+  <path d="M12 132 Q120 116 228 132 V136 Q228 150 214 150 H26 Q12 150 12 136 Z" fill="#3fa66b"/>
+  <rect x="108" y="118" width="24" height="28" rx="9" fill="#d9534f"/>
+  <circle cx="120" cy="106" r="12" fill="#f2c9a0"/>
+  <circle cx="115" cy="101" r="2.5" fill="#34423b"/>
+  <circle cx="125" cy="101" r="2.5" fill="#34423b"/>
+  <circle cx="120" cy="111" r="2.5" fill="#34423b"/>
+</svg>

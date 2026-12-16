@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .t1 { animation: t1 3.5s ease-in infinite; }
+    .t2 { animation: t2 3.5s ease-in infinite; }
+    .t3 { animation: t3 3.5s ease-in infinite; }
+    .bag { transform-box: fill-box; transform-origin: center bottom; transform: scale(1.18, 1.06); animation: bag 3.5s ease-in-out infinite; }
+    .strain { animation: strain 3.5s ease-in-out infinite; }
+    @keyframes t1 { 0%, 4% { transform: translateY(-80px); opacity: 0 } 6% { opacity: 1 } 14%, 90% { transform: translateY(0); opacity: 1 } 97%, 100% { transform: translateY(0); opacity: 0 } }
+    @keyframes t2 { 0%, 16% { transform: translateY(-80px); opacity: 0 } 18% { opacity: 1 } 26%, 90% { transform: translateY(0); opacity: 1 } 97%, 100% { transform: translateY(0); opacity: 0 } }
+    @keyframes t3 { 0%, 28% { transform: translateY(-80px); opacity: 0 } 30% { opacity: 1 } 38%, 90% { transform: translateY(0); opacity: 1 } 97%, 100% { transform: translateY(0); opacity: 0 } }
+    @keyframes bag {
+      0%, 13%, 100% { transform: scale(1, 1) }
+      16%, 25% { transform: scale(1.06, 1.02) }
+      28%, 37% { transform: scale(1.12, 1.04) }
+      40%, 90% { transform: scale(1.18, 1.06) }
+    }
+    @keyframes strain { 0%, 40% { opacity: 0 } 46%, 88% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- toys poking out of the top -->
+  <g class="t1">
+    <circle cx="100" cy="66" r="16" fill="#d9534f" class="inks" stroke-width="4"/>
+    <path d="M86 60 Q100 70 114 60" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g class="t2">
+    <circle cx="124" cy="46" r="7" fill="#a0703c" class="inks" stroke-width="4"/>
+    <circle cx="144" cy="46" r="7" fill="#a0703c" class="inks" stroke-width="4"/>
+    <circle cx="134" cy="60" r="16" fill="#a0703c" class="inks" stroke-width="4"/>
+    <path d="M129 58 h0 M139 58 h0" stroke="#34423b" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g class="t3">
+    <rect x="148" y="52" width="14" height="30" rx="3" fill="#f4c542" class="inks" stroke-width="4" transform="rotate(20 155 67)"/>
+  </g>
+  <!-- school bag -->
+  <g class="bag">
+    <rect x="80" y="72" width="80" height="66" rx="16" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <rect x="98" y="100" width="44" height="24" rx="6" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  </g>
+  <!-- strain lines -->
+  <path d="M58 90 L48 84 M56 108 H44 M58 126 L48 132 M182 90 L192 84 M184 108 H196 M182 126 L192 132" class="strain inks" stroke-width="4" stroke-linecap="round"/>
+</svg>

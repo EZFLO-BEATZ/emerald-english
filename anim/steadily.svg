@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .bar { transform-box: fill-box; transform-origin: center bottom; }
+    .b1 { animation: b1 4s ease-in-out infinite; }
+    .b2 { animation: b2 4s ease-in-out infinite; }
+    .b3 { animation: b3 4s ease-in-out infinite; }
+    .b4 { animation: b4 4s ease-in-out infinite; }
+    .arrow { animation: arrow 4s ease-in-out infinite; }
+    @keyframes b1 { 0%, 4% { transform: scaleY(0) } 14%, 86% { transform: scaleY(1) } 96%, 100% { transform: scaleY(0) } }
+    @keyframes b2 { 0%, 18% { transform: scaleY(0) } 28%, 86% { transform: scaleY(1) } 96%, 100% { transform: scaleY(0) } }
+    @keyframes b3 { 0%, 32% { transform: scaleY(0) } 42%, 86% { transform: scaleY(1) } 96%, 100% { transform: scaleY(0) } }
+    @keyframes b4 { 0%, 46% { transform: scaleY(0) } 56%, 86% { transform: scaleY(1) } 96%, 100% { transform: scaleY(0) } }
+    @keyframes arrow { 0%, 56% { opacity: 0 } 64%, 86% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="24" y1="138" x2="216" y2="138" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- bars grow one by one, same step each time -->
+  <rect class="bar b1" x="44" y="110" width="28" height="26" rx="4" fill="#3fa66b"/>
+  <rect class="bar b2" x="86" y="88" width="28" height="48" rx="4" fill="#3fa66b"/>
+  <rect class="bar b3" x="128" y="66" width="28" height="70" rx="4" fill="#3fa66b"/>
+  <rect class="bar b4" x="170" y="44" width="28" height="92" rx="4" fill="#3fa66b"/>
+  <!-- trend arrow -->
+  <g class="arrow" fill="none" stroke="#f0a030" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 96 L198 22"/>
+    <path d="M182 20 L200 21 L194 38"/>
+  </g>
+</svg>

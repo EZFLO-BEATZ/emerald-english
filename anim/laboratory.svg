@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .lean { transform-origin: 80px 110px; transform: rotate(18deg); animation: lean 3.5s ease-in-out infinite; }
+    .zoom { transform-box: fill-box; transform-origin: left bottom; animation: zoom 3.5s ease-in-out infinite; }
+    .germ { transform-box: fill-box; transform-origin: center; animation: germ 3.5s ease-in-out infinite; }
+    @keyframes lean { 0%, 10% { transform: rotate(0) } 30%, 86% { transform: rotate(18deg) } 100% { transform: rotate(0) } }
+    @keyframes zoom { 0%, 32% { transform: scale(0); opacity: 0 } 44%, 86% { transform: scale(1); opacity: 1 } 96%, 100% { transform: scale(0); opacity: 0 } }
+    @keyframes germ { 0%, 44% { transform: rotate(0) } 60% { transform: rotate(25deg) } 76%, 100% { transform: rotate(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- scientist -->
+  <g class="lean">
+    <rect x="62" y="70" width="40" height="44" rx="12" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path d="M82 72 V108" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="84" cy="52" r="15" fill="#f2c9a0"/>
+    <rect x="80" y="45" width="22" height="10" rx="5" fill="#a9d4f5" stroke="#34423b" stroke-width="3"/>
+    <path d="M98 84 L116 96" class="inks" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- bench -->
+  <rect x="20" y="108" width="200" height="9" rx="3" fill="#a0703c" class="inks" stroke-width="4"/>
+  <path d="M34 117 V140 M206 117 V140" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <!-- microscope -->
+  <rect x="116" y="98" width="34" height="10" rx="3" fill="#9aa5a0" class="inks" stroke-width="3"/>
+  <path d="M142 98 V70 Q142 60 132 60" fill="none" stroke="#9aa5a0" stroke-width="9" stroke-linecap="round"/>
+  <path d="M118 86 H140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <path d="M120 46 L130 78" stroke="#4a90d9" stroke-width="11" stroke-linecap="round"/>
+  <!-- test tubes -->
+  <rect x="186" y="74" width="12" height="34" rx="6" fill="#ffffff" class="inks" stroke-width="3"/>
+  <path d="M189 90 H195 V100 A3 3 0 0 1 189 100 Z" fill="#3fa66b"/>
+  <rect x="204" y="80" width="12" height="28" rx="6" fill="#ffffff" class="inks" stroke-width="3"/>
+  <path d="M207 92 H213 V102 A3 3 0 0 1 207 102 Z" fill="#d9534f"/>
+  <!-- magnified view -->
+  <g class="zoom">
+    <circle cx="176" cy="40" r="28" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path class="germ" d="M162 34 q4 -10 12 -4 q8 4 2 12 q-6 6 -12 0 q-5 -3 -2 -8 Z" fill="#3fa66b"/>
+    <circle class="germ" cx="186" cy="50" r="7" fill="#f0a030"/>
+    <circle cx="190" cy="28" r="4.5" fill="#d9534f"/>
+  </g>
+</svg>

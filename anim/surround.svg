@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .t { transform-box: fill-box; transform-origin: center bottom; }
+    .t1 { animation: t1 4s ease-out infinite; } .t2 { animation: t2 4s ease-out infinite; }
+    .t3 { animation: t3 4s ease-out infinite; } .t4 { animation: t4 4s ease-out infinite; }
+    .t5 { animation: t5 4s ease-out infinite; } .t6 { animation: t6 4s ease-out infinite; }
+    @keyframes t1 { 0%, 6% { transform: scale(0) } 14%, 88% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @keyframes t2 { 0%, 13% { transform: scale(0) } 21%, 88% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @keyframes t3 { 0%, 20% { transform: scale(0) } 28%, 88% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @keyframes t4 { 0%, 27% { transform: scale(0) } 35%, 88% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @keyframes t5 { 0%, 34% { transform: scale(0) } 42%, 88% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @keyframes t6 { 0%, 41% { transform: scale(0) } 49%, 88% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- trees in a ring -->
+  <g class="t t1"><rect x="40" y="122" width="8" height="18" fill="#a0703c"/><circle cx="44" cy="110" r="15" fill="#3fa66b" class="inks" stroke-width="4"/></g>
+  <g class="t t2"><rect x="50" y="76" width="8" height="16" fill="#a0703c"/><circle cx="54" cy="66" r="14" fill="#1f7a4d" class="inks" stroke-width="4"/></g>
+  <g class="t t3"><rect x="88" y="38" width="8" height="14" fill="#a0703c"/><circle cx="92" cy="28" r="14" fill="#3fa66b" class="inks" stroke-width="4"/></g>
+  <g class="t t4"><rect x="144" y="38" width="8" height="14" fill="#a0703c"/><circle cx="148" cy="28" r="14" fill="#1f7a4d" class="inks" stroke-width="4"/></g>
+  <g class="t t5"><rect x="182" y="76" width="8" height="16" fill="#a0703c"/><circle cx="186" cy="66" r="14" fill="#3fa66b" class="inks" stroke-width="4"/></g>
+  <g class="t t6"><rect x="192" y="122" width="8" height="18" fill="#a0703c"/><circle cx="196" cy="110" r="15" fill="#1f7a4d" class="inks" stroke-width="4"/></g>
+  <!-- house -->
+  <rect x="98" y="96" width="44" height="42" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M90 98 L120 70 L150 98 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="113" y="114" width="14" height="24" fill="#a0703c" class="inks" stroke-width="3"/>
+</svg>

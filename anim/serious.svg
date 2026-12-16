@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .bl, .br { transform-box: fill-box; transform-origin: center; }
+    .bl { animation: bl 3.5s ease-in-out infinite; }
+    .br { animation: br 3.5s ease-in-out infinite; }
+    .smile { animation: smile 3.5s ease-in-out infinite; }
+    .flat { animation: flat 3.5s ease-in-out infinite; }
+    @keyframes bl { 0%, 14%, 100% { transform: translateY(-4px) rotate(-22deg) } 26%, 88% { transform: translateY(0) rotate(0) } }
+    @keyframes br { 0%, 14%, 100% { transform: translateY(-4px) rotate(22deg) } 26%, 88% { transform: translateY(0) rotate(0) } }
+    @keyframes smile { 0%, 14%, 100% { opacity: 1 } 22%, 92% { opacity: 0 } }
+    @keyframes flat { 0%, 14%, 100% { opacity: 0 } 22%, 92% { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- chalkboard -->
+  <rect x="20" y="18" width="200" height="74" rx="4" fill="#1f7a4d" stroke="#a0703c" stroke-width="6"/>
+  <!-- teacher -->
+  <path d="M80 150 V132 Q80 108 120 108 Q160 108 160 132 V150 Z" fill="#4a90d9"/>
+  <path d="M112 108 L120 124 L128 108 Z" fill="#ffffff"/>
+  <circle cx="120" cy="72" r="34" fill="#f2c9a0"/>
+  <path d="M86 66 Q90 34 120 36 Q150 34 154 66 Q146 48 120 50 Q94 48 86 66 Z" fill="#34423b"/>
+  <circle cx="107" cy="74" r="4" fill="#34423b"/>
+  <circle cx="133" cy="74" r="4" fill="#34423b"/>
+  <path class="bl" d="M98 60 L114 66" stroke="#34423b" stroke-width="5" stroke-linecap="round"/>
+  <path class="br" d="M126 66 L142 60" stroke="#34423b" stroke-width="5" stroke-linecap="round"/>
+  <path class="smile" d="M108 87 Q120 98 132 87" fill="none" stroke="#34423b" stroke-width="5" stroke-linecap="round" opacity="0"/>
+  <path class="flat" d="M110 91 H130" stroke="#34423b" stroke-width="5" stroke-linecap="round"/>
+</svg>

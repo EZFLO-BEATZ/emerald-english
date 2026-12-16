@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .ball { animation: ball 4s ease-in-out infinite; }
+    .dog { animation: dog 4s ease-in-out infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 4s ease-in-out infinite; }
+    @keyframes ball {
+      0%, 8% { transform: translate(-62px, -22px) } 20% { transform: translate(-30px, -64px) } 32%, 66% { transform: translate(0, 0) }
+      78% { transform: translate(-30px, -64px) } 90%, 100% { transform: translate(-62px, -22px) }
+    }
+    @keyframes dog { 0%, 24%, 40%, 100% { transform: translateY(0) } 32% { transform: translateY(-10px) } }
+    @keyframes heart { 0%, 34% { opacity: 0; transform: scale(0.3) } 42%, 66% { opacity: 1; transform: scale(1) } 74%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="16" y1="140" x2="224" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- child -->
+  <path d="M52 118 L48 138 M64 118 L68 138" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <rect x="44" y="84" width="28" height="38" rx="11" fill="#f0a030"/>
+  <path d="M66 92 L82 84" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="58" cy="70" r="13" fill="#f2c9a0"/>
+  <circle cx="64" cy="67" r="2.5" fill="#34423b"/>
+  <path d="M59 75 Q64 80 69 75" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <!-- dog -->
+  <g class="dog">
+    <path d="M164 124 V138 M196 124 V138 M206 112 L218 98" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="182" cy="118" rx="28" ry="15" fill="#a0703c"/>
+    <circle cx="154" cy="100" r="16" fill="#a0703c"/>
+    <ellipse cx="164" cy="98" rx="6" ry="11" transform="rotate(-15 164 98)" fill="#34423b"/>
+    <circle cx="150" cy="96" r="2.5" fill="#34423b"/>
+    <circle cx="139" cy="102" r="3" fill="#34423b"/>
+    <circle class="ball" cx="144" cy="112" r="8" fill="#d9534f"/>
+  </g>
+  <!-- heart -->
+  <path class="heart" d="M124 54 C124 46 114 44 112 52 C110 44 100 46 100 54 C100 62 112 68 112 70 C112 68 124 62 124 54 Z" fill="#d9534f"/>
+</svg>

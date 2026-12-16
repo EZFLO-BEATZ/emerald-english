@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .fill { transform-origin: 44px 108px; transform: scaleX(0.75); animation: fill 4s ease-in-out infinite; }
+    .walker { animation: walk 4s ease-in-out infinite; }
+    @keyframes fill {
+      0%, 8%, 100% { transform: scaleX(0.08); opacity: 1 }
+      26%, 34% { transform: scaleX(0.35) }
+      52%, 60% { transform: scaleX(0.58) }
+      76%, 90% { transform: scaleX(0.75); opacity: 1 }
+      96% { transform: scaleX(0.75); opacity: 0 }
+      97% { transform: scaleX(0.08); opacity: 0 }
+    }
+    @keyframes walk {
+      0%, 8%, 100% { transform: translateX(-102px); opacity: 1 }
+      26%, 34% { transform: translateX(-61px) }
+      52%, 60% { transform: translateX(-26px) }
+      76%, 90% { transform: translateX(0); opacity: 1 }
+      96% { transform: translateX(0); opacity: 0 }
+      97% { transform: translateX(-102px); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- goal flag -->
+  <line x1="200" y1="92" x2="200" y2="48" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 48 L222 56 L200 64 Z" fill="#d9534f"/>
+  <!-- progress bar -->
+  <rect x="44" y="100" width="152" height="16" rx="8" fill="#3fa66b" class="fill"/>
+  <rect x="38" y="94" width="164" height="28" rx="14" fill="none" class="inks" stroke-width="4"/>
+  <!-- little traveller on the bar -->
+  <g class="walker">
+    <circle cx="158" cy="80" r="11" fill="#f0a030"/>
+    <path d="M150 72 L149 64 L156 70 M166 72 L167 64 L160 70" fill="#f0a030" stroke="#f0a030" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="155" cy="79" r="2" fill="#34423b"/>
+    <circle cx="163" cy="79" r="2" fill="#34423b"/>
+  </g>
+</svg>

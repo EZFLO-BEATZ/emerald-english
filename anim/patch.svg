@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .f { transform-box: fill-box; transform-origin: center bottom; }
+    .f1 { animation: f1 3.5s ease-out infinite; }
+    .f2 { animation: f2 3.5s ease-out infinite; }
+    .f3 { animation: f3 3.5s ease-out infinite; }
+    @keyframes f1 { 0%, 8% { transform: scale(0) } 24%, 86% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @keyframes f2 { 0%, 16% { transform: scale(0) } 32%, 86% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @keyframes f3 { 0%, 24% { transform: scale(0) } 40%, 86% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- house wall and door -->
+  <path d="M146 138 V36 H226" class="inks" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="164" y="56" width="44" height="82" rx="3" fill="#a0703c" class="inks" stroke-width="4"/>
+  <circle cx="172" cy="98" r="3.5" fill="#f4c542"/>
+  <!-- small patch of soil -->
+  <ellipse cx="90" cy="138" rx="46" ry="9" fill="#a0703c" class="inks" stroke-width="4"/>
+  <!-- flowers grow only inside the patch -->
+  <g class="f f1">
+    <path d="M66 136 V104 M66 122 Q56 118 54 110" stroke="#3fa66b" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="66" cy="98" r="10" fill="#d9534f"/>
+    <circle cx="66" cy="98" r="4" fill="#f4c542"/>
+  </g>
+  <g class="f f2">
+    <path d="M90 136 V92 M90 116 Q100 112 102 104" stroke="#3fa66b" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="90" cy="86" r="11" fill="#f0a030"/>
+    <circle cx="90" cy="86" r="4" fill="#d9534f"/>
+  </g>
+  <g class="f f3">
+    <path d="M114 136 V106 M114 124 Q104 120 102 112" stroke="#3fa66b" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="114" cy="100" r="10" fill="#4a90d9"/>
+    <circle cx="114" cy="100" r="4" fill="#f4c542"/>
+  </g>
+</svg>

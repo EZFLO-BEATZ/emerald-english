@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .armA { transform-origin: 90px 78px; animation: armA 3.5s ease-in-out infinite; }
+    .armB { transform-origin: 150px 78px; animation: armB 3.5s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.5s ease-in-out infinite; }
+    @keyframes armA { 0%, 8%, 100% { transform: rotate(70deg) } 30%, 84% { transform: rotate(0) } }
+    @keyframes armB { 0%, 8%, 100% { transform: rotate(-70deg) } 30%, 84% { transform: rotate(0) } }
+    @keyframes spark { 0%, 28% { opacity: 0; transform: scale(0.3) } 36%, 80% { opacity: 1; transform: scale(1) } 88%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- desk -->
+  <rect x="14" y="110" width="212" height="8" rx="3" fill="#a0703c" class="inks" stroke-width="3"/>
+  <path d="M26 118 V142 M214 118 V142" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <!-- monitors -->
+  <rect x="16" y="72" width="36" height="26" rx="3" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  <path d="M34 98 V110" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <rect x="188" y="72" width="36" height="26" rx="3" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  <path d="M206 98 V110" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <!-- arms (high five) -->
+  <path class="armA" d="M90 78 L114 56" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+  <path class="armB" d="M150 78 L126 56" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+  <!-- worker A -->
+  <rect x="62" y="70" width="32" height="42" rx="11" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M78 74 L74 90 L78 98 L82 90 Z" fill="#d9534f"/>
+  <circle cx="78" cy="54" r="13" fill="#f2c9a0"/>
+  <circle cx="84" cy="51" r="2.5" fill="#34423b"/>
+  <!-- worker B -->
+  <rect x="146" y="70" width="32" height="42" rx="11" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M162 74 L158 90 L162 98 L166 90 Z" fill="#4a90d9"/>
+  <circle cx="162" cy="54" r="13" fill="#f2c9a0"/>
+  <circle cx="156" cy="51" r="2.5" fill="#34423b"/>
+  <!-- sparkle -->
+  <path class="spark" d="M120 30 L124 40 L134 44 L124 48 L120 58 L116 48 L106 44 L116 40 Z" fill="#f4c542"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .who { transform-origin: 70px 138px; animation: who 3.5s ease-in-out infinite; }
+    .calm { animation: calm 3.5s ease-in-out infinite; }
+    .wow { animation: wow 3.5s ease-in-out infinite; }
+    .sp { transform-box: fill-box; transform-origin: center; animation: sp 3.5s ease-in-out infinite; }
+    @keyframes who { 0%, 22% { transform: rotate(0) } 30% { transform: rotate(-12deg) } 36%, 86% { transform: rotate(-8deg) } 96%, 100% { transform: rotate(0) } }
+    @keyframes calm { 0%, 24% { opacity: 1 } 28%, 88% { opacity: 0 } 94%, 100% { opacity: 1 } }
+    @keyframes wow { 0%, 24% { opacity: 0 } 28%, 88% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @keyframes sp { 0%, 26% { opacity: 0; transform: scale(0.2) } 36% { opacity: 1; transform: scale(1.2) } 42%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- easel with drawing -->
+  <path d="M150 90 L134 138 M190 90 L206 138" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <rect x="124" y="30" width="92" height="64" rx="3" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M130 88 L154 58 L170 76 L182 64 L210 88 Z" fill="#3fa66b"/>
+  <circle cx="196" cy="46" r="8" fill="#f4c542"/>
+  <!-- sparkles -->
+  <g class="sp" fill="#f4c542">
+    <path d="M118 12 L121 21 L130 24 L121 27 L118 36 L115 27 L106 24 L115 21 Z"/>
+    <path d="M222 82 L224 89 L231 91 L224 93 L222 100 L220 93 L213 91 L220 89 Z"/>
+    <path d="M206 6 L208 12 L214 14 L208 16 L206 22 L204 16 L198 14 L204 12 Z"/>
+  </g>
+  <!-- viewer -->
+  <g class="who">
+    <path d="M64 116 V138 M76 116 V138" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <rect x="56" y="74" width="30" height="46" rx="11" fill="#f0a030"/>
+    <circle cx="72" cy="58" r="15" fill="#f2c9a0"/>
+    <circle cx="79" cy="55" r="2.5" fill="#34423b"/>
+    <path class="calm" d="M76 66 H82" stroke="#34423b" stroke-width="2.5" stroke-linecap="round" opacity="0"/>
+    <g class="wow">
+      <circle cx="80" cy="66" r="3.5" fill="#34423b"/>
+      <path d="M96 18 V32 M96 40 V40.5" class="inks" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

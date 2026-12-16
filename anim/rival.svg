@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .left { animation: left 3.5s ease-in-out infinite; }
+    .right { animation: right 3.5s ease-in-out infinite; }
+    .zap { transform-box: fill-box; transform-origin: center; animation: zap 3.5s ease-in-out infinite; }
+    @keyframes left { 0%, 10% { transform: translateX(-26px) } 40%, 85% { transform: translateX(0) } 100% { transform: translateX(-26px) } }
+    @keyframes right { 0%, 10% { transform: translateX(26px) } 40%, 85% { transform: translateX(0) } 100% { transform: translateX(26px) } }
+    @keyframes zap { 0%, 38% { opacity: 0; transform: scale(0.3) } 48%, 85% { opacity: 1; transform: scale(1) } 95%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- trophy both want -->
+  <path d="M106 18 H134 V28 Q134 44 120 44 Q106 44 106 28 Z M114 54 H126 M120 44 V54" fill="#f4c542" class="inks" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- left rival (red) -->
+  <g class="left">
+    <path d="M42 98 L36 76 L56 90 Z M86 92 L94 72 L74 88 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="66" cy="114" rx="34" ry="26" fill="#d9534f" class="inks" stroke-width="4"/>
+    <circle cx="80" cy="108" r="4" fill="#34423b"/>
+    <path d="M70 98 L86 104 M78 124 H90" stroke="#34423b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- right rival (blue) -->
+  <g class="right">
+    <path d="M198 98 L204 76 L184 90 Z M154 92 L146 72 L166 88 Z" fill="#4a90d9" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="174" cy="114" rx="34" ry="26" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <circle cx="160" cy="108" r="4" fill="#34423b"/>
+    <path d="M170 98 L154 104 M162 124 H150" stroke="#34423b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- clash spark between them -->
+  <path class="zap inks" d="M124 72 L110 96 H122 L114 118 L132 90 H120 Z" fill="#f0a030" stroke-width="3" stroke-linejoin="round"/>
+</svg>

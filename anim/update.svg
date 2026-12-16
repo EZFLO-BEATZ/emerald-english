@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .spin { transform-origin: 120px 70px; animation: spin 3.5s ease-in-out infinite; }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: bar 3.5s ease-in-out infinite; }
+    .ok { transform-box: fill-box; transform-origin: center; animation: ok 3.5s ease-in-out infinite; }
+    @keyframes spin { 0%, 4% { transform: rotate(0) } 44% { transform: rotate(720deg) } 44.01%, 100% { transform: rotate(0) } }
+    @keyframes bar { 0%, 4% { transform: scaleX(0.05) } 44%, 88% { transform: scaleX(1) } 96%, 100% { transform: scaleX(0.05) } }
+    @keyframes ok { 0%, 44% { opacity: 0; transform: scale(0.3) } 52%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- phone: same size the whole time -->
+  <rect x="84" y="18" width="72" height="120" rx="12" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <rect x="92" y="28" width="56" height="98" rx="5" fill="#ffffff"/>
+  <!-- refresh arrows -->
+  <g class="spin" fill="none" stroke="#1f7a4d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 70 A20 20 0 0 1 134 56 M133 46 L135 57 L124 58"/>
+    <path d="M140 70 A20 20 0 0 1 106 84 M107 94 L105 83 L116 82"/>
+  </g>
+  <path class="ok" d="M111 70 L118 77 L130 63" fill="none" stroke="#3fa66b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- progress bar -->
+  <rect x="100" y="104" width="40" height="10" rx="5" fill="#ffffff" stroke="#9aa5a0" stroke-width="3"/>
+  <rect class="bar" x="102" y="106" width="36" height="6" rx="3" fill="#3fa66b"/>
+</svg>

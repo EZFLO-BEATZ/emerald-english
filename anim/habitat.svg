@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .fly { animation: fly 3.5s ease-in-out infinite; }
+    .wing { transform-origin: 54px 60px; animation: wing 3.5s linear infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 3.5s ease-in-out infinite; }
+    @keyframes fly {
+      0% { transform: translate(-80px, -26px); opacity: 0 }
+      8% { opacity: 1 }
+      45%, 88% { transform: translate(0, 0); opacity: 1 }
+      97%, 100% { transform: translate(0, 0); opacity: 0 }
+    }
+    @keyframes wing {
+      0%, 12%, 24%, 36%, 45%, 100% { transform: rotate(0) }
+      6%, 18%, 30%, 40% { transform: rotate(-50deg) }
+    }
+    @keyframes heart { 0%, 48% { transform: scale(0) } 58%, 86% { transform: scale(1) } 94%, 100% { transform: scale(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- tree -->
+  <rect x="150" y="84" width="22" height="56" rx="4" fill="#a0703c" class="inks" stroke-width="4"/>
+  <g fill="#3fa66b">
+    <circle cx="136" cy="70" r="30"/>
+    <circle cx="188" cy="66" r="32"/>
+    <circle cx="160" cy="42" r="30"/>
+  </g>
+  <!-- chicks in nest -->
+  <circle cx="160" cy="60" r="7" fill="#f4c542"/>
+  <circle cx="175" cy="60" r="7" fill="#f4c542"/>
+  <circle cx="158" cy="58" r="1.6" fill="#34423b"/>
+  <circle cx="173" cy="58" r="1.6" fill="#34423b"/>
+  <path d="M146 62 Q168 84 190 62 Z" fill="#a0703c" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+  <path class="heart" d="M168 34 c-5 -6 -13 0 -7 6 l7 7 l7 -7 c6 -6 -2 -12 -7 -6 Z" fill="#d9534f"/>
+  <!-- parent bird -->
+  <g class="fly">
+    <g transform="translate(78 0)">
+      <path d="M62 58 L72 61 L62 64 Z" fill="#f0a030"/>
+      <circle cx="52" cy="60" r="12" fill="#4a90d9"/>
+      <path class="wing" d="M54 60 L38 54 L42 66 Z" fill="#1f7a4d"/>
+      <circle cx="57" cy="57" r="2" fill="#34423b"/>
+    </g>
+  </g>
+</svg>

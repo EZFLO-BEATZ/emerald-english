@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .cat { animation: cat 3.5s ease-in-out infinite; }
+    .body { transform-box: fill-box; transform-origin: center bottom; animation: squash 3.5s ease-in-out infinite; }
+    .trail { animation: trail 3.5s ease-in-out infinite; }
+    @keyframes cat {
+      0%, 22% { transform: translate(-124px, 50px); opacity: 1 }
+      40% { transform: translate(-62px, -26px) }
+      56%, 88% { transform: translate(0, 0); opacity: 1 }
+      94% { transform: translate(0, 0); opacity: 0 }
+      95% { transform: translate(-124px, 50px); opacity: 0 }
+      100% { transform: translate(-124px, 50px); opacity: 1 }
+    }
+    @keyframes squash { 0%, 10% { transform: scaleY(1) } 20% { transform: scaleY(0.8) } 28%, 52% { transform: scaleY(1.05) } 58% { transform: scaleY(0.85) } 66%, 100% { transform: scaleY(1) } }
+    @keyframes trail { 0%, 30% { opacity: 0 } 44%, 70% { opacity: 1 } 84%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- table -->
+  <rect x="134" y="86" width="86" height="10" rx="3" fill="#a0703c" class="inks" stroke-width="4"/>
+  <path d="M144 96 V138 M210 96 V138" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <!-- jump trail -->
+  <path class="trail inks" d="M56 124 Q100 20 164 70" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+  <!-- cat (drawn on the table) -->
+  <g class="cat">
+    <g class="body">
+      <path d="M194 74 Q214 70 208 50" fill="none" stroke="#f0a030" stroke-width="6" stroke-linecap="round"/>
+      <path d="M164 54 L166 40 L174 50 Z M186 54 L184 40 L176 50 Z" fill="#f0a030" class="inks" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="176" cy="68" rx="22" ry="17" fill="#f0a030" class="inks" stroke-width="4"/>
+      <circle cx="169" cy="64" r="3" fill="#34423b"/>
+      <circle cx="183" cy="64" r="3" fill="#34423b"/>
+      <path d="M173 72 Q176 75 179 72" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

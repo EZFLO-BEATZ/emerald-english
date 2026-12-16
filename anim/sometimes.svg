@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .cur { animation: cur 4s ease-in-out infinite; }
+    .pop { transform-box: fill-box; transform-origin: center; }
+    .m1 { animation: m1 4s ease-in-out infinite; }
+    .m2 { animation: m2 4s ease-in-out infinite; }
+    .m3 { animation: m3 4s ease-in-out infinite; }
+    @keyframes cur {
+      0% { opacity: 0; transform: translateX(0) } 4% { opacity: 1; transform: translateX(0) }
+      64% { opacity: 1; transform: translateX(168px) } 70%, 100% { opacity: 0; transform: translateX(168px) }
+    }
+    @keyframes m1 { 0%, 12% { transform: scale(0) } 16%, 88% { transform: scale(1); opacity: 1 } 96%, 100% { transform: scale(1); opacity: 0 } }
+    @keyframes m2 { 0%, 42% { transform: scale(0) } 46%, 88% { transform: scale(1); opacity: 1 } 96%, 100% { transform: scale(1); opacity: 0 } }
+    @keyframes m3 { 0%, 52% { transform: scale(0) } 56%, 88% { transform: scale(1); opacity: 1 } 96%, 100% { transform: scale(1); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- calendar week -->
+  <rect x="16" y="36" width="208" height="88" rx="8" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M16 58 V44 A8 8 0 0 1 24 36 H216 A8 8 0 0 1 224 44 V58 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M60 28 V44 M180 28 V44" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <g fill="none" stroke="#9aa5a0" stroke-width="3">
+    <rect x="23" y="68" width="24" height="46" rx="4"/>
+    <rect x="51" y="68" width="24" height="46" rx="4"/>
+    <rect x="79" y="68" width="24" height="46" rx="4"/>
+    <rect x="107" y="68" width="24" height="46" rx="4"/>
+    <rect x="135" y="68" width="24" height="46" rx="4"/>
+    <rect x="163" y="68" width="24" height="46" rx="4"/>
+    <rect x="191" y="68" width="24" height="46" rx="4"/>
+  </g>
+  <!-- day cursor -->
+  <rect class="cur" x="21" y="66" width="28" height="50" rx="5" fill="none" stroke="#f0a030" stroke-width="4" opacity="0"/>
+  <!-- footprints on some days only -->
+  <g class="pop m1" fill="#3fa66b">
+    <ellipse cx="58" cy="96" rx="4" ry="7"/>
+    <ellipse cx="68" cy="84" rx="4" ry="7"/>
+  </g>
+  <g class="pop m2" fill="#3fa66b">
+    <ellipse cx="142" cy="96" rx="4" ry="7"/>
+    <ellipse cx="152" cy="84" rx="4" ry="7"/>
+  </g>
+  <g class="pop m3" fill="#3fa66b">
+    <ellipse cx="170" cy="96" rx="4" ry="7"/>
+    <ellipse cx="180" cy="84" rx="4" ry="7"/>
+  </g>
+</svg>

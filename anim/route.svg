@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .way { animation: way 3.5s ease-in-out infinite; }
+    .pin { transform-box: fill-box; transform-origin: center bottom; animation: pin 3.5s ease-in-out infinite; }
+    @keyframes way { 0%, 8% { stroke-dashoffset: 100 } 55%, 88% { stroke-dashoffset: 0 } 96%, 100% { stroke-dashoffset: 100 } }
+    @keyframes pin { 0%, 52% { opacity: 0; transform: translateY(-14px) } 62%, 88% { opacity: 1; transform: translateY(0) } 96%, 100% { opacity: 0; transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- map paper -->
+  <rect x="14" y="14" width="212" height="132" rx="8" fill="#ffffff" class="inks" stroke-width="4"/>
+  <!-- trees -->
+  <circle cx="130" cy="124" r="10" fill="#3fa66b"/>
+  <circle cx="120" cy="40" r="10" fill="#3fa66b"/>
+  <!-- start: home -->
+  <path d="M22 134 V112 L44 92 L66 112 V134 Z" fill="#f0a030" stroke="#34423b" stroke-width="4" stroke-linejoin="round"/>
+  <!-- end: town -->
+  <rect x="174" y="52" width="22" height="40" fill="#4a90d9" stroke="#34423b" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="196" y="28" width="24" height="64" fill="#a9d4f5" stroke="#34423b" stroke-width="4" stroke-linejoin="round"/>
+  <!-- the route, drawn from home to town -->
+  <path class="way" d="M70 126 C120 126 76 80 114 82 S150 112 166 78" pathLength="100" fill="none" stroke="#d9534f" stroke-width="7" stroke-linecap="round" stroke-dasharray="100 100" stroke-dashoffset="0"/>
+  <!-- destination pin -->
+  <path class="pin" d="M166 76 C155 62 152 56 152 50 A14 14 0 0 1 180 50 C180 56 177 62 166 76 Z" fill="#d9534f" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+</svg>

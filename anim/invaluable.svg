@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .beam { transform-origin: 120px 44px; transform: rotate(12deg); animation: beam 3.5s ease-in-out infinite; }
+    .pl { transform: translateY(-15px); animation: pl 3.5s ease-in-out infinite; }
+    .pr { transform: translateY(15px); animation: pr 3.5s ease-in-out infinite; }
+    .gem { animation: gem 3.5s ease-in infinite; }
+    .sp { transform-box: fill-box; transform-origin: center; animation: sp 3.5s ease-in-out infinite; }
+    @keyframes beam { 0%, 22% { transform: rotate(0) } 36%, 86% { transform: rotate(12deg) } 96%, 100% { transform: rotate(0) } }
+    @keyframes pl { 0%, 22% { transform: translateY(0) } 36%, 86% { transform: translateY(-15px) } 96%, 100% { transform: translateY(0) } }
+    @keyframes pr { 0%, 22% { transform: translateY(0) } 36%, 86% { transform: translateY(15px) } 96%, 100% { transform: translateY(0) } }
+    @keyframes gem { 0%, 6% { transform: translateY(-50px); opacity: 0 } 12% { opacity: 1 } 22%, 86% { transform: translateY(0); opacity: 1 } 94% { transform: translateY(0); opacity: 0 } 100% { transform: translateY(-50px); opacity: 0 } }
+    @keyframes sp { 0%, 36% { opacity: 0; transform: scale(0.2) } 46%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- stand -->
+  <path d="M120 44 V138 M96 138 H144" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <line class="beam inks" x1="48" y1="44" x2="192" y2="44" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="120" cy="44" r="6" fill="#f0a030"/>
+  <!-- left pan: lots of coins -->
+  <g class="pl">
+    <path d="M48 44 L30 92 M48 44 L66 92" class="inks" stroke-width="3" fill="none"/>
+    <path d="M24 92 H72 Q68 106 48 106 Q28 106 24 92 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <g fill="#f4c542" class="inks" stroke-width="3">
+      <ellipse cx="40" cy="86" rx="11" ry="4.5"/>
+      <ellipse cx="58" cy="86" rx="11" ry="4.5"/>
+      <ellipse cx="40" cy="79" rx="11" ry="4.5"/>
+      <ellipse cx="58" cy="79" rx="11" ry="4.5"/>
+      <ellipse cx="49" cy="72" rx="11" ry="4.5"/>
+    </g>
+  </g>
+  <!-- right pan: one precious gem -->
+  <g class="pr">
+    <path d="M192 44 L174 92 M192 44 L210 92" class="inks" stroke-width="3" fill="none"/>
+    <path d="M168 92 H216 Q212 106 192 106 Q172 106 168 92 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <path class="gem" d="M178 72 L185 62 H199 L206 72 L192 90 Z" fill="#a9d4f5" stroke="#4a90d9" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g class="sp" fill="#f4c542">
+    <path d="M218 66 L221 75 L230 78 L221 81 L218 90 L215 81 L206 78 L215 75 Z"/>
+    <path d="M168 60 L170 66 L176 68 L170 70 L168 76 L166 70 L160 68 L166 66 Z"/>
+  </g>
+</svg>

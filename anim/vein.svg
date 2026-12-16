@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .blood { animation: flow 3s ease-in-out infinite; }
+    @keyframes flow { 0% { stroke-dashoffset: 0 } 70%, 99.9% { stroke-dashoffset: -66 } 100% { stroke-dashoffset: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- forearm and fist -->
+  <path d="M10 42 H160 Q182 30 206 40 Q230 52 230 80 Q230 108 206 120 Q182 130 160 118 H10" fill="#f2c9a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M196 56 Q214 50 220 62 M204 80 H224 M204 100 H222" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <!-- veins -->
+  <path d="M10 88 C50 70 84 98 120 80 C146 68 168 76 190 66 M120 80 C140 98 160 104 190 98" fill="none" stroke="#4a90d9" stroke-width="14" stroke-linecap="round"/>
+  <path class="blood" d="M10 88 C50 70 84 98 120 80 C146 68 168 76 190 66 M120 80 C140 98 160 104 190 98" fill="none" stroke="#d9534f" stroke-width="7" stroke-linecap="round" stroke-dasharray="4 18"/>
+</svg>

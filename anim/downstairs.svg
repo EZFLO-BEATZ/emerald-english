@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .kid { animation: kid 4s ease-in-out infinite; }
+    @keyframes kid {
+      0%, 100% { transform: translate(50px, -56px); opacity: 0 }
+      6% { transform: translate(50px, -56px); opacity: 1 }
+      26% { transform: translate(-12px, -56px) }
+      50% { transform: translate(-60px, 0) }
+      60%, 88% { transform: translate(0, 0); opacity: 1 }
+      96% { transform: translate(0, 0); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- house cut open: two floors -->
+  <path d="M22 36 L120 12 L218 36 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="30" y="34" width="180" height="106" fill="none" class="inks" stroke-width="4"/>
+  <line x1="84" y1="84" x2="210" y2="84" class="inks" stroke-width="4"/>
+  <!-- stairs -->
+  <path d="M84 84 V95 H74 V106 H64 V117 H54 V128 H44 V140 H84 Z" fill="#a0703c" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <!-- mom cooking downstairs -->
+  <path d="M144 132 V139 M156 132 V139" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <rect x="138" y="108" width="24" height="26" rx="8" fill="#d9534f"/>
+  <circle cx="150" cy="98" r="10" fill="#f2c9a0"/>
+  <circle cx="154" cy="97" r="2" fill="#34423b"/>
+  <rect x="176" y="114" width="30" height="26" rx="2" fill="#9aa5a0" class="inks" stroke-width="4"/>
+  <path d="M158 114 L170 110 L180 110" fill="none" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <rect x="178" y="104" width="26" height="8" rx="3" class="ink"/>
+  <path d="M186 98 Q182 94 186 90 M196 98 Q192 94 196 90" fill="none" class="inks" stroke-width="3" stroke-linecap="round"/>
+  <!-- kid comes down the stairs -->
+  <g class="kid">
+    <g transform="translate(30 0)">
+    <path d="M67 136 V139 M73 136 V139" class="inks" stroke-width="4" stroke-linecap="round"/>
+    <rect x="63" y="122" width="14" height="16" rx="5" fill="#4a90d9"/>
+    <circle cx="70" cy="114" r="8" fill="#f2c9a0"/>
+    <circle cx="73" cy="113" r="1.8" fill="#34423b"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .trace { stroke-dasharray: 90; animation: trace 3s ease-in-out infinite; }
+    .screen { animation: screen 3s ease-in-out infinite; }
+    .app { transform-box: fill-box; transform-origin: center; animation: app 3s ease-out infinite; }
+    .wifi { animation: wifi 3s ease-in-out infinite; }
+    @keyframes trace { 0% { stroke-dashoffset: 90 } 25%, 88% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: 90 } }
+    @keyframes screen { 0%, 22% { fill: #9aa5a0 } 32%, 88% { fill: #a9d4f5 } 100% { fill: #9aa5a0 } }
+    @keyframes app { 0%, 32% { transform: scale(0) } 40% { transform: scale(1.2) } 45%, 88% { transform: scale(1) } 96%, 100% { transform: scale(0) } }
+    @keyframes wifi { 0%, 44% { opacity: 0 } 54%, 88% { opacity: 1 } 96%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- circuit lines -->
+  <path class="trace" d="M92 60 H64 L50 46 H24 M92 100 H60 L48 112 H24" fill="none" stroke="#3fa66b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="trace" d="M148 60 H176 L190 46 H216 M148 100 H180 L192 112 H216" fill="none" stroke="#3fa66b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#3fa66b">
+    <circle cx="22" cy="46" r="5"/>
+    <circle cx="22" cy="112" r="5"/>
+    <circle cx="218" cy="46" r="5"/>
+    <circle cx="218" cy="112" r="5"/>
+  </g>
+  <!-- phone -->
+  <rect x="92" y="18" width="56" height="124" rx="10" class="ink"/>
+  <rect class="screen" x="98" y="28" width="44" height="100" rx="3" fill="#a9d4f5"/>
+  <circle cx="120" cy="135" r="3" fill="#9aa5a0"/>
+  <g class="app">
+    <rect x="104" y="64" width="14" height="14" rx="4" fill="#d9534f"/>
+    <rect x="122" y="64" width="14" height="14" rx="4" fill="#3fa66b"/>
+    <rect x="104" y="84" width="14" height="14" rx="4" fill="#f4c542"/>
+    <rect x="122" y="84" width="14" height="14" rx="4" fill="#4a90d9"/>
+    <rect x="104" y="104" width="14" height="14" rx="4" fill="#f0a030"/>
+    <rect x="122" y="104" width="14" height="14" rx="4" fill="#1f7a4d"/>
+  </g>
+  <!-- wi-fi -->
+  <g class="wifi" fill="none" stroke="#34423b" stroke-width="3.5" stroke-linecap="round">
+    <path d="M108 44 Q120 34 132 44 M113 50 Q120 44 127 50"/>
+    <circle cx="120" cy="55" r="1.5" fill="#34423b"/>
+  </g>
+</svg>

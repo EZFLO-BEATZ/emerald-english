@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .i1, .i2, .i3, .i4, .alert { transform-box: fill-box; transform-origin: center; }
+    .i1 { transform: translate(14px, 30px) rotate(35deg); animation: i1 3.5s ease-in-out infinite; }
+    .i2 { transform: translate(-20px, 54px) rotate(-25deg); animation: i2 3.5s ease-in-out infinite; }
+    .i3 { transform: translate(18px, -14px) rotate(60deg); animation: i3 3.5s ease-in-out infinite; }
+    .i4 { transform: translate(-6px, 40px) rotate(-50deg); animation: i4 3.5s ease-in-out infinite; }
+    .poke { animation: poke 3.5s ease-in-out infinite; }
+    .alert { animation: alert 3.5s ease-in-out infinite; }
+    @keyframes i1 { 0%, 14%, 100% { transform: none } 18%, 30% { transform: translate(8px, 12px) rotate(20deg) } 46%, 88% { transform: translate(14px, 30px) rotate(35deg) } }
+    @keyframes i2 { 0%, 26%, 100% { transform: none } 30%, 40% { transform: translate(-10px, 26px) rotate(-15deg) } 50%, 88% { transform: translate(-20px, 54px) rotate(-25deg) } }
+    @keyframes i3 { 0%, 14%, 100% { transform: none } 20%, 38% { transform: translate(10px, -8px) rotate(30deg) } 48%, 88% { transform: translate(18px, -14px) rotate(60deg) } }
+    @keyframes i4 { 0%, 26%, 100% { transform: none } 32%, 40% { transform: translate(-4px, 20px) rotate(-30deg) } 48%, 88% { transform: translate(-6px, 40px) rotate(-50deg) } }
+    @keyframes poke {
+      0%, 6%, 94%, 100% { transform: translate(40px, 40px) }
+      16% { transform: translate(-48px, -64px) } 22% { transform: translate(-30px, -44px) }
+      28% { transform: translate(-30px, -40px) } 34% { transform: translate(-12px, -22px) }
+      40% { transform: translate(-46px, -26px) } 46%, 88% { transform: translate(-20px, -30px) }
+    }
+    @keyframes alert { 0%, 48% { opacity: 0; transform: scale(0.3) } 56%, 88% { opacity: 1; transform: scale(1) } 95%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- phone -->
+  <rect x="86" y="12" width="64" height="132" rx="12" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <rect x="94" y="24" width="48" height="104" rx="4" fill="#a9d4f5"/>
+  <circle cx="118" cy="136" r="3" fill="#ffffff"/>
+  <!-- app icons, scrambled -->
+  <rect class="i1" x="99" y="30" width="16" height="16" rx="4" fill="#d9534f"/>
+  <rect class="i2" x="121" y="30" width="16" height="16" rx="4" fill="#3fa66b"/>
+  <rect class="i3" x="99" y="52" width="16" height="16" rx="4" fill="#f0a030"/>
+  <rect class="i4" x="121" y="52" width="16" height="16" rx="4" fill="#f4c542"/>
+  <!-- poking hand -->
+  <g class="poke">
+    <path d="M186 124 L164 98" stroke="#f2c9a0" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="194" cy="134" r="16" fill="#f2c9a0"/>
+  </g>
+  <!-- alarm -->
+  <path class="alert" d="M50 34 V62 M50 76 V77" stroke="#d9534f" stroke-width="10" stroke-linecap="round"/>
+</svg>

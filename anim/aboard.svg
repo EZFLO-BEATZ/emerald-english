@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .walker { animation: walk 4s ease-in-out infinite; }
+    @keyframes walk {
+      0%, 100% { transform: translate(-96px, 6px); opacity: 0 }
+      6% { transform: translate(-96px, 6px); opacity: 1 }
+      30% { transform: translate(-62px, 6px) }
+      44% { transform: translate(-28px, 0) }
+      56%, 88% { transform: translate(0, 0); opacity: 1 }
+      95% { transform: translate(0, 0); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- water -->
+  <rect x="10" y="128" width="220" height="22" rx="8" fill="#4a90d9"/>
+  <!-- dock -->
+  <rect x="10" y="110" width="54" height="8" rx="2" fill="#a0703c" class="inks" stroke-width="3"/>
+  <line x1="30" y1="118" x2="30" y2="134" stroke="#a0703c" stroke-width="6" stroke-linecap="round"/>
+  <!-- ramp -->
+  <line x1="62" y1="111" x2="98" y2="104" stroke="#a0703c" stroke-width="5" stroke-linecap="round"/>
+  <!-- ship -->
+  <rect x="182" y="40" width="14" height="22" fill="#f4c542" class="inks" stroke-width="4"/>
+  <rect x="158" y="60" width="54" height="44" rx="4" fill="#ffffff" class="inks" stroke-width="4"/>
+  <circle cx="174" cy="80" r="6" fill="#a9d4f5" stroke="#34423b" stroke-width="3"/>
+  <circle cx="196" cy="80" r="6" fill="#a9d4f5" stroke="#34423b" stroke-width="3"/>
+  <path d="M90 104 H228 L212 134 H104 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <!-- passenger -->
+  <g class="walker">
+    <path d="M121 92 L119 104 M129 92 L131 104" class="inks" stroke-width="5" stroke-linecap="round"/>
+    <rect x="114" y="68" width="22" height="28" rx="9" fill="#3fa66b"/>
+    <circle cx="125" cy="56" r="11" fill="#f2c9a0"/>
+    <circle cx="129" cy="55" r="2.5" fill="#34423b"/>
+  </g>
+</svg>

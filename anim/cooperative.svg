@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .kid { transform-box: fill-box; transform-origin: center bottom; animation: kid 4s ease-in-out infinite; }
+    .box { animation: box 4s ease-in-out infinite; }
+    .ok { transform-box: fill-box; transform-origin: center; animation: ok 4s ease-in-out infinite; }
+    @keyframes kid { 0%, 12%, 100% { transform: scaleY(0.82) } 30%, 86% { transform: scaleY(1) } }
+    @keyframes box { 0%, 12%, 100% { transform: translateY(14px) } 30%, 86% { transform: translateY(0) } }
+    @keyframes ok { 0%, 32% { opacity: 0; transform: scale(0.3) } 42%, 84% { opacity: 1; transform: scale(1) } 92%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="16" y1="140" x2="224" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- box -->
+  <g class="box">
+    <rect x="88" y="78" width="64" height="46" rx="4" fill="#a0703c" class="inks" stroke-width="4"/>
+    <line x1="120" y1="80" x2="120" y2="122" stroke="#f4c542" stroke-width="6"/>
+  </g>
+  <!-- kid A -->
+  <g class="kid">
+    <path d="M50 116 V138 M62 116 V138" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <rect x="42" y="80" width="28" height="40" rx="11" fill="#4a90d9"/>
+    <path d="M64 88 L90 98" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="56" cy="64" r="13" fill="#f2c9a0"/>
+    <circle cx="62" cy="61" r="2.5" fill="#34423b"/>
+    <path d="M57 69 Q62 74 67 69" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- kid B -->
+  <g class="kid">
+    <path d="M178 116 V138 M190 116 V138" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <rect x="170" y="80" width="28" height="40" rx="11" fill="#d9534f"/>
+    <path d="M176 88 L150 98" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="184" cy="64" r="13" fill="#f2c9a0"/>
+    <circle cx="178" cy="61" r="2.5" fill="#34423b"/>
+    <path d="M173 69 Q178 74 183 69" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- tick -->
+  <path class="ok" d="M106 46 L116 56 L136 32" fill="none" stroke="#3fa66b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

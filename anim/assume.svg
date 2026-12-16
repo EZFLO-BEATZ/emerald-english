@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .walk { animation: walk 3.5s ease-in-out infinite; }
+    .shut { transform-box: fill-box; transform-origin: center top; animation: shut 3.5s ease-in-out infinite; }
+    .no { transform-box: fill-box; transform-origin: center; animation: no 3.5s ease-in-out infinite; }
+    @keyframes walk {
+      0%, 100% { transform: translateX(-50px); opacity: 0 }
+      6% { transform: translateX(-50px); opacity: 1 }
+      38%, 88% { transform: translateX(0); opacity: 1 }
+      96% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes shut { 0%, 38% { transform: scaleY(0) } 50%, 88% { transform: scaleY(1) } 100% { transform: scaleY(0) } }
+    @keyframes no { 0%, 50% { opacity: 0; transform: scale(0.3) } 58%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- shop -->
+  <rect x="140" y="60" width="80" height="80" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M134 62 L144 42 H216 L226 62 Z" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="158" y="82" width="44" height="56" fill="#f4c542" class="inks" stroke-width="4"/>
+  <!-- shutter comes down: closed -->
+  <g class="shut">
+    <rect x="158" y="82" width="44" height="56" fill="#9aa5a0" stroke="#34423b" stroke-width="4"/>
+    <path d="M160 96 H200 M160 110 H200 M160 124 H200" stroke="#34423b" stroke-width="3"/>
+  </g>
+  <path class="no" d="M168 92 L192 116 M192 92 L168 116" stroke="#d9534f" stroke-width="8" stroke-linecap="round"/>
+  <!-- person who thinks "it's open" -->
+  <g class="walk">
+    <circle cx="90" cy="48" r="4" fill="#ffffff" class="inks" stroke-width="3"/>
+    <ellipse cx="74" cy="28" rx="22" ry="17" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path d="M64 28 L72 36 L86 20" fill="none" stroke="#3fa66b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M100 122 L96 140 M110 122 L116 140" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <rect x="88" y="80" width="32" height="46" rx="12" fill="#f0a030"/>
+    <circle cx="104" cy="64" r="14" fill="#f2c9a0"/>
+    <circle cx="110" cy="62" r="2.5" fill="#34423b"/>
+    <path d="M106 70 Q111 73 115 69" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

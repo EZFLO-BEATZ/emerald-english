@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .pin { animation: pin 3.5s ease-in-out infinite; }
+    .shadow { transform-box: fill-box; transform-origin: center; animation: shadow 3.5s ease-in-out infinite; }
+    @keyframes pin {
+      0%, 100% { transform: translateY(-62px); opacity: 0 }
+      8% { transform: translateY(-62px); opacity: 1 }
+      30% { transform: translateY(0) }
+      36% { transform: translateY(-10px) }
+      42%, 86% { transform: translateY(0); opacity: 1 }
+      95% { transform: translateY(0); opacity: 0 }
+    }
+    @keyframes shadow { 0%, 8%, 100% { transform: scale(0.2); opacity: 0 } 30%, 86% { transform: scale(1); opacity: 1 } 95% { transform: scale(1); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- park: sun, tree, bush -->
+  <circle cx="200" cy="36" r="12" fill="#f4c542"/>
+  <rect x="49" y="96" width="12" height="44" fill="#a0703c"/>
+  <circle cx="55" cy="78" r="28" fill="#3fa66b"/>
+  <circle cx="206" cy="128" r="14" fill="#3fa66b"/>
+  <!-- picnic blanket and basket -->
+  <path d="M92 138 L172 138 L184 120 L108 120 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M120 120 L112 138 M146 120 L142 138 M100 129 H178" stroke="#fff" stroke-width="3"/>
+  <ellipse class="shadow" cx="134" cy="129" rx="14" ry="4" fill="#34423b" opacity="0.35"/>
+  <!-- map pin -->
+  <g class="pin">
+    <path d="M134 128 C122 110 116 102 116 92 A18 18 0 0 1 152 92 C152 102 146 110 134 128 Z" fill="#4a90d9" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="134" cy="92" r="7" fill="#fff"/>
+  </g>
+</svg>

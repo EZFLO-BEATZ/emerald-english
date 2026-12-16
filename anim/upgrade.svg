@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .pc { transform-box: fill-box; transform-origin: center bottom; animation: pc 3.5s ease-in-out infinite; }
+    .fr { animation: fr 3.5s ease-in-out infinite; }
+    .scr { animation: scr 3.5s ease-in-out infinite; }
+    .new { animation: new 3.5s ease-in-out infinite; }
+    .up { animation: up 3.5s ease-in-out infinite; }
+    .sp { transform-box: fill-box; transform-origin: center; animation: sp 3.5s ease-in-out infinite; }
+    @keyframes pc { 0%, 18% { transform: scale(0.55) } 44%, 86% { transform: scale(1) } 96%, 100% { transform: scale(0.55) } }
+    @keyframes fr { 0%, 18% { fill: #9aa5a0 } 44%, 86% { fill: #4a90d9 } 96%, 100% { fill: #9aa5a0 } }
+    @keyframes scr { 0%, 18% { fill: #ffffff } 44%, 86% { fill: #a9d4f5 } 96%, 100% { fill: #ffffff } }
+    @keyframes new { 0%, 30% { opacity: 0 } 44%, 86% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @keyframes up { 0%, 16% { opacity: 0; transform: translateY(36px) } 44%, 86% { opacity: 1; transform: translateY(0) } 94% { opacity: 0; transform: translateY(-6px) } 100% { opacity: 0; transform: translateY(36px) } }
+    @keyframes sp { 0%, 44% { opacity: 0; transform: scale(0.3) } 54%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- computer: small and grey, grows big and new -->
+  <g class="pc">
+    <path d="M110 104 L106 130 M120 104 L124 130" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <rect x="86" y="128" width="58" height="10" rx="4" class="ink"/>
+    <rect class="fr inks" x="50" y="26" width="130" height="82" rx="8" fill="#4a90d9" stroke-width="4"/>
+    <rect class="scr" x="60" y="36" width="110" height="62" rx="3" fill="#a9d4f5"/>
+    <g class="new">
+      <circle cx="150" cy="54" r="9" fill="#f4c542"/>
+      <path d="M60 98 L90 66 L110 84 L124 72 L150 98 Z" fill="#3fa66b"/>
+    </g>
+  </g>
+  <!-- up arrow -->
+  <path class="up" d="M206 120 V52 M190 68 L206 50 L222 68" fill="none" stroke="#3fa66b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="sp" fill="#f4c542">
+    <path d="M34 26 L37 35 L46 38 L37 41 L34 50 L31 41 L22 38 L31 35 Z"/>
+    <path d="M30 88 L32 94 L38 96 L32 98 L30 104 L28 98 L22 96 L28 94 Z"/>
+  </g>
+</svg>

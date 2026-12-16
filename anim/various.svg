@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .f { transform-box: fill-box; transform-origin: center bottom; animation: 3.5s ease-in-out infinite; }
+    .f1 { animation-name: p1 } .f2 { animation-name: p2 } .f3 { animation-name: p3 } .f4 { animation-name: p4 } .f5 { animation-name: p5 }
+    @keyframes p1 { 0%, 8%, 100% { transform: scale(0.2); opacity: 0 } 15%, 88% { transform: scale(1); opacity: 1 } 96% { transform: scale(1); opacity: 0 } }
+    @keyframes p2 { 0%, 18%, 100% { transform: scale(0.2); opacity: 0 } 25%, 88% { transform: scale(1); opacity: 1 } 96% { transform: scale(1); opacity: 0 } }
+    @keyframes p3 { 0%, 28%, 100% { transform: scale(0.2); opacity: 0 } 35%, 88% { transform: scale(1); opacity: 1 } 96% { transform: scale(1); opacity: 0 } }
+    @keyframes p4 { 0%, 38%, 100% { transform: scale(0.2); opacity: 0 } 45%, 88% { transform: scale(1); opacity: 1 } 96% { transform: scale(1); opacity: 0 } }
+    @keyframes p5 { 0%, 48%, 100% { transform: scale(0.2); opacity: 0 } 55%, 88% { transform: scale(1); opacity: 1 } 96% { transform: scale(1); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- fruit crate -->
+  <rect x="34" y="96" width="172" height="42" rx="4" fill="#a0703c" class="inks" stroke-width="4"/>
+  <line x1="36" y1="117" x2="204" y2="117" stroke="#34423b" stroke-width="3"/>
+  <g transform="translate(-14.4 -11.3) scale(1.12)">
+  <!-- apple -->
+  <g class="f f1">
+    <path d="M58 68 L61 60" stroke="#a0703c" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="58" cy="81" r="13" fill="#d9534f"/>
+  </g>
+  <!-- banana -->
+  <path class="f f2 inks" d="M78 66 Q94 108 112 66 Q95 86 78 66 Z" fill="#f4c542" stroke-width="3" stroke-linejoin="round"/>
+  <!-- orange -->
+  <g class="f f3">
+    <circle cx="128" cy="81" r="13" fill="#f0a030"/>
+    <path d="M128 68 Q134 62 138 66" fill="#1f7a4d" stroke="#1f7a4d" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- grapes -->
+  <g class="f f4" fill="#1f7a4d">
+    <circle cx="150" cy="70" r="6"/>
+    <circle cx="162" cy="70" r="6"/>
+    <circle cx="174" cy="70" r="6"/>
+    <circle cx="156" cy="80" r="6"/>
+    <circle cx="168" cy="80" r="6"/>
+    <circle cx="162" cy="89" r="6"/>
+  </g>
+  <!-- watermelon slice -->
+  <g class="f f5">
+    <path d="M182 74 A16 16 0 0 0 214 74 Z" fill="#d9534f" stroke="#3fa66b" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="192" cy="79" r="1.8" fill="#34423b"/>
+    <circle cx="204" cy="79" r="1.8" fill="#34423b"/>
+  </g>
+  </g>
+</svg>

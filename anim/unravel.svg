@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .knot { stroke-dasharray: 100; stroke-dashoffset: 100; animation: knot 4s ease-in-out infinite; }
+    .line { stroke-dasharray: 100; animation: line 4s ease-in-out infinite; }
+    .ask { animation: ask 4s ease-in-out infinite; opacity: 0; }
+    .aha { transform-box: fill-box; transform-origin: center bottom; animation: aha 4s ease-in-out infinite; }
+    .lens { animation: lens 4s ease-in-out infinite; }
+    @keyframes knot { 0%, 14% { stroke-dashoffset: 0; opacity: 1 } 46%, 90% { stroke-dashoffset: -100; opacity: 1 } 91% { stroke-dashoffset: 0; opacity: 0 } 100% { stroke-dashoffset: 0; opacity: 1 } }
+    @keyframes line { 0%, 14% { stroke-dashoffset: 100; opacity: 1 } 46%, 88% { stroke-dashoffset: 0; opacity: 1 } 96% { stroke-dashoffset: 0; opacity: 0 } 97% { stroke-dashoffset: 100; opacity: 0 } 100% { stroke-dashoffset: 100; opacity: 1 } }
+    @keyframes ask { 0%, 12% { opacity: 1 } 20%, 92% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes aha { 0%, 44% { opacity: 0; transform: scale(0.4) } 52%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes lens { 0%, 10% { transform: translate(0, 0) } 25% { transform: translate(14px, -6px) } 40% { transform: translate(28px, 4px) } 50%, 100% { transform: translate(0, 0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- tangled string, then straight string -->
+  <path class="knot" pathLength="100" d="M126 92 C150 52 196 58 184 86 C172 112 138 104 150 78 C162 54 206 82 188 104 C172 122 142 106 162 90 C178 78 202 96 214 92" fill="none" stroke="#d9534f" stroke-width="5" stroke-linecap="round"/>
+  <path class="line" pathLength="100" d="M126 92 C150 86 190 98 214 92" fill="none" stroke="#d9534f" stroke-width="5" stroke-linecap="round"/>
+  <!-- question mark -->
+  <path class="ask inks" d="M160 30 Q160 18 170 18 Q180 18 180 28 Q180 34 170 38 V44 M170 54 V55" fill="none" stroke-width="5" stroke-linecap="round"/>
+  <!-- idea bulb -->
+  <g class="aha">
+    <circle cx="170" cy="36" r="13" fill="#f4c542" class="inks" stroke-width="4"/>
+    <rect x="164" y="50" width="12" height="7" rx="2" fill="#9aa5a0" class="inks" stroke-width="3"/>
+  </g>
+  <!-- detective -->
+  <rect x="44" y="86" width="32" height="52" rx="10" fill="#a0703c"/>
+  <circle cx="60" cy="70" r="13" fill="#f2c9a0"/>
+  <circle cx="65" cy="69" r="2.5" fill="#34423b"/>
+  <path d="M40 62 H80 M48 62 L50 48 H70 L72 62" fill="#a0703c" stroke="#a0703c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="lens">
+    <line x1="74" y1="104" x2="92" y2="90" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="102" cy="82" r="13" fill="#a9d4f5" class="inks" stroke-width="5"/>
+  </g>
+</svg>

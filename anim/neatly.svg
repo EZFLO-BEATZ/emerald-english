@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .s { transform-box: fill-box; transform-origin: center; animation: 3.6s ease-in-out infinite; }
+    .s1 { animation-name: s1 } .s2 { animation-name: s2 } .s3 { animation-name: s3 }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.6s ease-in-out infinite; }
+    @keyframes s1 { 0%, 100% { transform: translate(-30px, -60px) rotate(-25deg); opacity: 0 } 4% { opacity: 1 } 18%, 86% { transform: none; opacity: 1 } 95% { transform: none; opacity: 0 } }
+    @keyframes s2 { 0%, 18%, 100% { transform: translate(30px, -50px) rotate(25deg); opacity: 0 } 22% { opacity: 1 } 36%, 86% { transform: none; opacity: 1 } 95% { transform: none; opacity: 0 } }
+    @keyframes s3 { 0%, 36%, 100% { transform: translate(-30px, -50px) rotate(-25deg); opacity: 0 } 40% { opacity: 1 } 54%, 86% { transform: none; opacity: 1 } 95% { transform: none; opacity: 0 } }
+    @keyframes spark { 0%, 56%, 100% { transform: scale(0.3); opacity: 0 } 64%, 86% { transform: scale(1); opacity: 1 } 95% { transform: scale(1); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="40" y1="140" x2="200" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- folded shirts, stacked edge to edge -->
+  <g class="s s1">
+    <rect x="76" y="114" width="88" height="24" rx="4" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <path d="M108 116 L120 126 L132 116" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="s s2">
+    <rect x="76" y="90" width="88" height="24" rx="4" fill="#3fa66b" class="inks" stroke-width="4"/>
+    <path d="M108 92 L120 102 L132 92" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="s s3">
+    <rect x="76" y="66" width="88" height="24" rx="4" fill="#f0a030" class="inks" stroke-width="4"/>
+    <path d="M108 68 L120 78 L132 68" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- sparkles -->
+  <g class="spark" fill="#f4c542">
+    <path d="M182 46 L186 58 L198 62 L186 66 L182 78 L178 66 L166 62 L178 58 Z"/>
+    <path d="M58 52 L60 60 L68 62 L60 64 L58 72 L56 64 L48 62 L56 60 Z"/>
+  </g>
+</svg>

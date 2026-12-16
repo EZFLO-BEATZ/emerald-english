@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .water { animation: water 3.5s ease-in-out infinite; }
+    .dirt { animation: dirt 3.5s ease-in-out infinite; }
+    .fishbody { animation: fishbody 3.5s ease-in-out infinite; }
+    .fish { animation: fish 3.5s ease-in-out infinite; }
+    .bub { animation: bub 3.5s ease-out infinite; }
+    @keyframes water { 0%, 22% { fill: #9aa5a0 } 48%, 88% { fill: #a9d4f5 } 100% { fill: #9aa5a0 } }
+    @keyframes dirt { 0%, 22% { opacity: 1 } 45%, 90% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes fishbody { 0%, 30% { fill: #9aa5a0 } 50%, 88% { fill: #f0a030 } 100% { fill: #9aa5a0 } }
+    @keyframes fish {
+      0%, 30% { transform: translate(0, 18px) }
+      55% { transform: translate(-10px, -2px) }
+      75%, 88% { transform: translate(6px, 0) }
+      100% { transform: translate(0, 18px) }
+    }
+    @keyframes bub {
+      0%, 50% { transform: translateY(8px); opacity: 0 }
+      60% { opacity: 1 }
+      88% { transform: translateY(-14px); opacity: 0 }
+      100% { transform: translateY(8px); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="40" y1="142" x2="200" y2="142" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- water -->
+  <path class="water" d="M75 68 H165 A50 50 0 1 1 75 68 Z" fill="#a9d4f5"/>
+  <!-- plants -->
+  <path d="M94 136 C88 122 100 114 94 100 M106 138 C112 124 100 118 106 106 M146 136 C152 124 140 116 146 104" fill="none" stroke="#1f7a4d" stroke-width="5" stroke-linecap="round"/>
+  <!-- dirt specks -->
+  <g class="dirt" fill="#a0703c">
+    <circle cx="92" cy="82" r="3.5"/>
+    <circle cx="150" cy="86" r="4"/>
+    <circle cx="128" cy="124" r="3.5"/>
+    <circle cx="112" cy="76" r="3"/>
+    <circle cx="160" cy="110" r="3"/>
+  </g>
+  <!-- bubbles -->
+  <g class="bub" fill="none" stroke="#ffffff" stroke-width="3">
+    <circle cx="142" cy="80" r="4"/>
+    <circle cx="148" cy="88" r="3"/>
+  </g>
+  <!-- fish -->
+  <g class="fish">
+    <path class="fishbody" d="M104 98 L92 88 V108 Z" fill="#f0a030" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse class="fishbody" cx="122" cy="98" rx="20" ry="13" fill="#f0a030" stroke="#34423b" stroke-width="3"/>
+    <circle cx="132" cy="95" r="2.6" fill="#34423b"/>
+  </g>
+  <!-- bowl -->
+  <path d="M100 44 A50 50 0 1 0 140 44 M94 44 H146" fill="none" class="inks" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .cover { transform-origin: 120px 92px; transform: scaleX(0); animation: cover 3s ease-in infinite; }
+    .left { transform-origin: 120px 92px; animation: left 3s ease-out infinite; }
+    @keyframes cover { 0%, 15%, 100% { transform: scaleX(1) } 30%, 90% { transform: scaleX(0) } }
+    @keyframes left { 0%, 30%, 100% { transform: scaleX(0) } 44%, 80% { transform: scaleX(1) } 90% { transform: scaleX(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- right half of the book -->
+  <rect x="120" y="40" width="80" height="104" rx="4" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <rect x="120" y="46" width="72" height="92" fill="#fff" class="inks" stroke-width="4"/>
+  <path d="M132 64 H180 M132 80 H180 M132 96 H180 M132 112 H166" stroke="#9aa5a0" stroke-width="4" stroke-linecap="round"/>
+  <!-- left half swings open -->
+  <g class="left">
+    <rect x="40" y="40" width="80" height="104" rx="4" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <rect x="48" y="46" width="72" height="92" fill="#fff" class="inks" stroke-width="4"/>
+    <path d="M60 64 H108 M60 80 H108 M60 96 H108 M60 112 H94" stroke="#9aa5a0" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- closed front cover -->
+  <g class="cover">
+    <rect x="120" y="40" width="80" height="104" rx="4" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <rect x="138" y="62" width="44" height="24" rx="3" fill="#fff"/>
+    <path d="M160 108 L163 116 L171 118 L163 120 L160 128 L157 120 L149 118 L157 116 Z" fill="#f4c542"/>
+  </g>
+</svg>

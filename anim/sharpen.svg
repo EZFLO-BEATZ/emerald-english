@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .pen { animation: pen 3.5s ease-in-out infinite; }
+    .blunt { animation: blunt 3.5s linear infinite; }
+    .tip { animation: tip 3.5s linear infinite; }
+    .shav { animation: shav 3.5s ease-in infinite; }
+    .sp { transform-box: fill-box; transform-origin: center; animation: sp 3.5s ease-in-out infinite; }
+    @keyframes pen { 0% { transform: translateX(0); opacity: 0 } 6% { transform: translateX(0); opacity: 1 } 22% { transform: translateX(40px) } 30% { transform: translateX(35px) } 38% { transform: translateX(40px) } 46% { transform: translateX(36px) } 52% { transform: translateX(40px) } 64%, 88% { transform: translateX(0); opacity: 1 } 95%, 100% { transform: translateX(0); opacity: 0 } }
+    @keyframes blunt { 0%, 40% { opacity: 1 } 41%, 96% { opacity: 0 } 97%, 100% { opacity: 1 } }
+    @keyframes tip { 0%, 40% { opacity: 0 } 41%, 96% { opacity: 1 } 97%, 100% { opacity: 0 } }
+    @keyframes shav { 0%, 24% { opacity: 0; transform: translateY(-8px) } 30% { opacity: 1 } 54% { opacity: 1; transform: translateY(18px) } 60%, 100% { opacity: 0; transform: translateY(22px) } }
+    @keyframes sp { 0%, 64% { opacity: 0; transform: scale(0.3) } 72%, 88% { opacity: 1; transform: scale(1) } 95%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- pencil -->
+  <g class="pen">
+    <rect x="22" y="70" width="14" height="22" rx="3" fill="#d9534f" class="inks" stroke-width="4"/>
+    <rect x="36" y="70" width="84" height="22" fill="#f4c542" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <path class="blunt inks" d="M120 70 L132 75 V87 L120 92 Z" fill="#f2c9a0" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <g class="tip">
+      <path d="M120 70 L148 81 L120 92 Z" fill="#f2c9a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M140 78 L148 81 L140 84 Z" fill="#34423b"/>
+    </g>
+  </g>
+  <!-- sharpener -->
+  <rect x="160" y="58" width="50" height="46" rx="8" fill="#4a90d9" class="inks" stroke-width="4"/>
+  <circle cx="160" cy="81" r="9" fill="#34423b"/>
+  <!-- shavings -->
+  <g class="shav" fill="none" stroke="#a0703c" stroke-width="4" stroke-linecap="round" opacity="0">
+    <path d="M172 112 q6 -6 10 0"/>
+    <path d="M190 118 q6 -6 10 0"/>
+    <path d="M180 126 q6 -6 10 0"/>
+  </g>
+  <!-- sparkle on the sharp tip -->
+  <path class="sp" d="M150 46 L153 56 L163 59 L153 62 L150 72 L147 62 L137 59 L147 56 Z" fill="#f4c542"/>
+</svg>

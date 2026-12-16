@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .mask { transform-box: fill-box; transform-origin: center; animation: mask 3.5s ease-in-out infinite; }
+    .q { animation: q 3.5s ease-in-out infinite; }
+    .ex { animation: ex 3.5s ease-in-out infinite; }
+    @keyframes mask {
+      0%, 30%, 100% { transform: none; opacity: 1 }
+      48% { transform: translate(56px, -40px) rotate(30deg); opacity: 0 }
+      90% { transform: none; opacity: 0 }
+    }
+    @keyframes q { 0%, 32%, 100% { opacity: 1 } 40%, 90% { opacity: 0 } }
+    @keyframes ex { 0%, 40%, 95%, 100% { opacity: 0 } 48%, 88% { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- person -->
+  <rect x="84" y="100" width="72" height="44" rx="18" fill="#4a90d9"/>
+  <circle cx="120" cy="72" r="28" fill="#f2c9a0"/>
+  <path d="M92 66 A28 28 0 0 1 148 66 Q120 50 92 66 Z" fill="#a0703c"/>
+  <circle cx="109" cy="74" r="3.5" fill="#34423b"/>
+  <circle cx="131" cy="74" r="3.5" fill="#34423b"/>
+  <path d="M110 88 Q120 96 130 88" fill="none" stroke="#34423b" stroke-width="4" stroke-linecap="round"/>
+  <!-- mask over the eyes -->
+  <g class="mask" opacity="0">
+    <rect x="90" y="64" width="60" height="20" rx="10" fill="#34423b"/>
+    <circle cx="109" cy="74" r="5" fill="#fff"/>
+    <circle cx="131" cy="74" r="5" fill="#fff"/>
+  </g>
+  <!-- ? then ! -->
+  <g class="q" opacity="0" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path class="inks" d="M178 34 Q178 20 192 20 Q206 20 206 33 Q206 42 192 46 V54"/>
+    <circle cx="192" cy="68" r="3.5" class="ink"/>
+  </g>
+  <g class="ex">
+    <line x1="192" y1="20" x2="192" y2="52" stroke="#d9534f" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="192" cy="68" r="4.5" fill="#d9534f"/>
+  </g>
+</svg>

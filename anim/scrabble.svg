@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .pawA { transform-origin: 122px 118px; animation: pawA 3.5s linear infinite; }
+    .pawB { transform-origin: 114px 118px; animation: pawB 3.5s linear infinite; }
+    .dirt { animation: dirt 3.5s ease-out infinite; }
+    .bone { animation: bone 3.5s ease-in-out infinite; }
+    @keyframes pawA {
+      0%, 10%, 20%, 30%, 40%, 50%, 60%, 100% { transform: rotate(0) }
+      5%, 15%, 25%, 35%, 45%, 55% { transform: rotate(-35deg) }
+    }
+    @keyframes pawB {
+      0%, 10%, 20%, 30%, 40%, 50%, 60%, 100% { transform: rotate(-35deg) }
+      5%, 15%, 25%, 35%, 45%, 55% { transform: rotate(0) }
+    }
+    @keyframes dirt {
+      0%, 20%, 40% { transform: translate(-30px, 26px); opacity: 0 }
+      4%, 24%, 44% { opacity: 1 }
+      18%, 38%, 58% { transform: translate(0, 0); opacity: 0 }
+      60%, 100% { transform: translate(0, 0); opacity: 0 }
+    }
+    @keyframes bone { 0%, 52% { transform: translateY(24px) } 64%, 90% { transform: translateY(0) } 100% { transform: translateY(24px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- bone (base pose: dug up) -->
+  <g class="bone"><path d="M150 106 a6 6 0 1 1 8 -6 h20 a6 6 0 1 1 8 6 a6 6 0 1 1 -8 6 h-20 a6 6 0 1 1 -8 -6 Z" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/></g>
+  <!-- dirt pile -->
+  <path d="M120 140 Q130 118 168 118 Q206 118 222 140 Z" fill="#a0703c" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- flying dirt -->
+  <g class="dirt" fill="#a0703c">
+    <circle cx="184" cy="76" r="6"/>
+    <circle cx="206" cy="92" r="5"/>
+    <circle cx="164" cy="70" r="4"/>
+  </g>
+  <!-- dog -->
+  <path d="M34 98 Q22 88 26 76" fill="none" stroke="#f0a030" stroke-width="6" stroke-linecap="round"/>
+  <path d="M50 120 L46 140 M74 122 L72 140" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="66" cy="108" rx="34" ry="20" fill="#f0a030" class="inks" stroke-width="4"/>
+  <path class="pawB inks" d="M114 118 L132 136" stroke-width="7" stroke-linecap="round"/>
+  <path class="pawA inks" d="M122 118 L140 136" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="114" cy="108" r="17" fill="#f0a030" class="inks" stroke-width="4"/>
+  <ellipse cx="104" cy="104" rx="6" ry="11" fill="#a0703c" transform="rotate(20 104 104)"/>
+  <circle cx="118" cy="104" r="3" fill="#34423b"/>
+  <circle cx="130" cy="114" r="4" fill="#34423b"/>
+</svg>
