@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .ship { animation: ship 4s ease-in-out infinite; }
+    .moon { animation: moon 4s ease-in-out infinite; }
+    @keyframes ship { 0%, 100% { transform: translateX(-120px); opacity: 0 } 8% { opacity: 1 } 48%, 88% { transform: translateX(0); opacity: 1 } 95% { transform: translateX(0); opacity: 0 } }
+    @keyframes moon { 0%, 44% { opacity: 0; transform: translateY(10px) } 56%, 88% { opacity: 1; transform: translateY(0) } 96%, 100% { opacity: 0; transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- moon -->
+  <path class="moon" d="M44 18 A16 16 0 1 0 58 44 A12 12 0 1 1 44 18 Z" fill="#f4c542"/>
+  <!-- water -->
+  <rect x="10" y="118" width="220" height="32" rx="6" fill="#4a90d9"/>
+  <!-- dock -->
+  <rect x="160" y="108" width="70" height="12" fill="#a0703c" class="inks" stroke-width="4"/>
+  <path d="M172 120 V146 M218 120 V146" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <!-- crane -->
+  <path d="M204 108 V30 H140 M204 46 L188 30" fill="none" stroke="#f0a030" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 30 V52" class="inks" stroke-width="3" stroke-linecap="round"/>
+  <rect x="140" y="52" width="16" height="12" fill="#d9534f" class="inks" stroke-width="3"/>
+  <!-- ship -->
+  <g class="ship">
+    <path d="M58 104 H162 L150 128 H70 Z" fill="#1f7a4d" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="72" y="84" width="38" height="20" rx="3" fill="#ffffff" class="inks" stroke-width="4"/>
+    <rect x="80" y="90" width="9" height="8" rx="2" fill="#f4c542"/>
+    <rect x="93" y="90" width="9" height="8" rx="2" fill="#f4c542"/>
+    <rect x="114" y="88" width="16" height="16" fill="#4a90d9" class="inks" stroke-width="3"/>
+    <rect x="132" y="88" width="16" height="16" fill="#d9534f" class="inks" stroke-width="3"/>
+  </g>
+  <!-- mooring rope -->
+  <path class="moon inks" d="M150 106 Q160 114 168 108" fill="none" stroke-width="3" stroke-linecap="round"/>
+</svg>

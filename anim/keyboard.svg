@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .k1 { animation: k1 3.5s ease-in-out infinite; }
+    .k3 { animation: k3 3.5s ease-in-out infinite; }
+    .k5 { animation: k5 3.5s ease-in-out infinite; }
+    .hand { animation: hand 3.5s ease-in-out infinite; }
+    @keyframes k1 { 0%, 4% { fill: #ffffff } 7%, 14% { fill: #a9d4f5 } 18%, 100% { fill: #ffffff } }
+    @keyframes k3 { 0%, 26% { fill: #ffffff } 30%, 36% { fill: #a9d4f5 } 40%, 100% { fill: #ffffff } }
+    @keyframes k5 { 0%, 47% { fill: #ffffff } 51%, 86% { fill: #a9d4f5 } 90%, 100% { fill: #ffffff } }
+    @keyframes hand {
+      0% { transform: translate(-96px, -16px) }
+      6%, 14% { transform: translate(-96px, 0) }
+      19% { transform: translate(-96px, -16px) }
+      25% { transform: translate(-48px, -16px) }
+      29%, 36% { transform: translate(-48px, 0) }
+      41% { transform: translate(-48px, -16px) }
+      46% { transform: translate(0, -16px) }
+      50%, 86% { transform: translate(0, 0) }
+      91% { transform: translate(0, -16px) }
+      100% { transform: translate(-96px, -16px) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- piano body -->
+  <rect x="26" y="52" width="188" height="88" rx="8" fill="#a0703c" class="inks" stroke-width="4"/>
+  <!-- white keys -->
+  <g class="inks" stroke-width="3" fill="#ffffff">
+    <rect x="36" y="62" width="24" height="70" rx="3"/>
+    <rect class="k1" x="60" y="62" width="24" height="70" rx="3"/>
+    <rect x="84" y="62" width="24" height="70" rx="3"/>
+    <rect class="k3" x="108" y="62" width="24" height="70" rx="3"/>
+    <rect x="132" y="62" width="24" height="70" rx="3"/>
+    <rect class="k5" x="156" y="62" width="24" height="70" rx="3" fill="#a9d4f5"/>
+    <rect x="180" y="62" width="24" height="70" rx="3"/>
+  </g>
+  <!-- black keys -->
+  <g fill="#34423b">
+    <rect x="53" y="62" width="14" height="40" rx="2"/>
+    <rect x="77" y="62" width="14" height="40" rx="2"/>
+    <rect x="125" y="62" width="14" height="40" rx="2"/>
+    <rect x="149" y="62" width="14" height="40" rx="2"/>
+    <rect x="173" y="62" width="14" height="40" rx="2"/>
+  </g>
+  <!-- pressing finger (tip at 168,122) -->
+  <g class="hand">
+    <rect x="152" y="30" width="32" height="34" rx="10" fill="#4a90d9"/>
+    <rect x="160" y="56" width="16" height="68" rx="8" fill="#f2c9a0" class="inks" stroke-width="3"/>
+  </g>
+</svg>

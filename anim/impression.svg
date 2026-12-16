@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .walk { animation: walk 3.5s ease-in-out infinite; }
+    .bub { transform-box: fill-box; transform-origin: left bottom; animation: bub 3.5s ease-in-out infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 3.5s ease-in-out infinite; }
+    @keyframes walk { 0%, 100% { transform: translateX(-60px); opacity: 0 } 8% { opacity: 1 } 36%, 88% { transform: translateX(0); opacity: 1 } 96% { transform: translateX(0); opacity: 0 } }
+    @keyframes bub { 0%, 38% { opacity: 0; transform: scale(0.3) } 48%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes heart { 0%, 46% { transform: scale(0.4) } 56% { transform: scale(1.15) } 62%, 88% { transform: scale(1) } 100% { transform: scale(0.4) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- town -->
+  <rect x="130" y="96" width="34" height="44" fill="#f0a030" class="inks" stroke-width="4"/>
+  <path d="M124 98 L147 76 L170 98 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="172" y="70" width="28" height="70" fill="#a9d4f5" class="inks" stroke-width="4"/>
+  <rect x="204" y="104" width="22" height="36" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M200 106 L215 90 L230 106 Z" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="186" cy="56" r="10" fill="#f4c542"/>
+  <!-- person -->
+  <g class="walk">
+    <rect x="62" y="96" width="30" height="44" rx="12" fill="#3fa66b"/>
+    <circle cx="77" cy="80" r="14" fill="#f2c9a0"/>
+    <circle cx="84" cy="77" r="2.5" fill="#34423b"/>
+    <path d="M80 86 Q85 90 89 85" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- thought bubble -->
+  <g class="bub">
+    <circle cx="100" cy="68" r="4" fill="#ffffff" class="inks" stroke-width="3"/>
+    <circle cx="108" cy="58" r="5" fill="#ffffff" class="inks" stroke-width="3"/>
+    <ellipse cx="76" cy="34" rx="46" ry="25" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path d="M44 48 V36 L56 26 L68 36 V48 Z" fill="#f0a030" stroke="#34423b" stroke-width="3.5" stroke-linejoin="round"/>
+    <path class="heart" d="M108 30 C108 21 97 19 95 28 C93 19 82 21 82 30 C82 39 95 45 95 48 C95 45 108 39 108 30 Z" fill="#d9534f"/>
+  </g>
+</svg>

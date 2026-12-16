@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .waiter { animation: walk 3.5s ease-in-out infinite; }
+    .bow { transform-origin: 80px 110px; animation: bow 3.5s ease-in-out infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 3.5s ease-in-out infinite; }
+    .smile { animation: smile 3.5s ease-in-out infinite; }
+    @keyframes walk {
+      0%, 100% { transform: translateX(-70px); opacity: 0 }
+      8% { transform: translateX(-70px); opacity: 1 }
+      40%, 88% { transform: translateX(0); opacity: 1 }
+      95% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes bow { 0%, 42% { transform: rotate(0) } 50%, 62% { transform: rotate(10deg) } 72%, 100% { transform: rotate(0) } }
+    @keyframes heart { 0%, 50% { opacity: 0; transform: translateY(10px) scale(0.4) } 60%, 88% { opacity: 1; transform: translateY(0) scale(1) } 95%, 100% { opacity: 0; transform: translateY(0) scale(1) } }
+    @keyframes smile { 0%, 48% { opacity: 0 } 54%, 90% { opacity: 1 } 96%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- customer at a table -->
+  <rect x="188" y="74" width="26" height="36" rx="9" fill="#4a90d9"/>
+  <circle cx="201" cy="58" r="12" fill="#f2c9a0"/>
+  <circle cx="196" cy="56" r="2.5" fill="#34423b"/>
+  <path class="smile" d="M190 63 Q194 67 198 64" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M132 104 H214 M172 104 V138" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <path class="heart" d="M184 32 C184 25 175 23 173 30 C171 23 162 25 162 32 C162 39 173 44 173 46 C173 44 184 39 184 32 Z" fill="#d9534f"/>
+  <!-- waiter with a tray -->
+  <g class="waiter">
+    <path d="M74 110 L72 138 M86 110 L88 138" class="inks" stroke-width="6" stroke-linecap="round"/>
+    <g class="bow">
+      <rect x="66" y="62" width="28" height="50" rx="10" fill="#ffffff" class="inks" stroke-width="4"/>
+      <path d="M74 66 L86 74 V66 L74 74 Z" fill="#d9534f"/>
+      <circle cx="80" cy="46" r="12" fill="#f2c9a0"/>
+      <circle cx="86" cy="44" r="2.5" fill="#34423b"/>
+      <path d="M88 82 L112 90 L124 84" fill="none" stroke="#f2c9a0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M108 82 H156" class="inks" stroke-width="5" stroke-linecap="round"/>
+      <path d="M116 78 A16 16 0 0 1 148 78 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="132" cy="60" r="3.5" class="ink"/>
+    </g>
+  </g>
+</svg>

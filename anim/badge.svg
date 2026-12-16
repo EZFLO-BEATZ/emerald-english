@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .badge { transform-box: fill-box; transform-origin: center; animation: badge 3.6s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.6s ease-in-out infinite; }
+    @keyframes badge {
+      0%, 100% { transform: translate(70px, -50px) scale(0); opacity: 0 }
+      10% { transform: translate(70px, -50px) scale(2); opacity: 1 }
+      14%, 32% { transform: translate(70px, -50px) scale(1.8); opacity: 1 }
+      52%, 90% { transform: translate(0, 0) scale(1); opacity: 1 }
+      96% { transform: translate(0, 0) scale(1); opacity: 0 }
+      97% { transform: translate(70px, -50px) scale(0); opacity: 0 }
+    }
+    @keyframes spark {
+      0%, 50% { transform: scale(0); opacity: 0 }
+      60%, 88% { transform: scale(1); opacity: 1 }
+      96%, 100% { transform: scale(0); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="30" y1="140" x2="210" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- person -->
+  <rect x="70" y="70" width="60" height="70" rx="18" fill="#4a90d9"/>
+  <circle cx="100" cy="46" r="20" fill="#f2c9a0"/>
+  <circle cx="93" cy="43" r="3" fill="#34423b"/>
+  <circle cx="107" cy="43" r="3" fill="#34423b"/>
+  <path d="M92 52 Q100 60 108 52" stroke="#34423b" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- badge -->
+  <g class="badge">
+    <path d="M114 80 L126 85 V95 Q126 104 114 108 Q102 104 102 95 V85 Z" fill="#f4c542" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M114 87 L115.8 91.6 L120.7 91.8 L116.9 94.9 L118.1 99.7 L114 97 L109.9 99.7 L111.1 94.9 L107.3 91.8 L112.2 91.6 Z" fill="#d9534f"/>
+  </g>
+  <!-- sparkles -->
+  <path class="spark" d="M146 66 Q147 75 156 76 Q147 77 146 86 Q145 77 136 76 Q145 75 146 66 Z" fill="#f0a030"/>
+  <path class="spark" d="M150 96 Q151 102 157 103 Q151 104 150 110 Q149 104 143 103 Q149 102 150 96 Z" fill="#f0a030"/>
+</svg>

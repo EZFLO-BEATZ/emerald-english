@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .walker { animation: walker 3.5s ease-in-out infinite; }
+    .body { transform-origin: 120px 134px; animation: slump 3.5s ease-in-out infinite; }
+    .armL { transform-origin: 110px 86px; animation: armL 3.5s ease-in-out infinite; }
+    .armR { transform-origin: 130px 86px; animation: armR 3.5s ease-in-out infinite; }
+    .note { animation: note 3.5s ease-in-out infinite; }
+    .n2 { animation-name: note2; }
+    .zing { animation: zing 3.5s ease-in-out infinite; }
+    .happy { animation: happy 3.5s ease-in-out infinite; }
+    .sad { opacity: 0; animation: sad 3.5s ease-in-out infinite; }
+    @keyframes walker {
+      0%, 25%, 100% { transform: translateY(0) }
+      35%, 51%, 67% { transform: translateY(-16px) }
+      43%, 59%, 75%, 88% { transform: translateY(0) }
+    }
+    @keyframes slump { 0%, 22%, 100% { transform: scaleY(0.9) } 32%, 88% { transform: scaleY(1) } }
+    @keyframes armL { 0%, 22%, 100% { transform: rotate(-150deg) } 32%, 88% { transform: rotate(0) } }
+    @keyframes armR { 0%, 22%, 100% { transform: rotate(150deg) } 32%, 88% { transform: rotate(0) } }
+    @keyframes note { 0%, 22%, 100% { opacity: 0; transform: translate(10px, 10px) } 32%, 88% { opacity: 1; transform: translate(0, 0) } }
+    @keyframes note2 { 0%, 26%, 100% { opacity: 0; transform: translate(-10px, 10px) } 36%, 88% { opacity: 1; transform: translate(0, 0) } }
+    @keyframes zing { 0%, 30%, 100% { opacity: 0 } 36%, 86% { opacity: 1 } }
+    @keyframes happy { 0%, 22%, 100% { opacity: 0 } 30%, 88% { opacity: 1 } }
+    @keyframes sad { 0%, 22%, 100% { opacity: 1 } 30%, 88% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- spring lines under feet -->
+  <g class="zing" stroke="#f0a030" stroke-width="4" stroke-linecap="round">
+    <line x1="96" y1="132" x2="86" y2="126"/>
+    <line x1="144" y1="132" x2="154" y2="126"/>
+  </g>
+  <!-- music notes -->
+  <g class="note" fill="#3fa66b" stroke="#3fa66b" stroke-width="4" stroke-linecap="round">
+    <circle cx="58" cy="62" r="7" stroke="none"/>
+    <path d="M64 62 V34 L76 38" fill="none"/>
+  </g>
+  <g class="note n2" fill="#4a90d9" stroke="#4a90d9" stroke-width="4" stroke-linecap="round">
+    <circle cx="170" cy="50" r="6" stroke="none"/>
+    <circle cx="190" cy="46" r="6" stroke="none"/>
+    <path d="M175 50 V26 L195 22 V46" fill="none"/>
+  </g>
+  <!-- person with headphones -->
+  <g class="walker">
+    <g class="body">
+      <path d="M112 112 L104 134 M128 112 L136 134" class="inks" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <path class="armL inks" d="M110 86 L96 70" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <path class="armR inks" d="M130 86 L144 70" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <rect x="106" y="78" width="28" height="38" rx="10" fill="#d9534f"/>
+      <circle cx="120" cy="60" r="14" fill="#f2c9a0"/>
+      <path d="M104 60 Q104 40 120 40 Q136 40 136 60" fill="none" class="inks" stroke-width="4"/>
+      <rect x="100" y="54" width="8" height="14" rx="3" fill="#4a90d9"/>
+      <rect x="132" y="54" width="8" height="14" rx="3" fill="#4a90d9"/>
+      <circle cx="115" cy="58" r="2.5" fill="#34423b"/>
+      <circle cx="125" cy="58" r="2.5" fill="#34423b"/>
+      <path class="happy" d="M114 64 Q120 70 126 64" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+      <path class="sad" d="M115 67 H125" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

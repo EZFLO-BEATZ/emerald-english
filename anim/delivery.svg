@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .ride { animation: ride 3.5s ease-in-out infinite; }
+    .box { animation: box 3.5s ease-in-out infinite; }
+    .ok { transform-box: fill-box; transform-origin: center; animation: ok 3.5s ease-in-out infinite; }
+    @keyframes ride {
+      0%, 100% { transform: translateX(-110px); opacity: 0 }
+      6% { transform: translateX(-110px); opacity: 1 }
+      38%, 88% { transform: translateX(0); opacity: 1 }
+      95% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes box {
+      0%, 40% { transform: translate(-128px, -34px) }
+      48% { transform: translate(-60px, -48px) }
+      56%, 100% { transform: translate(0, 0) }
+    }
+    @keyframes ok { 0%, 56% { opacity: 0; transform: scale(0.3) } 64%, 88% { opacity: 1; transform: scale(1) } 95%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- front door -->
+  <rect x="184" y="62" width="38" height="76" rx="3" fill="#a0703c" class="inks" stroke-width="4"/>
+  <circle cx="191" cy="102" r="3" fill="#f4c542"/>
+  <!-- tick -->
+  <path class="ok" d="M188 40 L198 50 L218 28" fill="none" stroke="#3fa66b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="ride">
+    <!-- scooter -->
+    <path d="M140 124 L150 86 M144 86 H158" fill="none" stroke="#d9534f" stroke-width="6" stroke-linecap="round"/>
+    <path d="M62 120 Q62 102 80 102 H108 L114 114 H142 V124 H62 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="76" cy="128" r="10" class="ink"/>
+    <circle cx="138" cy="128" r="10" class="ink"/>
+    <!-- rider -->
+    <path d="M100 100 L120 108 L124 118" fill="none" stroke="#1f7a4d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="88" y="66" width="22" height="38" rx="9" fill="#3fa66b"/>
+    <path d="M104 76 L128 84 L146 86" fill="none" stroke="#3fa66b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="100" cy="54" r="12" fill="#f2c9a0"/>
+    <path d="M87 54 A13 13 0 0 1 113 52 Z" fill="#f4c542" class="inks" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="106" cy="57" r="2.5" fill="#34423b"/>
+    <!-- pizza box: rides on the rack, then lands at the door -->
+    <g class="box">
+      <rect x="182" y="120" width="42" height="14" rx="2" fill="#ffffff" class="inks" stroke-width="4"/>
+      <path d="M196 124 L210 124 L203 131 Z" fill="#f0a030"/>
+    </g>
+  </g>
+</svg>

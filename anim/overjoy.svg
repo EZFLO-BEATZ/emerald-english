@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .friend { animation: friend 3.5s ease-in-out infinite; }
+    .jump { transform: translateY(-14px); animation: jump 3.5s ease-in-out infinite; }
+    .down { opacity: 0; animation: down 3.5s ease-in-out infinite; }
+    .up { animation: up 3.5s ease-in-out infinite; }
+    .joy { transform-box: fill-box; transform-origin: center; animation: joy 3.5s ease-out infinite; }
+    @keyframes friend {
+      0%, 4% { transform: translateX(-70px); opacity: 0 }
+      12% { opacity: 1 }
+      28%, 88% { transform: translateX(0); opacity: 1 }
+      96%, 100% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes jump {
+      0%, 32% { transform: translateY(0) }
+      40% { transform: translateY(-16px) } 48% { transform: translateY(0) }
+      56%, 84% { transform: translateY(-14px) }
+      92%, 100% { transform: translateY(0) }
+    }
+    @keyframes down { 0%, 32% { opacity: 1 } 36%, 90% { opacity: 0 } 94%, 100% { opacity: 1 } }
+    @keyframes up { 0%, 32% { opacity: 0 } 36%, 90% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @keyframes joy { 0%, 36% { opacity: 0; transform: scale(0.3) } 48%, 86% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- old friend arrives, waving -->
+  <g class="friend">
+    <path d="M58 118 L56 138 M70 118 L72 138 M56 96 L50 114 M72 96 L84 80" class="inks" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <rect x="52" y="90" width="24" height="32" rx="10" fill="#3fa66b"/>
+    <circle cx="64" cy="76" r="12" fill="#f2c9a0"/>
+    <circle cx="68" cy="74" r="2.2" fill="#34423b"/>
+    <path d="M64 81 Q68 84 72 81" stroke="#34423b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- overjoyed person -->
+  <g class="jump">
+    <g class="inks" stroke-width="6" stroke-linecap="round" fill="none">
+      <path d="M152 118 L148 138 M164 118 L168 138"/>
+      <path class="down" d="M148 96 L142 114 M168 96 L174 114"/>
+      <path class="up" d="M148 96 L136 74 M168 96 L180 74"/>
+    </g>
+    <rect x="146" y="90" width="24" height="32" rx="10" fill="#d9534f"/>
+    <circle cx="158" cy="76" r="12" fill="#f2c9a0"/>
+    <circle cx="153" cy="74" r="2.2" fill="#34423b"/>
+    <circle cx="161" cy="74" r="2.2" fill="#34423b"/>
+    <path class="down" d="M152 81 H160" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="up" d="M150 80 Q156 89 162 80 Z" fill="#34423b" stroke="#34423b" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <!-- joy burst -->
+  <g class="joy">
+    <path d="M196 46 C196 38 186 36 184 44 C182 36 172 38 172 46 C172 54 184 60 184 62 C184 60 196 54 196 46 Z" fill="#d9534f"/>
+    <path d="M124 30 L127 38 L135 41 L127 44 L124 52 L121 44 L113 41 L121 38 Z" fill="#f4c542"/>
+    <path d="M204 82 L206 88 L212 90 L206 92 L204 98 L202 92 L196 90 L202 88 Z" fill="#f4c542"/>
+    <path d="M150 22 L152 28 L158 30 L152 32 L150 38 L148 32 L142 30 L148 28 Z" fill="#f0a030"/>
+  </g>
+</svg>

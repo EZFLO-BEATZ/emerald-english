@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .walk { animation: walk 3.5s linear infinite; }
+    .sun { opacity: 0; animation: sun 3.5s linear infinite; }
+    .cloud { transform-box: fill-box; transform-origin: center; animation: cloud 3.5s linear infinite; }
+    .rain { animation: rain 3.5s linear infinite; }
+    .bang { transform-box: fill-box; transform-origin: center bottom; animation: bang 3.5s linear infinite; }
+    .calm { opacity: 0; animation: calm 3.5s linear infinite; }
+    .shock { animation: shock 3.5s linear infinite; }
+    .jolt { animation: jolt 3.5s ease-out infinite; }
+    @keyframes walk {
+      0% { transform: translateX(-60px); opacity: 0 }
+      5% { transform: translateX(-56px); opacity: 1 }
+      44%, 88% { transform: translateX(0); opacity: 1 }
+      95%, 100% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes sun { 0%, 44% { opacity: 1 } 45%, 92% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes cloud { 0%, 44% { opacity: 0; transform: scale(0.4) } 46%, 88% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes rain {
+      0%, 46% { opacity: 0; transform: translateY(-10px) }
+      47% { opacity: 1; transform: translateY(-10px) }
+      61% { transform: translateY(10px) } 61.1% { transform: translateY(-10px) }
+      75% { transform: translateY(10px) } 75.1% { transform: translateY(-10px) }
+      88% { opacity: 1; transform: translateY(10px) }
+      92%, 100% { opacity: 0; transform: translateY(-10px) }
+    }
+    @keyframes bang { 0%, 45% { opacity: 0; transform: scale(0.3) } 48%, 88% { opacity: 1; transform: scale(1) } 94%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes calm { 0%, 44% { opacity: 1 } 45%, 92% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes shock { 0%, 44% { opacity: 0 } 45%, 92% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes jolt { 0%, 44% { transform: translateY(0) } 47% { transform: translateY(-10px) } 52%, 100% { transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- sun (before) -->
+  <g class="sun">
+    <path d="M196 18 V12 M196 50 V56 M174 34 H168 M218 34 H224 M181 19 L177 15 M211 19 L215 15 M181 49 L177 53 M211 49 L215 53" stroke="#f0a030" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="196" cy="34" r="11" fill="#f4c542"/>
+  </g>
+  <!-- rain cloud (after) -->
+  <g class="cloud">
+    <path d="M100 58 Q92 58 92 48 Q92 38 104 38 Q108 24 124 26 Q134 16 148 26 Q166 24 166 40 Q176 42 174 52 Q172 58 164 58 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g class="rain" stroke="#4a90d9" stroke-width="4" stroke-linecap="round">
+    <path d="M108 70 L104 80 M128 74 L124 84 M148 70 L144 80 M162 76 L158 86 M118 92 L114 102 M156 94 L152 104"/>
+  </g>
+  <!-- walker -->
+  <g class="walk">
+    <g class="jolt">
+      <path d="M128 118 L124 138 M140 118 L144 138 M124 96 L118 112 M144 96 L150 112" class="inks" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <rect x="122" y="90" width="24" height="32" rx="10" fill="#d9534f"/>
+      <circle cx="134" cy="76" r="12" fill="#f2c9a0"/>
+      <circle cx="139" cy="74" r="2.6" fill="#34423b"/>
+      <path class="calm" d="M136 81 Q139 84 142 81" stroke="#34423b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <ellipse class="shock" cx="140" cy="82" rx="2.4" ry="3" fill="#34423b"/>
+    </g>
+  </g>
+  <!-- ! -->
+  <g class="bang">
+    <path d="M184 76 V96" class="inks" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="184" cy="108" r="4" class="ink"/>
+  </g>
+</svg>

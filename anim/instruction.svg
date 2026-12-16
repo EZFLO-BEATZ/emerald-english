@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .hand { animation: hand 3.5s ease-in-out infinite; }
+    .c1 { animation: c1 3.5s ease-in-out infinite; }
+    .c2 { animation: c2 3.5s ease-in-out infinite; }
+    .c3 { animation: c3 3.5s ease-in-out infinite; }
+    @keyframes hand {
+      0%, 12% { transform: translateY(-80px) }
+      22%, 32% { transform: translateY(-40px) }
+      42%, 88% { transform: translateY(0) }
+      100% { transform: translateY(-80px) }
+    }
+    @keyframes c1 { 0%, 6% { opacity: 0 } 10%, 88% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @keyframes c2 { 0%, 24% { opacity: 0 } 28%, 88% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @keyframes c3 { 0%, 44% { opacity: 0 } 48%, 88% { opacity: 1 } 94%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- instruction sheet -->
+  <rect x="44" y="12" width="132" height="136" rx="6" fill="#ffffff" class="inks" stroke-width="4"/>
+  <!-- step pictures -->
+  <rect x="56" y="26" width="26" height="26" rx="5" fill="#4a90d9"/>
+  <rect x="56" y="66" width="26" height="26" rx="5" fill="#f0a030"/>
+  <rect x="56" y="106" width="26" height="26" rx="5" fill="#3fa66b"/>
+  <!-- step arrows -->
+  <path d="M69 55 V63 M65 59 L69 63 L73 59 M69 95 V103 M65 99 L69 103 L73 99" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- text lines -->
+  <path d="M92 34 H140 M92 44 H126 M92 74 H140 M92 84 H122 M92 114 H140 M92 124 H128" stroke="#9aa5a0" stroke-width="5" stroke-linecap="round"/>
+  <!-- checks -->
+  <g fill="none" stroke="#3fa66b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path class="c1" d="M148 40 L154 46 L166 32"/>
+    <path class="c2" d="M148 80 L154 86 L166 72"/>
+    <path class="c3" d="M148 120 L154 126 L166 112"/>
+  </g>
+  <!-- pointing finger (tip at 180,119) -->
+  <g class="hand">
+    <rect x="178" y="112" width="34" height="14" rx="7" fill="#f2c9a0" class="inks" stroke-width="3"/>
+    <rect x="200" y="106" width="30" height="26" rx="9" fill="#f2c9a0" class="inks" stroke-width="3"/>
+  </g>
+</svg>

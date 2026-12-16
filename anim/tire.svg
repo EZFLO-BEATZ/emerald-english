@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .walker { animation: walker 3.5s ease-out infinite; }
+    .slump { transform-origin: 90px 106px; transform: rotate(22deg) translateY(6px); animation: slump 3.5s ease-in-out infinite; }
+    .legA { transform-origin: 90px 106px; animation: legA 3.5s linear infinite; }
+    .legB { transform-origin: 90px 106px; animation: legB 3.5s linear infinite; }
+    .bar3 { opacity: 0; animation: bar3 3.5s ease-in-out infinite; }
+    .bar2 { opacity: 0; animation: bar2 3.5s ease-in-out infinite; }
+    .bar1 { fill: #d9534f; animation: bar1 3.5s ease-in-out infinite; }
+    .happy { opacity: 0; animation: happy 3.5s ease-in-out infinite; }
+    .sad { animation: sad 3.5s ease-in-out infinite; }
+    .sweat { animation: sweat 3.5s ease-in-out infinite; }
+    @keyframes walker { 0%, 100% { transform: translateX(-50px) } 60%, 90% { transform: translateX(0) } }
+    @keyframes slump { 0%, 100% { transform: rotate(0) translateY(0) } 25% { transform: rotate(6deg) translateY(1px) } 60%, 90% { transform: rotate(22deg) translateY(6px) } }
+    @keyframes legA { 0%, 12%, 26%, 44%, 100% { transform: rotate(0) } 6% { transform: rotate(-30deg) } 19% { transform: rotate(-22deg) } 35% { transform: rotate(-12deg) } }
+    @keyframes legB { 0%, 12%, 26%, 44%, 100% { transform: rotate(0) } 6% { transform: rotate(30deg) } 19% { transform: rotate(22deg) } 35% { transform: rotate(12deg) } }
+    @keyframes bar3 { 0%, 10%, 100% { opacity: 1 } 22%, 90% { opacity: 0 } }
+    @keyframes bar2 { 0%, 28%, 100% { opacity: 1 } 40%, 90% { opacity: 0 } }
+    @keyframes bar1 { 0%, 44%, 100% { fill: #3fa66b } 54%, 90% { fill: #d9534f } }
+    @keyframes happy { 0%, 30%, 100% { opacity: 1 } 40%, 94% { opacity: 0 } }
+    @keyframes sad { 0%, 30%, 100% { opacity: 0 } 40%, 94% { opacity: 1 } }
+    @keyframes sweat { 0%, 46% { opacity: 0; transform: translateY(-4px) } 58%, 90% { opacity: 1; transform: translateY(2px) } 96%, 100% { opacity: 0; transform: translateY(2px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- energy battery -->
+  <rect x="150" y="26" width="54" height="28" rx="5" fill="none" class="inks" stroke-width="4"/>
+  <rect x="205" y="34" width="6" height="12" rx="2" class="ink"/>
+  <rect class="bar1" x="155" y="31" width="13" height="18" rx="2"/>
+  <rect class="bar2" x="171" y="31" width="13" height="18" rx="2" fill="#3fa66b"/>
+  <rect class="bar3" x="187" y="31" width="13" height="18" rx="2" fill="#3fa66b"/>
+  <!-- walker getting tired -->
+  <g class="walker">
+    <path class="legA inks" d="M90 106 L96 138" stroke-width="7" stroke-linecap="round"/>
+    <path class="legB inks" d="M90 106 L84 138" stroke-width="7" stroke-linecap="round"/>
+    <g class="slump">
+      <rect x="78" y="66" width="24" height="44" rx="10" fill="#f0a030"/>
+      <path d="M92 76 L98 102" stroke="#f2c9a0" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="92" cy="50" r="14" fill="#f2c9a0"/>
+      <path d="M95 48 H102" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+      <path class="happy" d="M94 57 Q98 61 102 57" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+      <path class="sad" d="M94 59 Q98 56 102 59" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+      <path class="sweat" d="M112 40 Q117 48 112 52 Q107 48 112 40 Z" fill="#4a90d9"/>
+    </g>
+  </g>
+</svg>

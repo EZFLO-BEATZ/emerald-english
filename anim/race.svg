@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .runA { animation: runA 3.2s ease-in-out infinite; }
+    .runB { animation: runB 3.2s ease-in-out infinite; }
+    .legF { transform-box: fill-box; transform-origin: left top; animation: legF 3.2s linear infinite; }
+    .legR { transform-box: fill-box; transform-origin: right top; animation: legR 3.2s linear infinite; }
+    .zoom { animation: zoom 3.2s ease-in-out infinite; }
+    .flag { transform-box: fill-box; transform-origin: left center; animation: flag 3.2s ease-in-out infinite; }
+    @keyframes runA {
+      0%, 100% { transform: translateX(-120px); opacity: 0 }
+      8% { transform: translateX(-110px); opacity: 1 }
+      55%, 85% { transform: translateX(0); opacity: 1 }
+      94% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes runB {
+      0%, 100% { transform: translateX(-110px); opacity: 0 }
+      8% { transform: translateX(-104px); opacity: 1 }
+      58%, 85% { transform: translateX(0); opacity: 1 }
+      94% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes legF {
+      0%, 12%, 24%, 36%, 48%, 60%, 100% { transform: rotate(0) }
+      6%, 18%, 30%, 42%, 54% { transform: rotate(-40deg) }
+    }
+    @keyframes legR {
+      0%, 12%, 24%, 36%, 48%, 60%, 100% { transform: rotate(0) }
+      6%, 18%, 30%, 42%, 54% { transform: rotate(40deg) }
+    }
+    @keyframes zoom { 0%, 100% { opacity: 0 } 10%, 52% { opacity: 1 } 62% { opacity: 0 } }
+    @keyframes flag { 0%, 52%, 100% { transform: scaleX(1) } 58% { transform: scaleX(0.8) } 64% { transform: scaleX(1.1) } 70% { transform: scaleX(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- finish flag -->
+  <line x1="214" y1="40" x2="214" y2="140" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <path class="flag inks" d="M216 42 L216 72 L192 57 Z" fill="#3fa66b" stroke-width="4" stroke-linejoin="round"/>
+  <!-- runner behind (blue) -->
+  <g class="runB">
+    <g class="zoom inks" stroke-width="4" stroke-linecap="round">
+      <line x1="60" y1="80" x2="82" y2="80"/>
+      <line x1="54" y1="96" x2="80" y2="96"/>
+    </g>
+    <g class="inks" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path class="legF" d="M112 112 L124 124 L126 138"/>
+      <path class="legR" d="M112 112 L102 126 L90 130"/>
+      <path d="M118 90 L130 100 L138 92 M118 90 L106 100 L98 94"/>
+    </g>
+    <line x1="119" y1="88" x2="113" y2="110" stroke="#4a90d9" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="125" cy="68" r="11" fill="#f2c9a0"/>
+    <circle cx="130" cy="66" r="2.5" fill="#34423b"/>
+  </g>
+  <!-- runner ahead (red) -->
+  <g class="runA">
+    <g class="zoom inks" stroke-width="4" stroke-linecap="round">
+      <line x1="104" y1="84" x2="126" y2="84"/>
+      <line x1="98" y1="100" x2="124" y2="100"/>
+    </g>
+    <g class="inks" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path class="legF" d="M156 112 L168 124 L170 138"/>
+      <path class="legR" d="M156 112 L146 126 L134 130"/>
+      <path d="M162 90 L174 100 L182 92 M162 90 L150 100 L142 94"/>
+    </g>
+    <line x1="163" y1="88" x2="157" y2="110" stroke="#d9534f" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="169" cy="68" r="11" fill="#f2c9a0"/>
+    <circle cx="174" cy="66" r="2.5" fill="#34423b"/>
+  </g>
+</svg>

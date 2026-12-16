@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .ghost { transform-box: fill-box; transform-origin: center bottom; animation: ghost 3.2s ease-in-out infinite; }
+    .kid { animation: kid 3.2s ease-in-out infinite; }
+    .scared { animation: scared 3.2s ease-in-out infinite; }
+    .calm { animation: calm 3.2s ease-in-out infinite; }
+    .bang { transform-box: fill-box; transform-origin: center bottom; animation: bang 3.2s ease-in-out infinite; }
+    @keyframes ghost {
+      0%, 22% { transform: scale(0.2); opacity: 0 }
+      30% { transform: scale(1.15); opacity: 1 }
+      35%, 82% { transform: scale(1); opacity: 1 }
+      92%, 100% { transform: scale(0.2); opacity: 0 }
+    }
+    @keyframes kid {
+      0%, 24% { transform: translate(0, 0) }
+      30% { transform: translate(-10px, -12px) }
+      36% { transform: translate(-14px, 0) }
+      40% { transform: translate(-12px, 0) }
+      44% { transform: translate(-15px, 0) }
+      48%, 82% { transform: translate(-14px, 0) }
+      94%, 100% { transform: translate(0, 0) }
+    }
+    @keyframes scared { 0%, 26% { opacity: 0 } 30%, 84% { opacity: 1 } 90%, 100% { opacity: 0 } }
+    @keyframes calm { 0%, 26% { opacity: 1 } 30%, 84% { opacity: 0 } 90%, 100% { opacity: 1 } }
+    @keyframes bang {
+      0%, 28% { transform: scale(0); opacity: 0 }
+      36% { transform: scale(1.2); opacity: 1 }
+      42%, 82% { transform: scale(1); opacity: 1 }
+      90%, 100% { transform: scale(0); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="16" y1="140" x2="224" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- TV -->
+  <path d="M175 116 V134 M158 136 H192" class="inks" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <rect x="130" y="44" width="90" height="72" rx="8" fill="#9aa5a0" class="inks" stroke-width="4"/>
+  <rect x="138" y="52" width="74" height="56" rx="4" fill="#34423b"/>
+  <!-- ghost on screen -->
+  <g class="ghost">
+    <path d="M157 102 V76 A18 18 0 0 1 193 76 V102 L187 97 L181 102 L175 97 L169 102 L163 97 Z" fill="#ffffff"/>
+    <circle cx="168" cy="76" r="3.5" fill="#34423b"/>
+    <circle cx="182" cy="76" r="3.5" fill="#34423b"/>
+    <ellipse cx="175" cy="89" rx="4" ry="5" fill="#34423b"/>
+  </g>
+  <!-- viewer -->
+  <g class="kid">
+    <path d="M54 120 V138 M70 120 V138" class="inks" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <rect x="46" y="82" width="32" height="42" rx="10" fill="#4a90d9"/>
+    <path class="calm inks" d="M50 90 L42 114 M74 90 L82 114" stroke-width="6" stroke-linecap="round" fill="none" opacity="0"/>
+    <path class="scared" d="M50 90 L36 72 M74 90 L88 72" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <circle cx="62" cy="64" r="16" fill="#f2c9a0"/>
+    <circle cx="56" cy="61" r="3" fill="#34423b"/>
+    <circle cx="68" cy="61" r="3" fill="#34423b"/>
+    <path class="calm" d="M57 70 Q62 74 67 70" stroke="#34423b" stroke-width="3" stroke-linecap="round" fill="none" opacity="0"/>
+    <ellipse class="scared" cx="62" cy="72" rx="3.5" ry="4.5" fill="#34423b"/>
+  </g>
+  <!-- ! -->
+  <g class="bang" fill="#d9534f">
+    <rect x="90" y="26" width="7" height="20" rx="3.5"/>
+    <circle cx="93.5" cy="54" r="4"/>
+  </g>
+</svg>

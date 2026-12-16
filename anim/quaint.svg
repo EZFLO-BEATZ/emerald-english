@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .puff { animation: puff 3.5s ease-out infinite; }
+    .p2 { animation-name: puff2; }
+    .lamp { animation: lamp 3.5s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.5s ease-in-out infinite; }
+    @keyframes puff {
+      0% { opacity: 0; transform: translate(0, 8px) }
+      20% { opacity: 1; transform: translate(0, 0) }
+      90%, 100% { opacity: 0; transform: translate(14px, -26px) }
+    }
+    @keyframes puff2 {
+      0%, 40% { opacity: 0; transform: translate(14px, -26px) }
+      50% { opacity: 0; transform: translate(0, 8px) }
+      70% { opacity: 1; transform: translate(0, 0) }
+      100% { opacity: 0; transform: translate(10px, -20px) }
+    }
+    @keyframes lamp { 0%, 15%, 100% { fill: #a9d4f5 } 30%, 85% { fill: #f4c542 } }
+    @keyframes spark {
+      0%, 22%, 100% { opacity: 0; transform: scale(0.3) }
+      38%, 84% { opacity: 1; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- chimney smoke -->
+  <circle class="puff" cx="152" cy="30" r="6" fill="#9aa5a0"/>
+  <circle class="puff p2" cx="152" cy="30" r="5" fill="#9aa5a0"/>
+  <!-- chimney -->
+  <rect x="144" y="40" width="16" height="30" fill="#d9534f" class="inks" stroke-width="4"/>
+  <!-- walls -->
+  <rect x="78" y="86" width="84" height="54" fill="#ffffff" class="inks" stroke-width="4"/>
+  <!-- wooden beams on the wall (on white: fixed dark) -->
+  <path d="M78 98 H162 M98 98 V140 M142 98 V140" stroke="#a0703c" stroke-width="4"/>
+  <!-- rounded thatched roof -->
+  <path d="M66 92 Q72 46 120 42 Q168 46 174 92 Z" fill="#a0703c" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M84 72 Q120 62 156 72" fill="none" stroke="#34423b" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <!-- round attic window -->
+  <circle class="lamp" cx="120" cy="64" r="8" fill="#f4c542" stroke="#34423b" stroke-width="3"/>
+  <!-- door -->
+  <path d="M110 140 V118 Q120 106 130 118 V140 Z" fill="#3fa66b" stroke="#34423b" stroke-width="3" stroke-linejoin="round"/>
+  <!-- windows -->
+  <rect class="lamp" x="82" y="106" width="14" height="14" rx="2" fill="#f4c542" stroke="#34423b" stroke-width="3"/>
+  <rect class="lamp" x="144" y="106" width="14" height="14" rx="2" fill="#f4c542" stroke="#34423b" stroke-width="3"/>
+  <!-- flower boxes -->
+  <rect x="80" y="122" width="18" height="6" rx="2" fill="#1f7a4d"/>
+  <rect x="142" y="122" width="18" height="6" rx="2" fill="#1f7a4d"/>
+  <g fill="#d9534f">
+    <circle cx="84" cy="121" r="3"/><circle cx="94" cy="121" r="3"/>
+    <circle cx="146" cy="121" r="3"/><circle cx="156" cy="121" r="3"/>
+  </g>
+  <!-- round bush and tree -->
+  <circle cx="196" cy="124" r="14" fill="#3fa66b"/>
+  <circle cx="46" cy="126" r="12" fill="#3fa66b"/>
+  <!-- sparkles: charming -->
+  <g class="spark" fill="#f4c542">
+    <path d="M44 56 L48 66 L58 70 L48 74 L44 84 L40 74 L30 70 L40 66 Z"/>
+    <path d="M196 64 L199 72 L207 75 L199 78 L196 86 L193 78 L185 75 L193 72 Z"/>
+    <path d="M190 24 L192 29 L197 31 L192 33 L190 38 L188 33 L183 31 L188 29 Z"/>
+  </g>
+</svg>

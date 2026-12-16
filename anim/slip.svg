@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .leg { animation: leg 3s infinite; }
+    .speed { animation: speed 3s infinite; }
+    .shoe { transform-box: fill-box; transform-origin: center bottom; animation: shoe 3s ease-out infinite; }
+    .check { animation: check 3s ease-in-out infinite; }
+    @keyframes leg {
+      0%, 22% { transform: translate(-80px, -24px); animation-timing-function: ease-in }
+      36%, 84% { transform: translate(0, 0); animation-timing-function: ease-in-out }
+      100% { transform: translate(-80px, -24px) }
+    }
+    @keyframes speed { 0%, 24% { opacity: 0 } 30%, 40% { opacity: 1 } 50%, 100% { opacity: 0 } }
+    @keyframes shoe { 0%, 35% { transform: scale(1, 1) } 39% { transform: scale(1.06, 0.92) } 45%, 100% { transform: scale(1, 1) } }
+    @keyframes check { 0%, 42%, 86%, 100% { opacity: 0 } 50%, 80% { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="20" y1="140" x2="220" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- speed lines -->
+  <g class="speed inks" stroke-width="4" stroke-linecap="round" opacity="0">
+    <line x1="40" y1="70" x2="86" y2="86"/>
+    <line x1="30" y1="96" x2="80" y2="110"/>
+    <line x1="44" y1="120" x2="92" y2="132"/>
+  </g>
+  <!-- leg with white sock, slides into the shoe -->
+  <g class="leg">
+    <rect x="124" y="26" width="28" height="74" rx="6" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <path d="M128 98 V132 H196 Q198 116 176 112 L150 106 V98 Z" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <!-- sneaker -->
+  <g class="shoe">
+    <path d="M120 132 V110 Q120 104 126 104 H128 Q140 118 152 104 Q160 116 182 116 Q208 118 208 132 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="116" y="130" width="96" height="10" rx="4" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path d="M162 116 L168 108 M172 118 L178 110" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- done -->
+  <path class="check" d="M184 48 L196 60 L218 34" fill="none" stroke="#3fa66b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

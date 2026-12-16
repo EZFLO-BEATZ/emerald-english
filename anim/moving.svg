@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .truck { animation: drive 3.5s ease-in-out infinite; }
+    .speed { animation: speed 3.5s ease-in-out infinite; opacity: 0; }
+    @keyframes drive {
+      0%, 100% { transform: translateX(-92px); opacity: 0 }
+      8%, 14% { transform: translateX(-92px); opacity: 1 }
+      52%, 86% { transform: translateX(0); opacity: 1 }
+      94% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes speed { 0%, 16% { opacity: 0 } 24%, 44% { opacity: 1 } 52%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- old house (left) -->
+  <path d="M12 84 L37 58 L62 84 Z" fill="#9aa5a0" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="18" y="84" width="38" height="54" fill="#ffffff" class="inks" stroke-width="4"/>
+  <rect x="31" y="110" width="12" height="28" fill="#9aa5a0"/>
+  <!-- new house (right) -->
+  <path d="M178 84 L203 58 L228 84 Z" fill="#3fa66b" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="184" y="84" width="38" height="54" fill="#ffffff" class="inks" stroke-width="4"/>
+  <rect x="197" y="110" width="12" height="28" fill="#a0703c"/>
+  <!-- moving truck full of boxes -->
+  <g class="truck">
+    <g class="speed inks" stroke-width="4" stroke-linecap="round">
+      <line x1="80" y1="100" x2="98" y2="100"/>
+      <line x1="72" y1="114" x2="96" y2="114"/>
+    </g>
+    <rect x="114" y="70" width="20" height="20" fill="#a0703c" class="inks" stroke-width="3"/>
+    <rect x="106" y="90" width="24" height="24" fill="#a0703c" class="inks" stroke-width="3"/>
+    <rect x="132" y="94" width="20" height="20" fill="#a0703c" class="inks" stroke-width="3"/>
+    <path d="M118 90 V114 M142 94 V114 M124 70 V90" stroke="#f4c542" stroke-width="3"/>
+    <rect x="102" y="114" width="54" height="14" rx="3" fill="#4a90d9" class="inks" stroke-width="4"/>
+    <path d="M154 128 V100 Q154 96 158 96 H166 Q174 96 176 106 V128 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="162" y="101" width="9" height="10" rx="2" fill="#a9d4f5"/>
+    <circle cx="118" cy="132" r="8" class="ink"/>
+    <circle cx="164" cy="132" r="8" class="ink"/>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .walk { animation: walk 3.5s ease-in-out infinite; }
+    .hop { animation: hop 3.5s ease-in-out infinite; }
+    .down { opacity: 0; animation: down 3.5s ease-in-out infinite; }
+    .up { animation: up 3.5s ease-in-out infinite; }
+    .sun { transform-box: fill-box; transform-origin: center; animation: sun 3.5s ease-in-out infinite; }
+    @keyframes walk {
+      0%, 6% { transform: translateX(-84px); opacity: 0 }
+      14% { transform: translateX(-76px); opacity: 1 }
+      48%, 88% { transform: translateX(0); opacity: 1 }
+      96%, 100% { transform: translateX(0); opacity: 0 }
+    }
+    @keyframes hop { 0%, 50%, 66%, 100% { transform: translateY(0) } 58% { transform: translateY(-12px) } }
+    @keyframes down { 0%, 50% { opacity: 1 } 54%, 100% { opacity: 0 } }
+    @keyframes up { 0%, 50% { opacity: 0 } 54%, 100% { opacity: 1 } }
+    @keyframes sun { 0%, 48% { transform: scale(0.85) } 60%, 88% { transform: scale(1.1) } 100% { transform: scale(0.85) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- sun -->
+  <g class="sun">
+    <path d="M150 22 V14 M150 58 V66 M126 40 H118 M174 40 H182 M133 23 L128 18 M167 23 L172 18 M133 57 L128 62 M167 57 L172 62" stroke="#f0a030" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="150" cy="40" r="13" fill="#f4c542"/>
+  </g>
+  <!-- tree -->
+  <rect x="196" y="104" width="12" height="36" fill="#a0703c" class="inks" stroke-width="4"/>
+  <circle cx="202" cy="88" r="22" fill="#3fa66b" class="inks" stroke-width="4"/>
+  <!-- house -->
+  <rect x="18" y="82" width="62" height="58" fill="#ffffff" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M12 84 L49 52 L86 84 Z" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="38" y="104" width="22" height="36" fill="#a0703c" stroke="#34423b" stroke-width="4"/>
+  <!-- person stepping outside -->
+  <g class="walk">
+    <g class="hop">
+      <g class="inks" stroke-width="6" stroke-linecap="round" fill="none">
+        <path d="M128 118 L124 138 M140 118 L144 138"/>
+        <path class="down" d="M124 96 L118 114 M144 96 L150 114"/>
+        <path class="up" d="M124 96 L114 78 M144 96 L154 78"/>
+      </g>
+      <rect x="122" y="90" width="24" height="32" rx="10" fill="#4a90d9"/>
+      <circle cx="134" cy="76" r="12" fill="#f2c9a0"/>
+      <circle cx="130" cy="74" r="2.2" fill="#34423b"/>
+      <circle cx="138" cy="74" r="2.2" fill="#34423b"/>
+      <path d="M129 80 Q134 85 139 80" stroke="#34423b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

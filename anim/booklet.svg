@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .cover { transform-origin: 120px 80px; transform: scaleX(0); animation: cover 3.5s ease-in-out infinite; }
+    .left { transform-origin: 120px 80px; animation: left 3.5s ease-in-out infinite; }
+    .arrow { animation: arrow 3.5s ease-in-out infinite; }
+    @keyframes cover { 0%, 18% { transform: scaleX(1) } 32%, 90% { transform: scaleX(0) } 100% { transform: scaleX(1) } }
+    @keyframes left { 0%, 32% { transform: scaleX(0) } 44%, 82% { transform: scaleX(1) } 90%, 100% { transform: scaleX(0) } }
+    @keyframes arrow {
+      0%, 44% { opacity: 0; transform: translateY(-8px) }
+      52%, 82% { opacity: 1; transform: translateY(0) }
+      88%, 100% { opacity: 0; transform: translateY(0) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- left page (back of cover) -->
+  <g class="left">
+    <rect x="54" y="30" width="66" height="100" rx="4" fill="#ffffff" class="inks" stroke-width="4"/>
+    <path d="M66 50 H108 M66 64 H102 M66 78 H108 M66 92 H96" stroke="#9aa5a0" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- right page: how to use the camera -->
+  <rect x="120" y="30" width="66" height="100" rx="4" fill="#ffffff" class="inks" stroke-width="4"/>
+  <rect x="132" y="66" width="42" height="30" rx="5" fill="#9aa5a0" stroke="#34423b" stroke-width="3"/>
+  <rect x="160" y="60" width="9" height="6" rx="2" fill="#d9534f"/>
+  <circle cx="150" cy="81" r="9" fill="#a9d4f5" stroke="#34423b" stroke-width="3"/>
+  <path class="arrow" d="M164 40 V54 M158 48 L164 54 L170 48" fill="none" stroke="#d9534f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132 110 H174 M132 120 H160" stroke="#9aa5a0" stroke-width="5" stroke-linecap="round"/>
+  <!-- cover -->
+  <g class="cover">
+    <rect x="120" y="30" width="66" height="100" rx="4" fill="#3fa66b" class="inks" stroke-width="4"/>
+    <rect x="136" y="66" width="34" height="24" rx="4" fill="#ffffff"/>
+    <circle cx="153" cy="78" r="7" fill="#3fa66b"/>
+  </g>
+  <!-- staples -->
+  <path d="M120 52 V62 M120 98 V108" class="inks" stroke-width="4" stroke-linecap="round"/>
+</svg>

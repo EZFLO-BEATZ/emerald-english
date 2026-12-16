@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .tail { transform-origin: 144px 112px; animation: tail 3s ease-in-out infinite; }
+    .head { transform-origin: 104px 96px; animation: tilt 3s ease-in-out infinite; }
+    .heart { transform-box: fill-box; transform-origin: center; animation: heart 3s ease-in-out infinite; }
+    .h2 { animation-name: heart2; }
+    .h3 { animation-name: heart3; }
+    @keyframes tail {
+      0%, 100% { transform: rotate(0) } 10%, 30%, 50%, 70%, 90% { transform: rotate(-25deg) }
+      20%, 40%, 60%, 80% { transform: rotate(15deg) }
+    }
+    @keyframes tilt { 0%, 15%, 100% { transform: rotate(0) } 30%, 85% { transform: rotate(-12deg) } }
+    @keyframes heart { 0%, 20%, 100% { opacity: 0; transform: translateY(10px) scale(0.3) } 35%, 85% { opacity: 1; transform: translateY(0) scale(1) } }
+    @keyframes heart2 { 0%, 28%, 100% { opacity: 0; transform: translateY(10px) scale(0.3) } 43%, 85% { opacity: 1; transform: translateY(0) scale(1) } }
+    @keyframes heart3 { 0%, 36%, 100% { opacity: 0; transform: translateY(10px) scale(0.3) } 51%, 85% { opacity: 1; transform: translateY(0) scale(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <ellipse cx="120" cy="140" rx="70" ry="5" fill="#9aa5a0" opacity="0.4"/>
+  <!-- tail -->
+  <path class="tail" d="M144 112 Q162 104 160 86" fill="none" stroke="#f0a030" stroke-width="8" stroke-linecap="round"/>
+  <!-- body and legs -->
+  <ellipse cx="128" cy="118" rx="26" ry="18" fill="#f0a030" class="inks" stroke-width="4"/>
+  <path d="M112 128 V138 M140 128 V138" class="inks" stroke-width="7" stroke-linecap="round"/>
+  <!-- head -->
+  <g class="head">
+    <ellipse cx="104" cy="90" rx="24" ry="22" fill="#f0a030" class="inks" stroke-width="4"/>
+    <ellipse cx="80" cy="92" rx="8" ry="15" fill="#a0703c" class="inks" stroke-width="4" transform="rotate(15 80 92)"/>
+    <ellipse cx="128" cy="92" rx="8" ry="15" fill="#a0703c" class="inks" stroke-width="4" transform="rotate(-15 128 92)"/>
+    <circle cx="95" cy="88" r="5" fill="#34423b"/>
+    <circle cx="113" cy="88" r="5" fill="#34423b"/>
+    <circle cx="96.5" cy="86.5" r="1.8" fill="#ffffff"/>
+    <circle cx="114.5" cy="86.5" r="1.8" fill="#ffffff"/>
+    <ellipse cx="104" cy="98" rx="4" ry="3" fill="#34423b"/>
+    <path d="M98 103 Q104 108 110 103" fill="none" stroke="#34423b" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- hearts -->
+  <path class="heart" d="M76 46 C76 38 66 36 64 44 C62 36 52 38 52 46 C52 54 64 60 64 62 C64 60 76 54 76 46 Z" fill="#d9534f"/>
+  <path class="heart h2" d="M118 34 C118 27 109 25 107 32 C105 25 96 27 96 34 C96 41 107 46 107 48 C107 46 118 41 118 34 Z" fill="#d9534f"/>
+  <path class="heart h3" d="M174 52 C174 44 164 42 162 50 C160 42 150 44 150 52 C150 60 162 66 162 68 C162 66 174 60 174 52 Z" fill="#d9534f"/>
+</svg>

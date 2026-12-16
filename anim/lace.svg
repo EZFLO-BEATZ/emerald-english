@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .lace { animation: lace 3.5s ease-in-out infinite; }
+    .bow { transform-box: fill-box; transform-origin: center bottom; animation: bow 3.5s ease-in-out infinite; }
+    @keyframes lace {
+      0%, 8% { stroke-dashoffset: 100; opacity: 1 }
+      46%, 88% { stroke-dashoffset: 0; opacity: 1 }
+      95% { stroke-dashoffset: 0; opacity: 0 }
+      97%, 100% { stroke-dashoffset: 100; opacity: 0 }
+    }
+    @keyframes bow {
+      0%, 46% { opacity: 0; transform: scale(0.2) }
+      54%, 88% { opacity: 1; transform: scale(1) }
+      95%, 100% { opacity: 0; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="16" y1="142" x2="224" y2="142" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- shoe -->
+  <path d="M34 124 L36 66 Q37 52 52 52 L80 52 Q90 52 96 60 L136 102 Q170 106 196 110 Q216 114 216 124 Z" fill="#4a90d9" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="28" y="120" width="194" height="18" rx="9" fill="#ffffff" class="inks" stroke-width="4"/>
+  <!-- tongue -->
+  <line x1="94" y1="62" x2="132" y2="100" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <!-- lace criss-cross -->
+  <path class="lace" d="M140 94 L118 104 L122 76 L104 86 L104 58 L92 70 M128 106 L132 84 L110 92 L114 66 L96 72 L94 54" pathLength="100" stroke-dasharray="100" fill="none" stroke="#d9534f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- bow -->
+  <g class="bow" fill="none" stroke="#d9534f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M93 52 Q76 30 70 46 Q72 56 93 52 Q110 30 116 46 Q114 56 93 52"/>
+    <path d="M93 52 L82 66 M93 52 L104 66"/>
+  </g>
+</svg>

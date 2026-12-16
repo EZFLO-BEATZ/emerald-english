@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .crew { animation: climb 3.6s ease-in-out infinite; }
+    @keyframes climb {
+      0%, 100% { transform: translate(-72px, 36px); opacity: 0 }
+      6% { transform: translate(-72px, 36px); opacity: 1 }
+      14% { transform: translate(-60px, 26px); opacity: 1 }
+      22% { transform: translate(-48px, 24px) }
+      30% { transform: translate(-36px, 14px) }
+      38% { transform: translate(-24px, 12px) }
+      46% { transform: translate(-12px, 2px) }
+      54%, 88% { transform: translate(0, 0); opacity: 1 }
+      96% { transform: translate(0, 0); opacity: 0 }
+      97% { transform: translate(-72px, 36px); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- stairs -->
+  <path d="M14 140 H50 V128 H74 V116 H98 V104 H122 V92 H146 V80 H170 V68 H226 V140 Z" fill="#a0703c" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <g class="crew">
+    <!-- back mover -->
+    <path d="M105 104 V92 M115 104 V92 M185 68 V56 M195 68 V56" class="inks" stroke-width="5" stroke-linecap="round"/>
+    <rect x="100" y="70" width="20" height="25" rx="6" fill="#4a90d9"/>
+    <circle cx="110" cy="60" r="9" fill="#f2c9a0"/>
+    <path d="M101 58 A9 9 0 0 1 119 58 Z" fill="#f0a030"/>
+    <circle cx="114" cy="61" r="2" fill="#34423b"/>
+    <!-- front mover -->
+    <rect x="180" y="34" width="20" height="25" rx="6" fill="#4a90d9"/>
+    <circle cx="190" cy="24" r="9" fill="#f2c9a0"/>
+    <path d="M181 22 A9 9 0 0 1 199 22 Z" fill="#f0a030"/>
+    <circle cx="194" cy="25" r="2" fill="#34423b"/>
+    <!-- arms -->
+    <path d="M116 78 L126 74 M184 44 L174 48" stroke="#f2c9a0" stroke-width="6" stroke-linecap="round"/>
+    <!-- sofa -->
+    <g transform="rotate(-26 150 64)" fill="#d9534f" class="inks" stroke-width="4" stroke-linejoin="round">
+      <rect x="128" y="50" width="44" height="18" rx="4"/>
+      <rect x="128" y="66" width="44" height="10" rx="3"/>
+      <rect x="118" y="56" width="12" height="22" rx="5"/>
+      <rect x="170" y="56" width="12" height="22" rx="5"/>
+    </g>
+  </g>
+</svg>

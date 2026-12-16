@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .pop1 { transform-box: fill-box; transform-origin: center; animation: pop1 3.5s ease-in-out infinite; }
+    .pop2 { transform-box: fill-box; transform-origin: center; animation: pop2 3.5s ease-in-out infinite; }
+    .shine { animation: shine 3.5s ease-in-out infinite; }
+    @keyframes pop1 { 0%, 10% { opacity: 0; transform: scale(0) } 18% { opacity: 1; transform: scale(1.35) } 24%, 86% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes pop2 { 0%, 32% { opacity: 0; transform: scale(0) } 40% { opacity: 1; transform: scale(1.35) } 46%, 86% { opacity: 1; transform: scale(1) } 96%, 100% { opacity: 0; transform: scale(0) } }
+    @keyframes shine { 0%, 50% { opacity: 0 } 58%, 84% { opacity: 1 } 92%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <line x1="14" y1="140" x2="226" y2="140" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <!-- sneaker -->
+  <path d="M28 126 V84 Q28 70 42 70 H70 Q84 92 106 96 L146 100 Q168 104 168 118 V126 Z" fill="#4a90d9" class="inks" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M46 80 H62 M50 90 H68" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="22" y="122" width="152" height="14" rx="7" fill="#ffffff" class="inks" stroke-width="4"/>
+  <!-- shopping bag -->
+  <path d="M192 78 V70 Q203 58 214 70 V78" fill="none" class="inks" stroke-width="4" stroke-linecap="round"/>
+  <rect x="182" y="78" width="42" height="56" rx="4" fill="#f0a030" class="inks" stroke-width="4"/>
+  <!-- the same star mark on both -->
+  <g transform="translate(112 111)">
+    <path class="pop1" d="M0 -13 L3.1 -4.3 L12.4 -4 L5.1 1.6 L7.6 10.5 L0 5.3 L-7.6 10.5 L-5.1 1.6 L-12.4 -4 L-3.1 -4.3 Z" fill="#f4c542" stroke="#34423b" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(203 107)">
+    <path class="pop2" d="M0 -13 L3.1 -4.3 L12.4 -4 L5.1 1.6 L7.6 10.5 L0 5.3 L-7.6 10.5 L-5.1 1.6 L-12.4 -4 L-3.1 -4.3 Z" fill="#f4c542" stroke="#34423b" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <!-- sparkles -->
+  <g class="shine" fill="#f4c542">
+    <path d="M132 76 L135 84 L143 87 L135 90 L132 98 L129 90 L121 87 L129 84 Z"/>
+    <path d="M92 92 L94 97 L99 99 L94 101 L92 106 L90 101 L85 99 L90 97 Z"/>
+  </g>
+</svg>

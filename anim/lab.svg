@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .liquid { animation: liquid 3.5s ease-in-out infinite; }
+    .bub { animation: bub 3.5s ease-out infinite; }
+    .b2 { animation-name: bub2; }
+    .b3 { animation-name: bub3; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: spark 3.5s ease-in-out infinite; }
+    @keyframes liquid { 0%, 20% { fill: #4a90d9 } 45%, 85% { fill: #3fa66b } 100% { fill: #4a90d9 } }
+    @keyframes bub {
+      0%, 100% { transform: translateY(0); opacity: 0 }
+      8% { opacity: 1 }
+      40% { transform: translateY(-34px); opacity: 0 }
+      41% { transform: translateY(0); opacity: 0 }
+    }
+    @keyframes bub2 {
+      0%, 14%, 100% { transform: translateY(0); opacity: 0 }
+      22% { opacity: 1 }
+      54% { transform: translateY(-34px); opacity: 0 }
+      55% { transform: translateY(0); opacity: 0 }
+    }
+    @keyframes bub3 {
+      0%, 28%, 100% { transform: translateY(0); opacity: 0 }
+      36% { opacity: 1 }
+      68% { transform: translateY(-34px); opacity: 0 }
+      69% { transform: translateY(0); opacity: 0 }
+    }
+    @keyframes spark {
+      0%, 40% { transform: scale(0); opacity: 0 }
+      52%, 85% { transform: scale(1); opacity: 1 }
+      95%, 100% { transform: scale(0); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <!-- scientist in lab coat -->
+  <rect x="44" y="70" width="44" height="46" rx="12" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M66 72 V108" stroke="#34423b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M86 82 L112 96" class="inks" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="66" cy="50" r="17" fill="#f2c9a0"/>
+  <rect x="54" y="43" width="26" height="11" rx="5" fill="#a9d4f5" stroke="#34423b" stroke-width="3"/>
+  <path d="M61 61 Q67 65 73 61" stroke="#34423b" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- table -->
+  <rect x="20" y="108" width="200" height="9" rx="3" fill="#a0703c" class="inks" stroke-width="4"/>
+  <path d="M34 117 V140 M206 117 V140" class="inks" stroke-width="5" stroke-linecap="round"/>
+  <!-- bubbles -->
+  <g fill="#3fa66b">
+    <circle class="bub" cx="146" cy="52" r="5"/>
+    <circle class="bub b2" cx="154" cy="50" r="6"/>
+    <circle class="bub b3" cx="149" cy="44" r="4.5"/>
+  </g>
+  <!-- flask -->
+  <path class="liquid" d="M134 92 L124 106 H176 L166 92 Z" fill="#3fa66b"/>
+  <path d="M144 58 V78 L124 106 H176 L156 78 V58 Z M140 58 H160" fill="none" class="inks" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- test tube -->
+  <rect x="190" y="70" width="14" height="36" rx="7" fill="#ffffff" class="inks" stroke-width="4"/>
+  <path d="M193 90 H201 V98 A4 4 0 0 1 193 98 Z" fill="#d9534f"/>
+  <!-- sparkles -->
+  <path class="spark" d="M180 52 Q181 59 188 60 Q181 61 180 68 Q179 61 172 60 Q179 59 180 52 Z" fill="#f0a030"/>
+  <path class="spark" d="M120 60 Q121 65 126 66 Q121 67 120 72 Q119 67 114 66 Q119 65 120 60 Z" fill="#f0a030"/>
+</svg>

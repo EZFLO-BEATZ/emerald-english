@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <style>
+    .ink { fill: #34423b } .inks { stroke: #34423b }
+    @media (prefers-color-scheme: dark) { .ink { fill: #dde6e0 } .inks { stroke: #dde6e0 } }
+    .sky { animation: sky 4s ease-in-out infinite; }
+    .sun { animation: sun 4s ease-in-out infinite; }
+    .ring { animation: ring 4s ease-in-out infinite; }
+    @keyframes sky {
+      0%, 18% { fill: #a9d4f5 } 26% { fill: #f4c542 } 46%, 82% { fill: #f0a030 } 100% { fill: #a9d4f5 }
+    }
+    @keyframes sun {
+      0%, 18% { transform: translateY(-40px) } 46%, 82% { transform: translateY(0) } 100% { transform: translateY(-40px) }
+    }
+    @keyframes ring {
+      0%, 18% { transform: translateX(-60px) } 26% { transform: translateX(-30px) } 46%, 82% { transform: translateX(0) } 100% { transform: translateX(-60px) }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <clipPath id="frame"><rect x="40" y="14" width="160" height="100" rx="10"/></clipPath>
+  <!-- sunset picture -->
+  <g clip-path="url(#frame)">
+    <rect class="sky" x="40" y="14" width="160" height="100" fill="#f0a030"/>
+    <circle class="sun" cx="140" cy="84" r="15" fill="#f4c542" stroke="#ffffff" stroke-width="3"/>
+    <path d="M36 98 Q80 72 122 94 Q162 78 204 96 V118 H36 Z" fill="#3fa66b"/>
+  </g>
+  <rect x="40" y="14" width="160" height="100" rx="10" fill="none" class="inks" stroke-width="4"/>
+  <!-- colour swatches -->
+  <circle cx="90" cy="136" r="8" fill="#a9d4f5"/>
+  <circle cx="120" cy="136" r="8" fill="#f4c542"/>
+  <circle cx="150" cy="136" r="8" fill="#f0a030"/>
+  <circle class="ring inks" cx="150" cy="136" r="13" fill="none" stroke-width="4"/>
+</svg>
