@@ -29,7 +29,8 @@ async function loadApkg(buf) {
       const f = {};
       flds.split('\x1f').forEach((v, i) => { f[names[i] ?? 'Field ' + (i + 1)] = v; });
       f._order = names.length ? names : Object.keys(f);
-      const kind = 'Word' in f && 'Gloss' in f ? 'vocab' : 'Structure' in f && 'Explanation' in f ? 'grammar' : 'generic';
+      const kind = 'Word' in f && 'Gloss' in f ? 'vocab' : 'Structure' in f && 'Explanation' in f ? 'grammar'
+        : 'Move' in f && 'MoveZH' in f ? 'move' : 'generic';
       if (!decks.has(did)) decks.set(did, { id: did, name: deckNames[did]?.name ?? 'Deck', cards: [] });
       decks.get(did).cards.push({ id: guid, kind, f });
     }

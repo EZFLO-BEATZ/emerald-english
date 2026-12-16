@@ -1,7 +1,7 @@
 'use strict';
 const NEW_PER_SESSION = 20;
 const INTERVALS = [0, 1, 3, 7, 14, 30, 60]; // days until next review, by Leitner box
-const GROUP_LABELS = { Vocab: '單字 Vocab', Grammar: '文法 Grammar' };
+const GROUP_LABELS = { Vocab: '單字 Vocab', Grammar: '文法 Grammar', Moves: '招式 Moves' };
 const $app = document.getElementById('app');
 const S = { col: null, decks: null, imported: false, group: +localStorage.getItem('group') || 0, session: null, flipped: false };
 
@@ -95,13 +95,22 @@ function renderCard(c, flipped) {
       + block('例句 Example', `<p class="en">${f('ExampleEN')}${sayBtn(c.f.ExampleEN)}</p><p class="zh">${f('ExampleZH')}</p>`)
       + `<div class="loc">📍 ${f('Location')} · 遊戲中出現 ${f('Frequency')} 次</div>`;
   }
+  if (c.kind === 'move') {
+    const front = `<div class="word">${f('Move')}${sayBtn(c.f.Modern || c.f.Move)}</div><div class="meta">`
+      + `${c.f.Modern ? `<span class="phon">today: ${f('Modern')}</span>` : ''}<span class="lvl">${f('Type')}</span></div>`;
+    if (!flipped) return front;
+    return front + `<hr><div class="gloss">${f('MoveZH')}</div>`
+      + block('拆字 Words', `<p class="en words">${f('Words')}</p>`)
+      + block('遊戲說明 In the game', `<p class="en">${f('Description')}</p><p class="zh">${f('DescriptionZH')}</p><div class="loc">📍 ${f('FirstMet')}</div>`, 'game');
+  }
   const [first, ...rest] = c.f._order;
   const front = `<div class="word">${f(first)}</div>`;
   if (!flipped) return front;
   return front + '<hr>' + rest.filter(n => plain(c.f[n] ?? '')).map(n => block(esc(n), `<p>${f(n)}</p>`)).join('');
 }
-const frontText = c => plain(c.f[c.kind === 'vocab' ? 'Word' : c.kind === 'grammar' ? 'Structure' : c.f._order[0]] ?? '');
-const backText = c => plain(c.f[c.kind === 'vocab' ? 'Gloss' : c.kind === 'grammar' ? 'Level' : c.f._order[1]] ?? '');
+const FRONT = { vocab: 'Word', grammar: 'Structure', move: 'Move' }, BACK = { vocab: 'Gloss', grammar: 'Level', move: 'MoveZH' };
+const frontText = c => plain(c.f[FRONT[c.kind] ?? c.f._order[0]] ?? '');
+const backText = c => plain(c.f[BACK[c.kind] ?? c.f._order[1]] ?? '');
 
 // ---------- views ----------
 function render() {
