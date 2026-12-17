@@ -110,3 +110,29 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .done h2 { margin: 8px 0; }
 .done p { color: var(--muted); }
 .done .btn { max-width: 240px; margin: 24px auto 0; }
+
+/* grammar practice */
+.btn.practice { display: inline-block; flex: none; margin: 14px auto 0; padding: 9px 18px; background: var(--accent-soft); color: var(--accent); text-decoration: none; }
+.practice-q { text-align: left; }
+.practice-q .prompt { font-size: 15px; color: var(--muted); margin: 0 0 10px; }
+.practice-q .sent { font-size: 20px; margin: 0 0 16px; line-height: 1.5; }
+.practice-q .sent b { color: var(--accent); }
+.blank { color: var(--accent); font-weight: 700; }
+.opts { display: grid; gap: 10px; }
+.opt { text-align: left; padding: 13px 14px; border-radius: 12px; border: 2px solid var(--line); font-size: 17px; }
+.opt.right { border-color: var(--accent); background: var(--accent-soft); }
+.opt.wrong { border-color: var(--again); }
+.opt.dim { opacity: .5; }
+.feedback { margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--game-bg); font-size: 16px; }
+.feedback.wrong { border-left: 4px solid var(--again); }
+.feedback.right { border-left: 4px solid var(--accent); }
+.feedback p { margin: 6px 0 0; }
+.feedback .zh { color: var(--muted); }
+.line { min-height: 54px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px; border-bottom: 2px solid var(--line); margin-bottom: 18px; }
+.line.right { border-color: var(--accent); }
+.line.wrong { border-color: var(--again); }
+.line .hint { color: var(--muted); font-size: 14px; }
+.line .end { font-size: 18px; }
+.pool { display: flex; flex-wrap: wrap; gap: 8px; }
+.tile { padding: 9px 12px; border-radius: 10px; border: 2px solid var(--line); font-size: 17px; background: var(--surface); }
+.line .tile { border-color: var(--accent); }

@@ -88,7 +88,9 @@ function renderCard(c, flipped) {
       + block('遊戲原句 In the game', `<p class="en">${f('GameSentence')}</p><div class="loc">📍 ${f('Location')} · ${f('Section')}</div>`, 'game');
   }
   if (c.kind === 'grammar') {
+    const n = practiceOf(c).length;
     const front = `<div class="structure">${f('Structure')}</div><div class="meta"><span class="lvl">${f('Level')}</span></div>`
+      + (n ? `<a class="btn practice" href="#practice/${locate(c)}">✏️ 練習 Practice（${n} 題）</a>` : '')
       + block('遊戲原句 In the game', `<p class="en">${f('GameSentence')}</p>`, 'game');
     if (!flipped) return front;
     return front + `<hr><div class="expl">${f('Explanation')}</div>`
@@ -112,6 +114,68 @@ const FRONT = { vocab: 'Word', grammar: 'Structure', move: 'Move' }, BACK = { vo
 const frontText = c => plain(c.f[FRONT[c.kind] ?? c.f._order[0]] ?? '');
 const backText = c => plain(c.f[BACK[c.kind] ?? c.f._order[1]] ?? '');
 
+// ---------- grammar practice ----------
+function practiceOf(c) { // questions from the card's hidden Practice field (see pipeline/PRACTICE_INSTRUCTIONS.md)
+  try { const q = JSON.parse(c?.f.Practice || '[]'); return Array.isArray(q) ? q : []; } catch { return []; }
+}
+function locate(c) { // "deckId/index" for a card, for the practice route
+  for (const [id, d] of S.decks) { const i = d.cards.indexOf(c); if (i >= 0) return `${id}/${i}`; }
+  return '';
+}
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function practiceView(card) {
+  const qs = shuffle(practiceOf(card)).map(q => q.type === 'order'
+    ? { ...q, pool: shuffle(q.tiles.map((t, k) => ({ t, k }))), placed: [] }
+    : { ...q, opts: shuffle(q.options.map((o, k) => ({ o, k, fb: q.feedback[k] }))) });
+  const P = { i: 0, score: 0, done: false };
+  const close = () => history.length > 1 ? history.back() : (location.hash = '#');
+  const draw = () => {
+    const q = qs[P.i], head = `<header class="bar"><button class="icon" id="close" aria-label="關閉 Close">✕</button>`
+      + `<h1 class="count">${P.i < qs.length ? `練習 ${P.i + 1} / ${qs.length}` : '練習 Practice'}</h1><span></span></header>`;
+    if (!q) {
+      $app.innerHTML = head + `<div class="done"><div class="big">${P.score >= 8 ? '🎉' : P.score >= 5 ? '👍' : '💪'}</div>`
+        + `<h2>${P.score} / ${qs.length}</h2><p>${esc(plain(card.f.Structure ?? ''))}</p>`
+        + `<button class="btn primary" id="again">再練一次 Again</button><button class="btn" id="back">返回卡片 Back</button></div>`;
+      $app.querySelector('#again').onclick = () => practiceView(card);
+      $app.querySelector('#back').onclick = close;
+    } else {
+      const fbFor = k => q.opts.find(x => x.k === k)?.fb ?? '';
+      let body = '', foot = '';
+      if (q.type === 'order') {
+        const tile = (x, where) => `<button class="tile" data-${where}="${x.k}">${esc(x.t)}</button>`;
+        body = `<p class="prompt">${esc(q.zh)}</p><div class="line ${P.done ? (P.right ? 'right' : 'wrong') : ''}">${q.placed.map(x => tile(x, 'out')).join('') || '<span class="hint">點下面的字 Tap the words</span>'}<span class="end">${esc(q.end)}</span></div>`
+          + `<div class="pool">${q.pool.map(x => tile(x, 'in')).join('')}</div>`;
+        if (P.done) {
+          const full = q.tiles.join(' ') + q.end;
+          body += `<div class="feedback ${P.right ? 'right' : 'wrong'}">${P.right ? '✓ 正確！' : '✗ 正確答案：'}<p class="en">${esc(full)}${sayBtn(esc(full))}</p><p>${esc(q.explain)}</p></div>`;
+        } else foot = `<button class="btn primary" id="check" ${q.pool.length ? 'disabled' : ''}>檢查 Check</button>`;
+      } else {
+        const s = q.type === 'gap' && P.done ? esc(q.sentence).replace('___', `<b>${esc(q.options[q.answer])}</b>`)
+          : esc(q.sentence).replace('___', '<span class="blank">＿＿＿</span>');
+        body = (q.type === 'meaning' ? `<p class="en sent">${s}${sayBtn(esc(q.sentence))}</p><p class="prompt">${esc(q.question)}</p>`
+          : `<p class="prompt">選出正確的答案 Choose the right words</p><p class="en sent">${s}</p>`)
+          + `<div class="opts">${q.opts.map(x => `<button class="opt ${P.done ? (x.k === q.answer ? 'right' : x.k === P.pick ? 'wrong' : 'dim') : ''}" data-k="${x.k}" ${P.done ? 'disabled' : ''}>${esc(x.o)}</button>`).join('')}</div>`;
+        if (P.done) body += `<div class="feedback ${P.right ? 'right' : 'wrong'}">${P.right ? '✓ ' : '✗ '}${esc(fbFor(P.pick))}`
+          + (P.right ? '' : `<p>✓ ${esc(q.options[q.answer])}：${esc(fbFor(q.answer))}</p>`)
+          + (q.type === 'gap' ? `<p class="zh">${esc(q.zh)}</p>` : '') + '</div>';
+      }
+      if (P.done) foot = `<button class="btn primary" id="next">${P.i + 1 < qs.length ? '下一題 Next' : '看結果 Results'}</button>`;
+      $app.innerHTML = `<div class="viewer">${head}<main class="card practice-q">${body}</main><footer class="actions">${foot}</footer></div>`;
+      const finish = right => { P.done = true; P.right = right; if (right) P.score++; draw(); };
+      $app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { P.pick = +b.dataset.k; finish(P.pick === q.answer); });
+      if (!P.done) {
+        $app.querySelectorAll('[data-in]').forEach(b => b.onclick = () => { const k = +b.dataset.in; q.placed.push(q.pool.find(x => x.k === k)); q.pool = q.pool.filter(x => x.k !== k); draw(); });
+        $app.querySelectorAll('[data-out]').forEach(b => b.onclick = () => { const k = +b.dataset.out; q.pool.push(q.placed.find(x => x.k === k)); q.placed = q.placed.filter(x => x.k !== k); draw(); });
+      }
+      $app.querySelector('#check')?.addEventListener('click', () => finish(q.placed.map(x => x.t).join(' ') === q.tiles.join(' ')));
+      $app.querySelector('#next')?.addEventListener('click', () => { P.i++; P.done = false; scrollTo(0, 0); draw(); });
+      $app.querySelectorAll('[data-say]').forEach(b => b.onclick = () => speak(b.dataset.say));
+    }
+    $app.querySelector('#close').onclick = close;
+  };
+  draw();
+}
+
 // ---------- views ----------
 function render() {
   const [view, a, b] = location.hash.slice(1).split('/');
@@ -120,6 +184,7 @@ function render() {
   if (view === 'deck' && S.decks.has(a)) return deckView(S.decks.get(a));
   if (view === 'browse' && S.decks.has(a)) return cardView({ mode: 'browse', deck: S.decks.get(a), i: +b || 0 });
   if (view === 'study' && (S.decks.has(a) || S.col.groups[+a?.match(/^g(\d+)$/)?.[1]])) return studyView(a);
+  if (view === 'practice' && S.decks.has(a) && practiceOf(S.decks.get(a).cards[+b]).length) return practiceView(S.decks.get(a).cards[+b]);
   if (view === 'menu') return menuView();
   homeView();
 }
@@ -193,6 +258,7 @@ function cardView(o) {
   const go = d => { if (o.i + d >= 0 && o.i + d < n) location.replace(`#browse/${o.deck.id}/${o.i + d}`); };
   const flip = () => { if (!S.flipped) { S.flipped = true; cardView(o); } };
   $('#card').onclick = flip;
+  $app.querySelector('.practice')?.addEventListener('click', e => e.stopPropagation());
   $app.querySelectorAll('[data-say]').forEach(b => b.onclick = e => { e.stopPropagation(); speak(b.dataset.say); });
   if (!f) $('[data-flip]').onclick = flip;
   $app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(+b.dataset.go));
